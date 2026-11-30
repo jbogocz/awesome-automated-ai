@@ -21,7 +21,7 @@ A curated list of tools for Automated AI/ML - from hyperparameter optimization t
 
 ### **[> Explore interactively <](https://jbogocz.github.io/awesome-automated-ai)**
 
-356 entries across 25 categories in 7 sections
+357 entries across 25 categories in 7 sections
 
 </div>
 
@@ -59,7 +59,7 @@ A curated list of tools for Automated AI/ML - from hyperparameter optimization t
 - [AutoML Benchmarks](#automl-benchmarks) (7)
 
 **Build with LLMs**
-- [Automated Fine-Tuning](#automated-fine-tuning) (18)
+- [Automated Fine-Tuning](#automated-fine-tuning) (19)
 - [Automated Prompt Optimization](#automated-prompt-optimization) (9)
 
 **Build Agents**
@@ -1501,6 +1501,21 @@ Extensible toolkit for fine-tuning and inference of large foundation models, NAA
   Release   📦 Jul 2025
   License   Apache-2.0
   Tags      nlp · neural-networks
+```
+
+</details>
+
+---
+
+<details><summary>🏢 <b><a href="https://adaptionlabs.ai">Adaption AutoScientist</a></b> Automates the research loop behind model training</summary>
+
+<br>
+
+Managed service from Adaption that automates the research loop behind model training and alignment. It optimizes the data and training recipe, trains a model with SFT or DPO (LoRA or full fine-tuning), evaluates it, and repeats until it reaches a target win rate.
+
+```
+  Vendor    Adaption
+  Pricing   pay-as-you-go
 ```
 
 </details>

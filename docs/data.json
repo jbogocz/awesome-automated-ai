@@ -1,5 +1,5 @@
 {
-  "generated": "2026-11-30T17:13:20.888Z",
+  "generated": "2026-11-30T17:39:22.006Z",
   "dataAsOf": "2026-11-30",
   "categories": [
     {
@@ -6226,6 +6226,29 @@
               10880
             ]
           ]
+        },
+        {
+          "name": "Adaption AutoScientist",
+          "repo": "",
+          "url": "https://adaptionlabs.ai",
+          "description": "Managed service from Adaption that automates the research loop behind model training and alignment. It optimizes the data and training recipe, trains a model with SFT or DPO (LoRA or full fine-tuning), evaluates it, and repeats until it reaches a target win rate.",
+          "tagline": "Automates the research loop behind model training",
+          "note": "",
+          "stars": null,
+          "trend": null,
+          "trendDays": null,
+          "score": null,
+          "license": null,
+          "lastCommit": null,
+          "lastRelease": null,
+          "archived": false,
+          "status": null,
+          "bucket": null,
+          "tags": [],
+          "external": true,
+          "commercial": true,
+          "vendor": "Adaption",
+          "pricing": "pay-as-you-go"
         }
       ]
     },
