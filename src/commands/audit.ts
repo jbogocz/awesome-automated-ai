@@ -2,6 +2,7 @@ import { readFileSync } from "node:fs";
 import { resolve } from "node:path";
 import { parse as parseYaml } from "yaml";
 import { MIN_FRESH_RATIO } from "../constants.ts";
+import { GitHubError, request } from "../github/client.ts";
 import { fetchRepoMetadataBatch, type RepoMetadata } from "../github/repo-metadata-graphql.ts";
 import { fetchStarHistory, starsGivenBetween } from "../github/star-history.ts";
 import { findLatest, loadLatest } from "../store/latest.ts";
@@ -24,7 +25,7 @@ import { yearsCitedIn } from "../validation/projects-yaml.ts";
  */
 
 export interface AuditFinding {
-  kind: "renamed" | "archived" | "stale-note" | "unreachable" | "unfetchable" | "star-history";
+  kind: "renamed" | "archived" | "stale-note" | "unreachable" | "unfetchable" | "available-again" | "star-history";
   entry: string;
   detail: string;
 }
@@ -39,6 +40,7 @@ interface YamlEntry {
   repo?: string;
   note?: string;
   lifecycle?: string;
+  unavailableRecheck?: string;
 }
 
 /**
@@ -56,6 +58,32 @@ export function unfetchableDetail(repo: string, latestSnapshot: string | null, n
   const ageDays = Math.floor((now.getTime() - Date.parse(`${latestSnapshot}T00:00:00Z`)) / 86_400_000);
   if (ageDays < UNFETCHABLE_DAYS) return null;
   return `${repo} last refreshed ${latestSnapshot} (${ageDays} days ago); every run since served that snapshot`;
+}
+
+/**
+ * Whether a declared `unavailableRecheck` still holds back the "not
+ * refreshed" finding. Held back strictly before that day; reported from it.
+ */
+export function heldBackUntil(recheck: string | undefined, now: Date = new Date()): boolean {
+  return recheck !== undefined && now.toISOString().slice(0, 10) < recheck;
+}
+
+/**
+ * Why a stale entry's repo does not answer, when GitHub says so outright. The
+ * bare "fetch keeps failing" sent each reader to the run log to find out that
+ * the repo was simply gone: ONNX Runtime and Olive went 404 in November 2026
+ * when Microsoft made them private.
+ */
+async function whyUnfetchable(repo: string): Promise<string> {
+  try {
+    await request(`/repos/${repo}`);
+    return "";
+  } catch (err) {
+    if (err instanceof GitHubError && err.status === 404) {
+      return "; GitHub answers 404 for it now - made private, deleted or blocked upstream";
+    }
+    return "";
+  }
 }
 
 /**
@@ -184,10 +212,28 @@ export async function runAuditCommand(opts: AuditOptions): Promise<AuditFinding[
     // either, and used to be skipped without a word while the site served
     // its old figures.
     const unfetchable = unfetchableDetail(repo, findLatest(latest, repo)?.date ?? null);
-    if (unfetchable) findings.push({ kind: "unfetchable", entry: where, detail: unfetchable });
+    if (unfetchable && !heldBackUntil(entry.unavailableRecheck)) {
+      const recheckPassed = entry.unavailableRecheck ? ` (held back until ${entry.unavailableRecheck})` : "";
+      findings.push({
+        kind: "unfetchable",
+        entry: where,
+        detail: `${unfetchable}${await whyUnfetchable(repo)}${recheckPassed}`,
+      });
+    }
 
     const meta = metadata.get(repo);
     if (meta) findings.push(...metadataFindings(where, repo, entry, meta));
+
+    // The declaration must not outlive the outage: left in place it would
+    // silence the next real one, and its note would go on telling readers
+    // the repo is gone.
+    if (meta && entry.unavailableRecheck) {
+      findings.push({
+        kind: "available-again",
+        entry: where,
+        detail: `${repo} answers again; drop \`unavailableRecheck\` and the note that says it is unavailable`,
+      });
+    }
   }
 
   findings.push(...(await crossCheckStarHistory(repoEntries, latest, opts.paths)));
@@ -271,6 +317,7 @@ export function renderAuditReport(findings: AuditFinding[]): string {
     // it did manage to check is read as the whole picture.
     unreachable: "Audit could not reach GitHub - results incomplete",
     unfetchable: `Not refreshed in ${UNFETCHABLE_DAYS}+ days - fetch keeps failing`,
+    "available-again": "Declared unavailable, but the repo answers again",
     renamed: "Renamed or transferred upstream",
     archived: "Archived upstream",
     "stale-note": "Note asserts a hard-coded year",

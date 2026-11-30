@@ -1,5 +1,6 @@
 import { describe, expect, it } from "vitest";
 import {
+  heldBackUntil,
   metadataFindings,
   renderAuditReport,
   starHistoryFinding,
@@ -53,6 +54,23 @@ describe("unfetchableDetail", () => {
   });
 });
 
+// ONNX Runtime and Olive went private upstream in November 2026 and re-filed
+// the drift issue every week for a cause nobody here could fix.
+describe("heldBackUntil", () => {
+  it("holds a declared outage back until its recheck day", () => {
+    expect(heldBackUntil("2026-10-06", NOW)).toBe(true);
+  });
+
+  it("reports it again from the recheck day on", () => {
+    expect(heldBackUntil("2026-10-05", NOW)).toBe(false);
+    expect(heldBackUntil("2026-09-28", NOW)).toBe(false);
+  });
+
+  it("holds nothing back without a declaration", () => {
+    expect(heldBackUntil(undefined, NOW)).toBe(false);
+  });
+});
+
 describe("renderAuditReport", () => {
   it("gives unfetchable entries their own heading", () => {
     const report = renderAuditReport([
@@ -66,6 +84,11 @@ describe("renderAuditReport", () => {
   it("renders only its own sections, leaving the issue's intro and footer to the workflow", () => {
     const report = renderAuditReport([{ kind: "archived", entry: "Cat / Tool", detail: "o/r is archived" }]);
     expect(report).toBe("### Archived upstream (1)\n\n- **Cat / Tool** — o/r is archived\n");
+  });
+
+  it("asks for a stale unavailability declaration to be removed", () => {
+    const report = renderAuditReport([{ kind: "available-again", entry: "Cat / Tool", detail: "o/r answers again" }]);
+    expect(report).toContain("### Declared unavailable, but the repo answers again (1)");
   });
 
   it("renders nothing when nothing drifted", () => {

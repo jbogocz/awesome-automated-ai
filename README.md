@@ -1913,7 +1913,7 @@ Framework for building real-time, temporally aware knowledge graphs that give AI
 
 <br>
 
-Unified 1.0 SDK (April 2026) that merges Semantic Kernel and AutoGen into a single production-ready framework for agents and multi-agent workflows (Microsoft).
+Unified 1.0 SDK (April 2026) that merges Semantic Kernel and AutoGen into a single production-ready framework for agents and multi-agent workflows (Microsoft). **GitHub dropped its stars when Microsoft briefly made the repository private during a security review, so the star count restarted from zero and says nothing about adoption.**
 
 ```
   Score     79/100
@@ -4673,7 +4673,7 @@ Toolkit for accelerating Transformers inference with hardware-optimized quantiza
 
 <br>
 
-End-to-end model optimization automating fine-tuning, conversion, quantization, and graph optimization for CPUs, GPUs, and NPUs (Microsoft).
+End-to-end model optimization automating fine-tuning, conversion, quantization, and graph optimization for CPUs, GPUs, and NPUs (Microsoft). **Microsoft made the repository private during a security review; figures are its last public measurement, and the olive-ai package on PyPI still installs.**
 
 ```
   Score     67/100
@@ -5145,7 +5145,7 @@ Inference optimization and deployment toolkit for CPUs, GPUs, and edge accelerat
 
 <br>
 
-Cross-platform inference accelerator supporting PyTorch, TensorFlow, scikit-learn, and XGBoost via the ONNX format (Microsoft).
+Cross-platform inference accelerator supporting PyTorch, TensorFlow, scikit-learn, and XGBoost via the ONNX format (Microsoft). **Microsoft made the repository private during a security review; figures are its last public measurement, and the onnxruntime packages on PyPI and NuGet still install.**
 
 ```
   Score     75/100

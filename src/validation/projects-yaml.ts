@@ -29,6 +29,17 @@ export const EntrySchema = z.object({
    * not reproduce.
    */
   lifecycle: z.enum(["historical", "deprecated"]).optional(),
+  /**
+   * The day to look again at a repo that is known to be gone upstream for a
+   * while: made private, taken down, under review. Until then the audit holds
+   * back its "not refreshed" finding, which is otherwise re-filed every week
+   * for a cause nobody here can fix; from that day it is reported again.
+   * The note tells the reader what happened.
+   */
+  unavailableRecheck: z
+    .string()
+    .regex(/^\d{4}-\d{2}-\d{2}$/, "must be YYYY-MM-DD")
+    .optional(),
   tags: z.array(z.string()).optional(),
   vendor: z.string().optional(),
   pricing: z.string().optional(),

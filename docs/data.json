@@ -1,5 +1,5 @@
 {
-  "generated": "2026-11-30T16:05:33.195Z",
+  "generated": "2026-11-30T17:11:21.237Z",
   "dataAsOf": "2026-11-30",
   "categories": [
     {
@@ -7857,7 +7857,7 @@
           "url": "https://github.com/microsoft/agent-framework",
           "description": "Unified 1.0 SDK (April 2026) that merges Semantic Kernel and AutoGen into a single production-ready framework for agents and multi-agent workflows (Microsoft).",
           "tagline": "Unified Semantic Kernel plus AutoGen successor",
-          "note": "",
+          "note": "GitHub dropped its stars when Microsoft briefly made the repository private during a security review, so the star count restarted from zero and says nothing about adoption.",
           "stars": 14709,
           "trend": 498,
           "trendDays": 28,
@@ -21005,7 +21005,7 @@
           "url": "https://github.com/microsoft/Olive",
           "description": "End-to-end model optimization automating fine-tuning, conversion, quantization, and graph optimization for CPUs, GPUs, and NPUs (Microsoft).",
           "tagline": "End-to-end model optimization for CPU, GPU, and NPU",
-          "note": "",
+          "note": "Microsoft made the repository private during a security review; figures are its last public measurement, and the olive-ai package on PyPI still installs.",
           "stars": 2414,
           "trend": 13,
           "trendDays": 28,
@@ -22733,7 +22733,7 @@
           "url": "https://github.com/microsoft/onnxruntime",
           "description": "Cross-platform inference accelerator supporting PyTorch, TensorFlow, scikit-learn, and XGBoost via the ONNX format (Microsoft).",
           "tagline": "Cross-platform inference accelerator via ONNX format",
-          "note": "",
+          "note": "Microsoft made the repository private during a security review; figures are its last public measurement, and the onnxruntime packages on PyPI and NuGet still install.",
           "stars": 22324,
           "trend": 205,
           "trendDays": 28,
