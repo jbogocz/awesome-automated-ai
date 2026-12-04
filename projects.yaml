@@ -1485,6 +1485,11 @@ categories:
     description: De facto standard for k-bit quantization of LLMs in PyTorch - enables 4-bit and 8-bit inference and training, the backbone for QLoRA.
     tagline: De facto 4-bit and 8-bit LLM quantization for PyTorch
     tags: [llm, machine-learning, pytorch, qlora, quantization]
+  - name: Kerneloom
+    repo: lab-ambient/kerneloom
+    description: Experimental ONNX sensor-model optimization toolkit using ONNX Runtime. Compares INT8 and optional FP16 weight-storage candidates under quality, size, and CPU latency budgets, preserving rejected candidates and reproducible reports.
+    tagline: ONNX optimization experiments with explicit deployment budgets
+    tags: [edge-ai, model-optimization, onnx, onnxruntime, quantization, sensor-data]
   - name: Optimum
     repo: huggingface/optimum
     description: Toolkit for accelerating Transformers inference with hardware-optimized quantization, pruning, and graph optimization for ONNX Runtime, OpenVINO, and more (Hugging Face).
