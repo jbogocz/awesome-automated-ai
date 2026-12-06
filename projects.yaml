@@ -1090,6 +1090,13 @@ categories:
     vendor: OpenRouter
     pricing: pay-as-you-go
     commercial: true
+  - name: Kunavo
+    url: https://kunavo.com/docs
+    description: Hosted API gateway providing multiple LLMs through OpenAI-compatible chat and native Messages endpoints, with a prepaid balance and per-key usage reporting.
+    tagline: Hosted multi-model gateway with prepaid usage billing
+    vendor: Kunavo
+    pricing: prepaid pay-as-you-go
+    commercial: true
   - name: vLLM Semantic Router
     repo: vllm-project/semantic-router
     description: Open decision layer from the vLLM project that classifies each request and routes it to the right model or compute path, with semantic caching and safety filtering.
