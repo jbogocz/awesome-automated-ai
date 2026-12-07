@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-07T20:34:43.484Z",
+  "generated": "2026-12-07T22:50:15.331Z",
   "dataAsOf": "2026-12-07",
   "categories": [
     {
@@ -102,8 +102,8 @@
           "description": "Multi-layer stack ensembling for tabular, text, image, time-series, and multimodal data - won medals in 15/18 Kaggle tabular contests in 2024 (Amazon).",
           "tagline": "Multi-modal stack ensembling, Kaggle champion",
           "note": "",
-          "stars": 10859,
-          "trend": 37,
+          "stars": 10861,
+          "trend": 39,
           "trendDays": 28,
           "score": 72,
           "license": "Apache-2.0",
@@ -179,7 +179,7 @@
             ],
             [
               "2026-12-07",
-              10859
+              10861
             ]
           ]
         },
@@ -543,8 +543,8 @@
           "description": "Fast and lightweight AutoML that finds good models with minimal resources - often the best choice for resource-constrained environments (Microsoft).",
           "tagline": "Fast AutoML with minimal compute resources",
           "note": "",
-          "stars": 4430,
-          "trend": 12,
+          "stars": 4431,
+          "trend": 13,
           "trendDays": 28,
           "score": 68,
           "license": "MIT",
@@ -620,7 +620,7 @@
             ],
             [
               "2026-12-07",
-              4430
+              4431
             ]
           ]
         },
@@ -631,8 +631,8 @@
           "description": "Build and evaluate dozens of scikit-learn models in a single line of code for rapid baseline comparison.",
           "tagline": "Dozens of sklearn models in one line",
           "note": "",
-          "stars": 3353,
-          "trend": 3,
+          "stars": 3354,
+          "trend": 4,
           "trendDays": 28,
           "score": 67,
           "license": "MIT",
@@ -706,7 +706,7 @@
             ],
             [
               "2026-12-07",
-              3353
+              3354
             ]
           ]
         },
@@ -1715,8 +1715,8 @@
           "description": "Joint NAS and HPO for PyTorch from the AutoML Freiburg group behind auto-sklearn, combining BOHB with meta-learning and portfolio selection.",
           "tagline": "Joint NAS and HPO for PyTorch from Auto-sklearn team",
           "note": "Auto-sklearn's PyTorch sibling; AutoGluon covers the same ground today.",
-          "stars": 2538,
-          "trend": -3,
+          "stars": 2537,
+          "trend": -4,
           "trendDays": 28,
           "score": 51,
           "license": "Apache-2.0",
@@ -1791,7 +1791,7 @@
             ],
             [
               "2026-12-07",
-              2538
+              2537
             ]
           ]
         },
@@ -1897,12 +1897,12 @@
           "description": "Distributed hyperparameter tuning at scale with support for any ML framework and many search algorithms. Ships inside the Ray repository, so its stars and activity are Ray's.",
           "tagline": "Distributed HPO at scale for any ML framework",
           "note": "",
-          "stars": 44476,
-          "trend": 233,
+          "stars": 44481,
+          "trend": 238,
           "trendDays": 28,
           "score": 77,
           "license": "Apache-2.0",
-          "lastCommit": "2026-12-07T11:40:16Z",
+          "lastCommit": "2026-12-07T22:45:58Z",
           "lastRelease": "2026-12-05T02:07:10Z",
           "archived": false,
           "status": "active",
@@ -1974,7 +1974,7 @@
             ],
             [
               "2026-12-07",
-              44476
+              44481
             ]
           ]
         },
@@ -1985,8 +1985,8 @@
           "description": "Define-by-run API with pruning, distributed execution, and a dashboard - the most widely adopted HPO framework.",
           "tagline": "Most widely adopted HPO framework with pruning",
           "note": "",
-          "stars": 15162,
-          "trend": 139,
+          "stars": 15164,
+          "trend": 141,
           "trendDays": 28,
           "score": 74,
           "license": "MIT",
@@ -2060,7 +2060,7 @@
             ],
             [
               "2026-12-07",
-              15162
+              15164
             ]
           ]
         },
@@ -2160,7 +2160,7 @@
           "trendDays": 28,
           "score": 68,
           "license": "MIT",
-          "lastCommit": "2026-12-04T17:28:57Z",
+          "lastCommit": "2026-12-07T20:57:22Z",
           "lastRelease": "2026-06-08T22:13:44Z",
           "archived": false,
           "status": "active",
@@ -3520,8 +3520,8 @@
           "description": "Library that prepares dataframes for scikit-learn, with TableVectorizer and tabular_pipeline automatically encoding dates, categories, strings, and text columns into numeric features and joining or deduplicating messy tables.",
           "tagline": "Automatic dataframe featurization for scikit-learn pipelines",
           "note": "",
-          "stars": 1674,
-          "trend": 5,
+          "stars": 1675,
+          "trend": 6,
           "trendDays": 28,
           "score": 65,
           "license": "BSD-3-Clause",
@@ -3558,7 +3558,7 @@
             ],
             [
               "2026-12-07",
-              1674
+              1675
             ]
           ]
         }
@@ -3576,12 +3576,12 @@
           "description": "Tabular foundation model that predicts in a single forward pass without per-dataset training and outperforms tuned gradient-boosted trees on small and medium tables (Nature). Recent versions scale to a million rows; the code is Apache-2.0 while newer model weights carry a non-commercial license, with commercial licensing from Prior Labs.",
           "tagline": "Beats tuned XGBoost in 2.8 seconds flat",
           "note": "",
-          "stars": 8608,
-          "trend": 211,
+          "stars": 8609,
+          "trend": 212,
           "trendDays": 28,
           "score": 75,
           "license": "Apache-2.0",
-          "lastCommit": "2026-12-04T10:30:32Z",
+          "lastCommit": "2026-12-07T15:42:43Z",
           "lastRelease": "2026-11-26T19:43:21Z",
           "archived": false,
           "status": "active",
@@ -3651,7 +3651,7 @@
             ],
             [
               "2026-12-07",
-              8608
+              8609
             ]
           ]
         },
@@ -4175,8 +4175,8 @@
           "description": "Pretrained tabular foundation model from Google Research for regression and classification without per-dataset training.",
           "tagline": "Pretrained tabular foundation model from Google",
           "note": "",
-          "stars": 2870,
-          "trend": 28,
+          "stars": 2871,
+          "trend": 29,
           "trendDays": 28,
           "score": 64,
           "license": "Apache-2.0",
@@ -4252,7 +4252,7 @@
             ],
             [
               "2026-12-07",
-              2870
+              2871
             ]
           ]
         }
@@ -4270,8 +4270,8 @@
           "description": "Benchmark using 75 Kaggle competitions to evaluate ML engineering agents (OpenAI).",
           "tagline": "75 Kaggle competitions for evaluating ML agents",
           "note": "Quiet - no commits for 6+ months.",
-          "stars": 1812,
-          "trend": 19,
+          "stars": 1813,
+          "trend": 20,
           "trendDays": 28,
           "score": 48,
           "license": "Other",
@@ -4347,7 +4347,7 @@
             ],
             [
               "2026-12-07",
-              1812
+              1813
             ]
           ]
         },
@@ -4885,8 +4885,8 @@
           "description": "Unified fine-tuning framework for 100+ LLMs and VLMs with Full, LoRA, QLoRA, and DoRA methods plus web UI (ACL 2024).",
           "tagline": "Unified fine-tuning for 100+ LLMs with web UI",
           "note": "",
-          "stars": 76433,
-          "trend": 471,
+          "stars": 76434,
+          "trend": 472,
           "trendDays": 28,
           "score": 79,
           "license": "Apache-2.0",
@@ -4962,7 +4962,7 @@
             ],
             [
               "2026-12-07",
-              76433
+              76434
             ]
           ]
         },
@@ -4973,12 +4973,12 @@
           "description": "Fine-tune LLMs, TTS, and embedding models 2x faster with 70% less VRAM through optimized kernels, now with a desktop app for running and training models.",
           "tagline": "Fine-tune LLMs 2x faster with 70% less VRAM",
           "note": "",
-          "stars": 81981,
-          "trend": 2733,
+          "stars": 82091,
+          "trend": 2843,
           "trendDays": 28,
           "score": 85,
           "license": "Apache-2.0",
-          "lastCommit": "2026-12-07T16:01:07Z",
+          "lastCommit": "2026-12-07T22:36:30Z",
           "lastRelease": "2026-12-07T13:00:03Z",
           "archived": false,
           "status": "active",
@@ -5050,7 +5050,7 @@
             ],
             [
               "2026-12-07",
-              81981
+              82091
             ]
           ]
         },
@@ -5061,8 +5061,8 @@
           "description": "Standard library for parameter-efficient fine-tuning - LoRA, QLoRA, Spectrum, and more. Deeply integrated with the Hugging Face ecosystem.",
           "tagline": "Standard LoRA and parameter-efficient fine-tuning library",
           "note": "",
-          "stars": 21955,
-          "trend": 75,
+          "stars": 21958,
+          "trend": 78,
           "trendDays": 28,
           "score": 74,
           "license": "Apache-2.0",
@@ -5138,7 +5138,7 @@
             ],
             [
               "2026-12-07",
-              21955
+              21958
             ]
           ]
         },
@@ -5149,12 +5149,12 @@
           "description": "Transformer Reinforcement Learning with SFT, DPO, RLHF, and GRPO trainers for alignment and preference tuning (Hugging Face).",
           "tagline": "RLHF, DPO, and GRPO trainers for LLM alignment",
           "note": "",
-          "stars": 19919,
-          "trend": 223,
+          "stars": 19922,
+          "trend": 226,
           "trendDays": 28,
           "score": 75,
           "license": "Apache-2.0",
-          "lastCommit": "2026-12-07T10:55:07Z",
+          "lastCommit": "2026-12-07T21:23:04Z",
           "lastRelease": "2026-11-25T17:28:02Z",
           "archived": false,
           "status": "active",
@@ -5226,7 +5226,7 @@
             ],
             [
               "2026-12-07",
-              19919
+              19922
             ]
           ]
         },
@@ -5237,8 +5237,8 @@
           "description": "Recipes for pretraining, fine-tuning, and deploying 20+ LLM architectures on your own data (Lightning AI).",
           "tagline": "Pretrain, fine-tune, and deploy 20+ LLM architectures",
           "note": "",
-          "stars": 13775,
-          "trend": 29,
+          "stars": 13776,
+          "trend": 30,
           "trendDays": 28,
           "score": 72,
           "license": "Apache-2.0",
@@ -5313,7 +5313,7 @@
             ],
             [
               "2026-12-07",
-              13775
+              13776
             ]
           ]
         },
@@ -5324,12 +5324,12 @@
           "description": "Production-grade fine-tuning with multi-GPU support, sequence parallelism, and multimodal capabilities.",
           "tagline": "Production-grade multi-GPU fine-tuning framework",
           "note": "",
-          "stars": 12779,
-          "trend": 104,
+          "stars": 12781,
+          "trend": 106,
           "trendDays": 28,
           "score": 73,
           "license": "Apache-2.0",
-          "lastCommit": "2026-12-07T15:14:39Z",
+          "lastCommit": "2026-12-07T17:31:10Z",
           "lastRelease": "2026-10-27T09:57:05Z",
           "archived": false,
           "status": "active",
@@ -5397,7 +5397,7 @@
             ],
             [
               "2026-12-07",
-              12779
+              12781
             ]
           ]
         },
@@ -5495,8 +5495,8 @@
           "description": "Native PyTorch library for fine-tuning LLMs with composable building blocks and YAML configs (Meta).",
           "tagline": "Native PyTorch LLM fine-tuning with YAML configs",
           "note": "No longer actively maintained upstream; TRL and Axolotl cover post-training for new work.",
-          "stars": 5829,
-          "trend": 10,
+          "stars": 5830,
+          "trend": 11,
           "trendDays": 28,
           "score": 63,
           "license": "BSD-3-Clause",
@@ -5569,7 +5569,7 @@
             ],
             [
               "2026-12-07",
-              5829
+              5830
             ]
           ]
         },
@@ -5838,12 +5838,12 @@
           "description": "Hugging Face's end-to-end library for robotics learning with pretrained policies, datasets, and simulation environments for imitation and RL.",
           "tagline": "End-to-end learning for robotics",
           "note": "",
-          "stars": 29278,
-          "trend": 505,
+          "stars": 29282,
+          "trend": 509,
           "trendDays": 28,
           "score": 78,
           "license": "Apache-2.0",
-          "lastCommit": "2026-12-03T17:35:32Z",
+          "lastCommit": "2026-12-07T17:01:09Z",
           "lastRelease": "2026-11-05T17:13:20Z",
           "archived": false,
           "status": "active",
@@ -5911,7 +5911,7 @@
             ],
             [
               "2026-12-07",
-              29278
+              29282
             ]
           ]
         },
@@ -5922,8 +5922,8 @@
           "description": "Trainer that turns agent execution traces into reinforcement-learning signal, optimizing the underlying models with almost zero changes to existing agent code - works with any agent framework (Microsoft).",
           "tagline": "Train and optimize agents with reinforcement learning",
           "note": "",
-          "stars": 19036,
-          "trend": 106,
+          "stars": 19038,
+          "trend": 108,
           "trendDays": 28,
           "score": 74,
           "license": "MIT",
@@ -5998,7 +5998,7 @@
             ],
             [
               "2026-12-07",
-              19036
+              19038
             ]
           ]
         },
@@ -6009,8 +6009,8 @@
           "description": "Flexible and efficient reinforcement-learning post-training framework for LLMs (HybridFlow), combining FSDP or Megatron training with vLLM or SGLang rollouts (originated at ByteDance Seed).",
           "tagline": "Flexible RL post-training framework for LLMs",
           "note": "",
-          "stars": 24484,
-          "trend": 309,
+          "stars": 24485,
+          "trend": 310,
           "trendDays": 28,
           "score": 76,
           "license": "Apache-2.0",
@@ -6044,7 +6044,7 @@
             ],
             [
               "2026-12-07",
-              24484
+              24485
             ]
           ]
         },
@@ -6163,8 +6163,8 @@
           "trendDays": 28,
           "score": 71,
           "license": "Apache-2.0",
-          "lastCommit": "2026-12-05T08:24:26Z",
-          "lastRelease": "2026-12-03T19:41:55Z",
+          "lastCommit": "2026-12-07T21:56:36Z",
+          "lastRelease": "2026-12-07T18:24:04Z",
           "archived": false,
           "status": "active",
           "bucket": "live",
@@ -6210,12 +6210,12 @@
           "description": "Agent Reinforcement Trainer: trains multi-step LLM agents on real tasks with GRPO using trajectories from their own runs.",
           "tagline": "GRPO training for multi-step agents",
           "note": "",
-          "stars": 10913,
-          "trend": 64,
+          "stars": 10912,
+          "trend": 63,
           "trendDays": 28,
           "score": 72,
           "license": "Apache-2.0",
-          "lastCommit": "2026-12-04T23:35:38Z",
+          "lastCommit": "2026-12-07T22:45:42Z",
           "lastRelease": "2026-11-04T22:54:31Z",
           "archived": false,
           "status": "active",
@@ -6251,7 +6251,7 @@
             ],
             [
               "2026-12-07",
-              10913
+              10912
             ]
           ]
         },
@@ -6292,8 +6292,8 @@
           "description": "Declarative framework replacing hand-written prompts with automatic optimizers - GPT-3.5 with DSPy outperforms expert prompts by up to 46% (Stanford NLP).",
           "tagline": "Automatic prompt optimizers replacing hand-written prompts",
           "note": "",
-          "stars": 39413,
-          "trend": 428,
+          "stars": 39418,
+          "trend": 433,
           "trendDays": 28,
           "score": 78,
           "license": "MIT",
@@ -6367,7 +6367,7 @@
             ],
             [
               "2026-12-07",
-              39413
+              39418
             ]
           ]
         },
@@ -6465,10 +6465,10 @@
           "description": "Automatic differentiation via text feedback, enabling gradient-like optimization of compound AI systems (Nature 2024).",
           "tagline": "Gradient-like optimization of AI via text feedback",
           "note": "GEPA and DSPy carry this line of work forward.",
-          "stars": 3811,
-          "trend": 23,
+          "stars": 3812,
+          "trend": 24,
           "trendDays": 28,
-          "score": 53,
+          "score": 54,
           "license": "MIT",
           "lastCommit": "2025-07-25T14:28:37Z",
           "lastRelease": "2024-12-15T14:06:27Z",
@@ -6540,7 +6540,7 @@
             ],
             [
               "2026-12-07",
-              3811
+              3812
             ]
           ]
         },
@@ -6551,8 +6551,8 @@
           "description": "Genetic-Pareto reflective prompt optimizer - outperforms RL methods like GRPO by up to 20% while using 35x fewer rollouts; available as dspy.GEPA (ICLR 2026 Oral).",
           "tagline": "Reflective Pareto prompt evolution, ICLR 2026 Oral",
           "note": "",
-          "stars": 7725,
-          "trend": 375,
+          "stars": 7730,
+          "trend": 380,
           "trendDays": 28,
           "score": 79,
           "license": "MIT",
@@ -6626,7 +6626,7 @@
             ],
             [
               "2026-12-07",
-              7725
+              7730
             ]
           ]
         },
@@ -7041,12 +7041,12 @@
           "description": "Multi-agent framework orchestrating role-playing specialist agents for complex AI workflows.",
           "tagline": "Role-playing specialist agents for complex workflows",
           "note": "",
-          "stars": 61610,
-          "trend": 918,
+          "stars": 61613,
+          "trend": 921,
           "trendDays": 28,
           "score": 80,
           "license": "MIT",
-          "lastCommit": "2026-12-07T11:01:19Z",
+          "lastCommit": "2026-12-07T19:05:41Z",
           "lastRelease": "2026-12-04T22:04:00Z",
           "archived": false,
           "status": "active",
@@ -7117,7 +7117,7 @@
             ],
             [
               "2026-12-07",
-              61610
+              61613
             ]
           ]
         },
@@ -7133,7 +7133,7 @@
           "trendDays": 28,
           "score": 71,
           "license": "Apache-2.0",
-          "lastCommit": "2026-12-07T15:31:43Z",
+          "lastCommit": "2026-12-07T20:11:23Z",
           "lastRelease": "2026-12-06T21:28:43Z",
           "archived": false,
           "status": "active",
@@ -7216,8 +7216,8 @@
           "description": "LangChain's graph-based runtime for building stateful, resilient agents with checkpointing, human-in-the-loop, and controllable multi-actor workflows.",
           "tagline": "Stateful graph runtime for agents",
           "note": "",
-          "stars": 45955,
-          "trend": 1248,
+          "stars": 45964,
+          "trend": 1257,
           "trendDays": 28,
           "score": 81,
           "license": "MIT",
@@ -7293,7 +7293,7 @@
             ],
             [
               "2026-12-07",
-              45955
+              45964
             ]
           ]
         },
@@ -7304,12 +7304,12 @@
           "description": "Agent framework from the Pydantic team that brings typed validation, dependency injection, and structured outputs to LLM apps across providers.",
           "tagline": "Typed agents the Pydantic way",
           "note": "",
-          "stars": 21576,
-          "trend": 471,
+          "stars": 21584,
+          "trend": 479,
           "trendDays": 28,
           "score": 78,
           "license": "MIT",
-          "lastCommit": "2026-12-07T15:00:18Z",
+          "lastCommit": "2026-12-07T17:09:19Z",
           "lastRelease": "2026-12-04T21:37:44Z",
           "archived": false,
           "status": "active",
@@ -7379,7 +7379,7 @@
             ],
             [
               "2026-12-07",
-              21576
+              21584
             ]
           ]
         },
@@ -7390,8 +7390,8 @@
           "description": "Hugging Face's minimalist agent library where agents reason by writing and executing Python code rather than emitting JSON tool calls.",
           "tagline": "Barebones code-writing agents library",
           "note": "",
-          "stars": 30709,
-          "trend": 428,
+          "stars": 30711,
+          "trend": 430,
           "trendDays": 28,
           "score": 78,
           "license": "Apache-2.0",
@@ -7464,7 +7464,7 @@
             ],
             [
               "2026-12-07",
-              30709
+              30711
             ]
           ]
         },
@@ -7475,12 +7475,12 @@
           "description": "Google's code-first Python toolkit for building, evaluating, and deploying production AI agents with the same stack powering Gemini and Agentspace.",
           "tagline": "Google's production agent development kit",
           "note": "",
-          "stars": 22584,
-          "trend": 422,
+          "stars": 22591,
+          "trend": 429,
           "trendDays": 28,
           "score": 77,
           "license": "Apache-2.0",
-          "lastCommit": "2026-12-07T08:32:05Z",
+          "lastCommit": "2026-12-07T21:06:45Z",
           "lastRelease": "2026-12-03T19:30:36Z",
           "archived": false,
           "status": "active",
@@ -7552,7 +7552,7 @@
             ],
             [
               "2026-12-07",
-              22584
+              22591
             ]
           ]
         },
@@ -7563,8 +7563,8 @@
           "description": "Universal memory layer that gives AI agents persistent, personalized long-term memory with extraction, retrieval, and graph-backed storage.",
           "tagline": "Universal memory layer for agents",
           "note": "",
-          "stars": 70169,
-          "trend": 1468,
+          "stars": 70178,
+          "trend": 1477,
           "trendDays": 28,
           "score": 82,
           "license": "Apache-2.0",
@@ -7640,7 +7640,7 @@
             ],
             [
               "2026-12-07",
-              70169
+              70178
             ]
           ]
         },
@@ -7651,8 +7651,8 @@
           "description": "Playwright-powered agent harness that makes websites accessible to LLMs so they can navigate, fill forms, and automate tasks across real browsers.",
           "tagline": "LLM-driven browser automation framework",
           "note": "",
-          "stars": 122967,
-          "trend": 2527,
+          "stars": 122983,
+          "trend": 2543,
           "trendDays": 28,
           "score": 84,
           "license": "MIT",
@@ -7727,7 +7727,7 @@
             ],
             [
               "2026-12-07",
-              122967
+              122983
             ]
           ]
         },
@@ -7738,12 +7738,12 @@
           "description": "Open-source secure cloud sandboxes that give AI agents isolated Linux VMs to run generated code, browsers, and real-world developer tools.",
           "tagline": "Secure code sandboxes for agents",
           "note": "",
-          "stars": 15161,
-          "trend": 378,
+          "stars": 15162,
+          "trend": 379,
           "trendDays": 28,
           "score": 77,
           "license": "Apache-2.0",
-          "lastCommit": "2026-12-04T13:39:43Z",
+          "lastCommit": "2026-12-07T19:07:49Z",
           "lastRelease": "2026-11-30T17:41:18Z",
           "archived": false,
           "status": "active",
@@ -7815,7 +7815,7 @@
             ],
             [
               "2026-12-07",
-              15161
+              15162
             ]
           ]
         },
@@ -7826,8 +7826,8 @@
           "description": "Microsoft Research prototype for a human-centered web agent with co-planning, action previews, and transparent browser control built on AutoGen.",
           "tagline": "Human-in-the-loop web agent prototype",
           "note": "Quiet - minimal recent development.",
-          "stars": 10133,
-          "trend": 23,
+          "stars": 10134,
+          "trend": 24,
           "trendDays": 28,
           "score": 64,
           "license": "MIT",
@@ -7902,7 +7902,7 @@
             ],
             [
               "2026-12-07",
-              10133
+              10134
             ]
           ]
         },
@@ -7913,12 +7913,12 @@
           "description": "Unified 1.0 SDK (April 2026) that merges Semantic Kernel and AutoGen into a single production-ready framework for agents and multi-agent workflows (Microsoft).",
           "tagline": "Unified Semantic Kernel plus AutoGen successor",
           "note": "GitHub dropped its stars when Microsoft briefly made the repository private during a security review, so the star count restarted from zero and says nothing about adoption.",
-          "stars": 202,
+          "stars": 207,
           "trend": null,
           "trendDays": null,
-          "score": 44,
+          "score": 69,
           "license": "MIT",
-          "lastCommit": "2026-12-07T14:31:53Z",
+          "lastCommit": "2026-12-07T18:33:49Z",
           "lastRelease": "2026-11-13T08:28:16Z",
           "archived": false,
           "status": "active",
@@ -7936,7 +7936,7 @@
             ],
             [
               "2026-12-07",
-              202
+              207
             ]
           ]
         },
@@ -7947,12 +7947,12 @@
           "description": "Lightweight framework for multi-agent workflows with handoffs, guardrails, tracing, and voice-agent support across Python and JavaScript (OpenAI).",
           "tagline": "OpenAI's multi-agent and voice-agent SDK",
           "note": "",
-          "stars": 31078,
-          "trend": 498,
+          "stars": 31081,
+          "trend": 501,
           "trendDays": 28,
           "score": 78,
           "license": "MIT",
-          "lastCommit": "2026-12-07T07:15:08Z",
+          "lastCommit": "2026-12-07T20:28:59Z",
           "lastRelease": "2026-12-01T18:40:44Z",
           "archived": false,
           "status": "active",
@@ -8024,7 +8024,7 @@
             ],
             [
               "2026-12-07",
-              31078
+              31081
             ]
           ]
         },
@@ -8035,12 +8035,12 @@
           "description": "Model-driven SDK that builds agents in a few lines of code - 14M+ downloads, Python and TypeScript builds, deploys to Bedrock AgentCore, Lambda, Fargate, or Kubernetes (AWS).",
           "tagline": "AWS model-driven agents SDK, 14M downloads",
           "note": "",
-          "stars": 9416,
-          "trend": 327,
+          "stars": 9421,
+          "trend": 332,
           "trendDays": 28,
           "score": 77,
           "license": "Apache-2.0",
-          "lastCommit": "2026-12-07T15:24:16Z",
+          "lastCommit": "2026-12-07T22:44:08Z",
           "lastRelease": "2026-12-04T18:37:05Z",
           "archived": false,
           "status": "active",
@@ -8112,7 +8112,7 @@
             ],
             [
               "2026-12-07",
-              9416
+              9421
             ]
           ]
         },
@@ -8123,12 +8123,12 @@
           "description": "Self-hosted personal AI assistant that answers on 15+ channels you already use - WhatsApp, Telegram, Slack, Discord, iMessage - with voice on macOS/iOS/Android and a live Canvas. The fastest-growing open-source project of 2026.",
           "tagline": "Self-hosted personal AI assistant on your channels",
           "note": "",
-          "stars": 395784,
-          "trend": 1538,
+          "stars": 395808,
+          "trend": 1562,
           "trendDays": 28,
           "score": 85,
           "license": "MIT",
-          "lastCommit": "2026-12-07T16:03:23Z",
+          "lastCommit": "2026-12-07T22:48:59Z",
           "lastRelease": "2026-12-07T00:27:40Z",
           "archived": false,
           "status": "active",
@@ -8198,7 +8198,7 @@
             ],
             [
               "2026-12-07",
-              395784
+              395808
             ]
           ]
         },
@@ -8209,12 +8209,12 @@
           "description": "Self-improving agent with a built-in learning loop - it creates skills from experience, searches its own past conversations, and builds a model of you across sessions. Runs anywhere from a $5 VPS to a GPU cluster (Nous Research).",
           "tagline": "Self-improving agent that learns skills from experience",
           "note": "",
-          "stars": 268944,
-          "trend": 6919,
+          "stars": 269007,
+          "trend": 6982,
           "trendDays": 28,
           "score": 88,
           "license": "MIT",
-          "lastCommit": "2026-12-07T15:13:51Z",
+          "lastCommit": "2026-12-07T22:49:07Z",
           "lastRelease": "2026-12-02T05:35:59Z",
           "archived": false,
           "status": "active",
@@ -8285,7 +8285,7 @@
             ],
             [
               "2026-12-07",
-              268944
+              269007
             ]
           ]
         },
@@ -8296,8 +8296,8 @@
           "description": "The project that ignited the autonomous-agent wave in 2023, now a full platform for building, deploying, and monitoring continuous agents with a visual workflow builder.",
           "tagline": "The original autonomous agent, now a platform",
           "note": "",
-          "stars": 188331,
-          "trend": 359,
+          "stars": 188340,
+          "trend": 368,
           "trendDays": 28,
           "score": 78,
           "license": "Other",
@@ -8371,7 +8371,7 @@
             ],
             [
               "2026-12-07",
-              188331
+              188340
             ]
           ]
         },
@@ -8382,12 +8382,12 @@
           "description": "Production-ready platform for building agentic workflows visually, with built-in RAG pipelines, model management, and observability. The go-to self-hosted choice for shipping LLM apps without glue code.",
           "tagline": "Visual platform for production agentic workflows",
           "note": "",
-          "stars": 162572,
-          "trend": 1799,
+          "stars": 162595,
+          "trend": 1822,
           "trendDays": 28,
           "score": 79,
           "license": "Other",
-          "lastCommit": "2026-12-07T15:32:37Z",
+          "lastCommit": "2026-12-07T22:27:31Z",
           "lastRelease": "2026-11-18T09:55:28Z",
           "archived": false,
           "status": "active",
@@ -8459,7 +8459,7 @@
             ],
             [
               "2026-12-07",
-              162572
+              162595
             ]
           ]
         },
@@ -8470,12 +8470,12 @@
           "description": "The framework that defined LLM application development, now an agent engineering platform with the largest integration ecosystem in the space. Pairs with LangGraph when you need production-grade control.",
           "tagline": "The original LLM framework, evolved for agents",
           "note": "",
-          "stars": 150472,
-          "trend": 1195,
+          "stars": 150490,
+          "trend": 1213,
           "trendDays": 28,
           "score": 82,
           "license": "MIT",
-          "lastCommit": "2026-12-07T04:54:36Z",
+          "lastCommit": "2026-12-07T18:20:54Z",
           "lastRelease": "2026-12-07T02:05:32Z",
           "archived": false,
           "status": "active",
@@ -8547,7 +8547,7 @@
             ],
             [
               "2026-12-07",
-              150472
+              150490
             ]
           ]
         },
@@ -8558,8 +8558,8 @@
           "description": "Open-source super-agent harness that orchestrates sub-agents, memory, and sandboxes through extensible skills - the 2.0 rewrite topped GitHub Trending in February 2026 (ByteDance).",
           "tagline": "Super-agent harness with sub-agents and sandboxes",
           "note": "",
-          "stars": 86223,
-          "trend": 1031,
+          "stars": 86231,
+          "trend": 1039,
           "trendDays": 28,
           "score": 81,
           "license": "MIT",
@@ -8635,7 +8635,7 @@
             ],
             [
               "2026-12-07",
-              86223
+              86231
             ]
           ]
         },
@@ -8646,12 +8646,12 @@
           "description": "All-in-one local-first AI workspace - chat with documents, run agents, and keep every byte on your own hardware, with desktop and Docker distributions and multi-user support.",
           "tagline": "Local-first all-in-one agent and RAG workspace",
           "note": "",
-          "stars": 68983,
-          "trend": 873,
+          "stars": 68985,
+          "trend": 875,
           "trendDays": 28,
           "score": 80,
           "license": "MIT",
-          "lastCommit": "2026-12-06T07:59:47Z",
+          "lastCommit": "2026-12-07T22:48:07Z",
           "lastRelease": "2026-11-17T20:38:19Z",
           "archived": false,
           "status": "active",
@@ -8723,7 +8723,7 @@
             ],
             [
               "2026-12-07",
-              68983
+              68985
             ]
           ]
         },
@@ -8734,8 +8734,8 @@
           "description": "Visual drag-and-drop builder for AI agents and LLM workflows - wire up chains, tools, and memory in the browser and deploy as APIs without writing orchestration code.",
           "tagline": "Build AI agents visually, deploy as APIs",
           "note": "Archived upstream after its acquisition by Workday; Langflow and Dify are the maintained visual builders.",
-          "stars": 55607,
-          "trend": 43,
+          "stars": 55608,
+          "trend": 44,
           "trendDays": 28,
           "score": 0,
           "license": "Other",
@@ -8811,7 +8811,7 @@
             ],
             [
               "2026-12-07",
-              55607
+              55608
             ]
           ]
         },
@@ -8822,8 +8822,8 @@
           "description": "Secure and elastic infrastructure for running AI-generated code in isolated sandboxes with near-instant cold starts. The open-source repository is frozen; development continues in Daytona's hosted platform.",
           "tagline": "Elastic secure sandboxes for AI-generated code",
           "note": "Archived upstream after core development went private; E2B is the maintained open-source sandbox.",
-          "stars": 71178,
-          "trend": -163,
+          "stars": 71176,
+          "trend": -165,
           "trendDays": 28,
           "score": 0,
           "license": null,
@@ -8898,7 +8898,7 @@
             ],
             [
               "2026-12-07",
-              71178
+              71176
             ]
           ]
         },
@@ -8909,8 +8909,8 @@
           "description": "Lightweight open-source AI agent for your tools, chats, and workflows - pip-installable and refreshingly small compared to heavyweight agent platforms (HKU Data Science Lab).",
           "tagline": "Lightweight AI agent for tools and workflows",
           "note": "",
-          "stars": 50614,
-          "trend": 640,
+          "stars": 50617,
+          "trend": 643,
           "trendDays": 28,
           "score": 79,
           "license": "MIT",
@@ -8985,7 +8985,7 @@
             ],
             [
               "2026-12-07",
-              50614
+              50617
             ]
           ]
         },
@@ -8996,8 +8996,8 @@
           "description": "Fully local autonomous agent - a self-hosted Manus alternative that thinks, browses the web, and writes code with no API keys and no monthly bill.",
           "tagline": "Fully local autonomous agent, no API bills",
           "note": "",
-          "stars": 27720,
-          "trend": 71,
+          "stars": 27721,
+          "trend": 72,
           "trendDays": 28,
           "score": 74,
           "license": "GPL-3.0",
@@ -9073,7 +9073,7 @@
             ],
             [
               "2026-12-07",
-              27720
+              27721
             ]
           ]
         },
@@ -9084,8 +9084,8 @@
           "description": "Stateful agents framework from the team behind MemGPT - agents get editable long-term memory that persists across sessions, served via REST APIs with a visual development environment.",
           "tagline": "Stateful agents with editable long-term memory",
           "note": "",
-          "stars": 25676,
-          "trend": 281,
+          "stars": 25678,
+          "trend": 283,
           "trendDays": 28,
           "score": 70,
           "license": "Apache-2.0",
@@ -9159,7 +9159,7 @@
             ],
             [
               "2026-12-07",
-              25676
+              25678
             ]
           ]
         },
@@ -9170,13 +9170,13 @@
           "description": "Persistent memory plugin for coding agents - captures what the agent does in a session, compresses it with AI, and injects relevant context into future sessions across Claude Code, Codex, Gemini CLI, OpenCode and others.",
           "tagline": "Persistent compressed memory across coding-agent sessions",
           "note": "",
-          "stars": 122112,
-          "trend": 6773,
+          "stars": 122143,
+          "trend": 6804,
           "trendDays": 28,
           "score": 90,
           "license": "Apache-2.0",
-          "lastCommit": "2026-12-07T16:06:53Z",
-          "lastRelease": "2026-12-07T15:06:10Z",
+          "lastCommit": "2026-12-07T22:22:11Z",
+          "lastRelease": "2026-12-07T19:10:42Z",
           "archived": false,
           "status": "active",
           "bucket": "live",
@@ -9245,7 +9245,7 @@
             ],
             [
               "2026-12-07",
-              122112
+              122143
             ]
           ]
         },
@@ -9256,12 +9256,12 @@
           "description": "Agent memory engine built for learning rather than plain recall - backed by a published paper and SDKs for Python and TypeScript, positioning itself as the post-RAG approach to agent memory.",
           "tagline": "Agent memory that learns, not just remembers",
           "note": "",
-          "stars": 65345,
-          "trend": 5260,
+          "stars": 65373,
+          "trend": 5288,
           "trendDays": 28,
           "score": 90,
           "license": "MIT",
-          "lastCommit": "2026-12-06T15:32:21Z",
+          "lastCommit": "2026-12-07T16:59:28Z",
           "lastRelease": "2026-12-02T14:51:08Z",
           "archived": false,
           "status": "active",
@@ -9332,7 +9332,7 @@
             ],
             [
               "2026-12-07",
-              65345
+              65373
             ]
           ]
         },
@@ -9343,8 +9343,8 @@
           "description": "Full-stack framework (formerly Phidata) for building and operating agent platforms with memory, knowledge, and human-in-the-loop control, known for fast agent instantiation and a built-in UI.",
           "tagline": "Full-stack framework for building agent platforms",
           "note": "",
-          "stars": 43419,
-          "trend": 300,
+          "stars": 43423,
+          "trend": 304,
           "trendDays": 28,
           "score": 77,
           "license": "Apache-2.0",
@@ -9420,7 +9420,7 @@
             ],
             [
               "2026-12-07",
-              43419
+              43423
             ]
           ]
         },
@@ -9431,8 +9431,8 @@
           "description": "Framework for building document agents over private data, covering ingestion, parsing, indexing, and retrieval for RAG and agentic workflows.",
           "tagline": "Document agents and retrieval over private data",
           "note": "",
-          "stars": 53178,
-          "trend": 316,
+          "stars": 53185,
+          "trend": 323,
           "trendDays": 28,
           "score": 78,
           "license": "MIT",
@@ -9508,7 +9508,7 @@
             ],
             [
               "2026-12-07",
-              53178
+              53185
             ]
           ]
         },
@@ -9519,12 +9519,12 @@
           "description": "Orchestration framework for production LLM applications, composing retrieval, routing, memory, and generation into explicit modular pipelines.",
           "tagline": "Modular pipelines for production LLM apps",
           "note": "",
-          "stars": 27178,
-          "trend": 215,
+          "stars": 27182,
+          "trend": 219,
           "trendDays": 28,
           "score": 76,
           "license": "Apache-2.0",
-          "lastCommit": "2026-12-07T15:48:58Z",
+          "lastCommit": "2026-12-07T16:45:32Z",
           "lastRelease": "2026-11-10T12:34:55Z",
           "archived": false,
           "status": "active",
@@ -9596,7 +9596,7 @@
             ],
             [
               "2026-12-07",
-              27178
+              27182
             ]
           ]
         },
@@ -9607,12 +9607,12 @@
           "description": "TypeScript framework for AI agents with typed workflows, tool calling, memory, and evaluations, deployable to standard Node and edge runtimes.",
           "tagline": "TypeScript agent framework with typed workflows",
           "note": "",
-          "stars": 30059,
-          "trend": 625,
+          "stars": 30066,
+          "trend": 632,
           "trendDays": 28,
           "score": 75,
           "license": "Other",
-          "lastCommit": "2026-12-07T15:53:10Z",
+          "lastCommit": "2026-12-07T22:33:48Z",
           "lastRelease": "2026-12-03T01:00:05Z",
           "archived": false,
           "status": "active",
@@ -9684,7 +9684,7 @@
             ],
             [
               "2026-12-07",
-              30059
+              30066
             ]
           ]
         },
@@ -9695,8 +9695,8 @@
           "description": "Platform for building and deploying AI agents and workflows with a visual canvas, Python-extensible components, and built-in API and MCP servers that expose every flow as a tool.",
           "tagline": "Visual builder for agents and workflows",
           "note": "",
-          "stars": 157141,
-          "trend": 663,
+          "stars": 157146,
+          "trend": 668,
           "trendDays": 28,
           "score": 82,
           "license": "MIT",
@@ -9736,7 +9736,7 @@
             ],
             [
               "2026-12-07",
-              157141
+              157146
             ]
           ]
         },
@@ -9747,12 +9747,12 @@
           "description": "TypeScript toolkit from the creators of Next.js with a unified provider API, tool calling, streaming UI hooks, and built-in agent abstractions.",
           "tagline": "TypeScript toolkit for AI apps and agents",
           "note": "",
-          "stars": 28431,
-          "trend": 594,
+          "stars": 28434,
+          "trend": 597,
           "trendDays": 28,
           "score": 75,
           "license": "Other",
-          "lastCommit": "2026-12-04T21:59:17Z",
+          "lastCommit": "2026-12-07T21:48:16Z",
           "lastRelease": "2026-12-04T22:07:16Z",
           "archived": false,
           "status": "active",
@@ -9788,7 +9788,7 @@
             ],
             [
               "2026-12-07",
-              28431
+              28434
             ]
           ]
         },
@@ -9804,7 +9804,7 @@
           "trendDays": 28,
           "score": 75,
           "license": "MIT",
-          "lastCommit": "2026-12-05T00:22:55Z",
+          "lastCommit": "2026-12-07T21:33:51Z",
           "lastRelease": "2026-12-04T20:32:18Z",
           "archived": false,
           "status": "active",
@@ -9845,12 +9845,12 @@
           "description": "Batteries-included, model-agnostic agent harness from LangChain, built on LangGraph, with planning, subagents, filesystem tools, and defaults tuned for long-horizon work.",
           "tagline": "Batteries-included long-horizon agent harness on LangGraph",
           "note": "",
-          "stars": 31847,
-          "trend": 700,
+          "stars": 31852,
+          "trend": 705,
           "trendDays": 28,
           "score": 79,
           "license": "MIT",
-          "lastCommit": "2026-12-07T15:41:54Z",
+          "lastCommit": "2026-12-07T20:34:29Z",
           "lastRelease": "2026-12-07T00:37:09Z",
           "archived": false,
           "status": "active",
@@ -9885,7 +9885,7 @@
             ],
             [
               "2026-12-07",
-              31847
+              31852
             ]
           ]
         },
@@ -9896,12 +9896,12 @@
           "description": "Browserbase's SDK for AI browser automation that mixes natural-language actions with Playwright code, with extraction, caching, and self-healing steps.",
           "tagline": "AI browser automation SDK mixing code and prompts",
           "note": "",
-          "stars": 26281,
-          "trend": 288,
+          "stars": 26283,
+          "trend": 290,
           "trendDays": 28,
           "score": 76,
           "license": "MIT",
-          "lastCommit": "2026-12-04T19:17:50Z",
+          "lastCommit": "2026-12-07T17:49:23Z",
           "lastRelease": "2026-11-18T23:19:00Z",
           "archived": false,
           "status": "active",
@@ -9937,7 +9937,7 @@
             ],
             [
               "2026-12-07",
-              26281
+              26283
             ]
           ]
         },
@@ -9948,8 +9948,8 @@
           "description": "Framework for building real-time, temporally aware knowledge graphs that give AI agents evolving memory, developed by Zep.",
           "tagline": "Temporal knowledge-graph memory for agents",
           "note": "",
-          "stars": 33372,
-          "trend": 689,
+          "stars": 33377,
+          "trend": 694,
           "trendDays": 28,
           "score": 79,
           "license": "Apache-2.0",
@@ -9987,7 +9987,7 @@
             ],
             [
               "2026-12-07",
-              33372
+              33377
             ]
           ]
         },
@@ -10050,12 +10050,12 @@
           "description": "Framework for building realtime voice, video, and multimodal AI agents on the LiveKit WebRTC stack, with STT, LLM, and TTS pipelines and telephony support.",
           "tagline": "Realtime voice and video agent framework",
           "note": "",
-          "stars": 15508,
-          "trend": 351,
+          "stars": 15513,
+          "trend": 356,
           "trendDays": 28,
           "score": 77,
           "license": "Apache-2.0",
-          "lastCommit": "2026-12-07T13:49:43Z",
+          "lastCommit": "2026-12-07T21:07:57Z",
           "lastRelease": "2026-12-02T18:37:13Z",
           "archived": false,
           "status": "active",
@@ -10091,7 +10091,7 @@
             ],
             [
               "2026-12-07",
-              15508
+              15513
             ]
           ]
         },
@@ -10102,12 +10102,12 @@
           "description": "Open-source Python framework for voice agents and realtime multimodal apps, composing transports, STT, LLM, and TTS services into streaming pipelines (maintained by Daily).",
           "tagline": "Python framework for realtime voice agents",
           "note": "",
-          "stars": 17645,
-          "trend": 487,
+          "stars": 17651,
+          "trend": 493,
           "trendDays": 28,
           "score": 78,
           "license": "BSD-2-Clause",
-          "lastCommit": "2026-12-07T14:07:39Z",
+          "lastCommit": "2026-12-07T21:11:32Z",
           "lastRelease": "2026-12-05T06:26:55Z",
           "archived": false,
           "status": "active",
@@ -10141,7 +10141,7 @@
             ],
             [
               "2026-12-07",
-              17645
+              17651
             ]
           ]
         }
@@ -10159,12 +10159,12 @@
           "description": "Open-source platform for AI software development agents with a CLI, local GUI, SDK, and cloud deployment, and a leading open-source result on SWE-bench.",
           "tagline": "Open-source platform for AI software development agents",
           "note": "",
-          "stars": 95067,
-          "trend": 2020,
+          "stars": 95090,
+          "trend": 2043,
           "trendDays": 28,
           "score": 83,
           "license": "MIT",
-          "lastCommit": "2026-12-07T14:53:59Z",
+          "lastCommit": "2026-12-07T22:18:03Z",
           "lastRelease": "2026-12-07T10:13:23Z",
           "archived": false,
           "status": "active",
@@ -10236,7 +10236,7 @@
             ],
             [
               "2026-12-07",
-              95067
+              95090
             ]
           ]
         },
@@ -10247,8 +10247,8 @@
           "description": "AI pair programmer in the terminal that edits code directly in your local repository.",
           "tagline": "AI pair programmer editing your local repository",
           "note": "Quiet - no commits for 6+ months.",
-          "stars": 50387,
-          "trend": 352,
+          "stars": 50392,
+          "trend": 357,
           "trendDays": 28,
           "score": 66,
           "license": "Apache-2.0",
@@ -10324,7 +10324,7 @@
             ],
             [
               "2026-12-07",
-              50387
+              50392
             ]
           ]
         },
@@ -10335,8 +10335,8 @@
           "description": "Autonomous agent that solves real GitHub issues by reading, editing, and testing code (NeurIPS 2024).",
           "tagline": "Autonomous agent solving real GitHub issues",
           "note": "Its maintainers say mini-swe-agent has superseded it and recommend that for new work.",
-          "stars": 20936,
-          "trend": 170,
+          "stars": 20938,
+          "trend": 172,
           "trendDays": 28,
           "score": 60,
           "license": "MIT",
@@ -10409,7 +10409,7 @@
             ],
             [
               "2026-12-07",
-              20936
+              20938
             ]
           ]
         },
@@ -10420,8 +10420,8 @@
           "description": "Minimalist roughly 100-line coding agent from the SWE-agent team that matches SWE-agent's benchmark performance with far simpler code, and is now the team's primary agent.",
           "tagline": "100-line agent that supersedes SWE-agent",
           "note": "",
-          "stars": 10382,
-          "trend": 914,
+          "stars": 10392,
+          "trend": 924,
           "trendDays": 28,
           "score": 80,
           "license": "MIT",
@@ -10495,7 +10495,7 @@
             ],
             [
               "2026-12-07",
-              10382
+              10392
             ]
           ]
         },
@@ -10597,7 +10597,7 @@
           "trendDays": 28,
           "score": 80,
           "license": "Apache-2.0",
-          "lastCommit": "2026-12-01T18:19:36Z",
+          "lastCommit": "2026-12-07T20:56:36Z",
           "lastRelease": "2026-11-26T09:57:49Z",
           "archived": false,
           "status": "active",
@@ -10768,12 +10768,12 @@
           "description": "Terminal-native AI coding agent that is model-agnostic and scriptable for headless workflows, breakout 2026 OSS entry.",
           "tagline": "Terminal-native, model-agnostic coding agent",
           "note": "",
-          "stars": 231584,
-          "trend": 5944,
+          "stars": 231631,
+          "trend": 5991,
           "trendDays": 28,
           "score": 87,
           "license": "MIT",
-          "lastCommit": "2026-12-07T15:53:10Z",
+          "lastCommit": "2026-12-07T22:33:03Z",
           "lastRelease": "2026-12-04T23:55:08Z",
           "archived": false,
           "status": "active",
@@ -10844,7 +10844,7 @@
             ],
             [
               "2026-12-07",
-              231584
+              231631
             ]
           ]
         },
@@ -10855,12 +10855,12 @@
           "description": "Local, extensible AI agent that handles complex engineering tasks end-to-end via the Model Context Protocol.",
           "tagline": "Local MCP-based engineering agent",
           "note": "",
-          "stars": 57394,
-          "trend": 988,
+          "stars": 57408,
+          "trend": 1002,
           "trendDays": 28,
           "score": 80,
           "license": "Apache-2.0",
-          "lastCommit": "2026-12-04T15:59:19Z",
+          "lastCommit": "2026-12-07T22:27:28Z",
           "lastRelease": "2026-12-04T18:39:36Z",
           "archived": false,
           "status": "active",
@@ -10929,7 +10929,7 @@
             ],
             [
               "2026-12-07",
-              57394
+              57408
             ]
           ]
         },
@@ -10940,12 +10940,12 @@
           "description": "Open-source agentic CLI bringing Gemini models and ReAct-style tool use directly to the terminal (Google).",
           "tagline": "Google's open-source agentic terminal for Gemini",
           "note": "",
-          "stars": 109740,
-          "trend": 993,
+          "stars": 109746,
+          "trend": 999,
           "trendDays": 28,
           "score": 81,
           "license": "Apache-2.0",
-          "lastCommit": "2026-12-04T21:23:28Z",
+          "lastCommit": "2026-12-07T18:59:17Z",
           "lastRelease": "2026-12-07T09:17:40Z",
           "archived": false,
           "status": "active",
@@ -11017,7 +11017,7 @@
             ],
             [
               "2026-12-07",
-              109740
+              109746
             ]
           ]
         },
@@ -11028,13 +11028,13 @@
           "description": "Terminal-native coding agent that reads your codebase, edits files, and runs commands, shipping as a CLI plus IDE extensions with subagents, hooks, and MCP support (Anthropic).",
           "tagline": "Anthropic's terminal-native agentic coding tool",
           "note": "",
-          "stars": 158411,
-          "trend": 3340,
+          "stars": 158433,
+          "trend": 3362,
           "trendDays": 28,
           "score": 77,
           "license": null,
-          "lastCommit": "2026-12-06T20:30:22Z",
-          "lastRelease": "2026-12-04T19:25:32Z",
+          "lastCommit": "2026-12-07T21:23:16Z",
+          "lastRelease": "2026-12-07T21:23:46Z",
           "archived": false,
           "status": "active",
           "bucket": "live",
@@ -11105,7 +11105,7 @@
             ],
             [
               "2026-12-07",
-              158411
+              158433
             ]
           ]
         },
@@ -11116,10 +11116,10 @@
           "description": "Terminal-native coding agent with the signature glamorous TUI - model-agnostic, with LSP integration and MCP support, from the makers of Bubble Tea (Charm).",
           "tagline": "Glamorous terminal coding agent from Charm",
           "note": "",
-          "stars": 29292,
-          "trend": 275,
+          "stars": 29295,
+          "trend": 278,
           "trendDays": 28,
-          "score": 72,
+          "score": 73,
           "license": "Other",
           "lastCommit": "2026-12-07T13:51:40Z",
           "lastRelease": "2026-12-03T16:29:53Z",
@@ -11193,7 +11193,7 @@
             ],
             [
               "2026-12-07",
-              29292
+              29295
             ]
           ]
         },
@@ -11273,12 +11273,12 @@
           "description": "OpenAI's terminal coding agent that reads, edits, and runs code in a local sandbox, with the same agent available in the IDE and on the web.",
           "tagline": "Terminal coding agent from OpenAI",
           "note": "",
-          "stars": 137525,
-          "trend": 3223,
+          "stars": 137548,
+          "trend": 3246,
           "trendDays": 28,
           "score": 85,
           "license": "Apache-2.0",
-          "lastCommit": "2026-12-07T15:43:12Z",
+          "lastCommit": "2026-12-07T22:45:21Z",
           "lastRelease": "2026-12-04T02:05:06Z",
           "archived": false,
           "status": "active",
@@ -11350,7 +11350,7 @@
             ],
             [
               "2026-12-07",
-              137525
+              137548
             ]
           ]
         },
@@ -11361,13 +11361,13 @@
           "description": "Terminal coding agent from the Qwen team, adapted for Qwen3-Coder models with parser and tool support tuned for agentic workflows.",
           "tagline": "Terminal coding agent tuned for Qwen3-Coder",
           "note": "",
-          "stars": 31186,
-          "trend": 2053,
+          "stars": 31191,
+          "trend": 2058,
           "trendDays": 28,
           "score": 87,
           "license": "Apache-2.0",
-          "lastCommit": "2026-12-07T15:20:07Z",
-          "lastRelease": "2026-12-06T15:36:43Z",
+          "lastCommit": "2026-12-07T22:44:53Z",
+          "lastRelease": "2026-12-07T16:47:03Z",
           "archived": false,
           "status": "active",
           "bucket": "live",
@@ -11438,7 +11438,7 @@
             ],
             [
               "2026-12-07",
-              31186
+              31191
             ]
           ]
         },
@@ -11449,12 +11449,12 @@
           "description": "Agentic coding platform for VS Code and JetBrains that plans, edits across files, and runs commands, with model choice spanning several providers.",
           "tagline": "Agentic coding for VS Code and JetBrains",
           "note": "",
-          "stars": 28231,
-          "trend": 315,
+          "stars": 28233,
+          "trend": 317,
           "trendDays": 28,
           "score": 77,
           "license": "MIT",
-          "lastCommit": "2026-12-06T20:10:41Z",
+          "lastCommit": "2026-12-07T22:02:02Z",
           "lastRelease": "2026-11-27T09:22:50Z",
           "archived": false,
           "status": "active",
@@ -11525,7 +11525,7 @@
             ],
             [
               "2026-12-07",
-              28231
+              28233
             ]
           ]
         },
@@ -11559,12 +11559,12 @@
           "description": "Minimal, extensible terminal coding agent and agent toolkit with a unified multi-provider LLM API, agent runtime, TUI library, and TypeScript SDK; also the harness embedded by OpenClaw.",
           "tagline": "Minimal extensible terminal coding agent and toolkit",
           "note": "",
-          "stars": 126050,
-          "trend": 4994,
+          "stars": 126085,
+          "trend": 5029,
           "trendDays": 28,
           "score": 87,
           "license": "MIT",
-          "lastCommit": "2026-12-07T15:39:05Z",
+          "lastCommit": "2026-12-07T22:37:13Z",
           "lastRelease": "2026-12-03T12:41:14Z",
           "archived": false,
           "status": "active",
@@ -11594,7 +11594,7 @@
             ],
             [
               "2026-12-07",
-              126050
+              126085
             ]
           ]
         },
@@ -11605,12 +11605,12 @@
           "description": "Terminal coding agent optimized for low-cost and open-weight models, rebuilt in Rust from the project that popularized letting an LLM run code locally.",
           "tagline": "Coding agent for low-cost open models",
           "note": "",
-          "stars": 69036,
-          "trend": 188,
+          "stars": 69039,
+          "trend": 191,
           "trendDays": 28,
           "score": 78,
           "license": "Apache-2.0",
-          "lastCommit": "2026-12-07T06:25:35Z",
+          "lastCommit": "2026-12-07T18:51:26Z",
           "lastRelease": "2026-12-07T10:20:25Z",
           "archived": false,
           "status": "active",
@@ -11646,7 +11646,7 @@
             ],
             [
               "2026-12-07",
-              69036
+              69039
             ]
           ]
         },
@@ -11687,8 +11687,8 @@
           "description": "Minimal script enabling AI agents to autonomously run ~100 ML experiments overnight at ~12/hour, finding genuine improvements that transfer to larger models (Karpathy, March 2026).",
           "tagline": "Agents run 100 ML experiments overnight autonomously",
           "note": "The README states MIT, but the repository has no license file.",
-          "stars": 101581,
-          "trend": 1901,
+          "stars": 101604,
+          "trend": 1924,
           "trendDays": 28,
           "score": 60,
           "license": null,
@@ -11763,7 +11763,7 @@
             ],
             [
               "2026-12-07",
-              101581
+              101604
             ]
           ]
         },
@@ -11774,8 +11774,8 @@
           "description": "LLM-powered knowledge curation that researches topics and generates full articles with citations (Stanford).",
           "tagline": "LLM researches topics and writes full articles",
           "note": "Still the reference for cited, Wikipedia-style article generation; GPT Researcher covers maintained deep research.",
-          "stars": 32020,
-          "trend": 174,
+          "stars": 32022,
+          "trend": 176,
           "trendDays": 28,
           "score": 61,
           "license": "MIT",
@@ -11851,7 +11851,7 @@
             ],
             [
               "2026-12-07",
-              32020
+              32022
             ]
           ]
         },
@@ -11950,8 +11950,8 @@
           "description": "High-accuracy retrieval-augmented generation for answering questions from scientific literature.",
           "tagline": "High-accuracy RAG over scientific literature",
           "note": "",
-          "stars": 9747,
-          "trend": 176,
+          "stars": 9748,
+          "trend": 177,
           "trendDays": 28,
           "score": 71,
           "license": "Apache-2.0",
@@ -12024,7 +12024,7 @@
             ],
             [
               "2026-12-07",
-              9747
+              9748
             ]
           ]
         },
@@ -12035,8 +12035,8 @@
           "description": "Second generation using agentic tree search, producing the first AI-generated paper accepted at a peer-reviewed workshop.",
           "tagline": "First AI paper accepted at peer-reviewed workshop",
           "note": "Quiet - no commits for 6+ months.",
-          "stars": 7596,
-          "trend": 112,
+          "stars": 7598,
+          "trend": 114,
           "trendDays": 28,
           "score": 54,
           "license": "Other",
@@ -12111,7 +12111,7 @@
             ],
             [
               "2026-12-07",
-              7596
+              7598
             ]
           ]
         },
@@ -12380,8 +12380,8 @@
           "description": "Multi-agent framework automating the full R&D loop for data-driven AI (hypothesis, implementation, evaluation, iteration); evaluated on MLE-Bench with a 35.1% any-medal rate (Microsoft).",
           "tagline": "Microsoft multi-agent R&D loop for data-driven AI",
           "note": "",
-          "stars": 15655,
-          "trend": 354,
+          "stars": 15657,
+          "trend": 356,
           "trendDays": 28,
           "score": 76,
           "license": "MIT",
@@ -12457,7 +12457,7 @@
             ],
             [
               "2026-12-07",
-              15655
+              15657
             ]
           ]
         },
@@ -12641,8 +12641,8 @@
           "description": "Open implementation of AlphaEvolve that evolves whole programs with an LLM-guided evolutionary loop against a user-supplied evaluator.",
           "tagline": "LLM-guided evolutionary program search",
           "note": "",
-          "stars": 7957,
-          "trend": 213,
+          "stars": 7961,
+          "trend": 217,
           "trendDays": 28,
           "score": 75,
           "license": "Apache-2.0",
@@ -12716,7 +12716,7 @@
             ],
             [
               "2026-12-07",
-              7957
+              7961
             ]
           ]
         },
@@ -12727,8 +12727,8 @@
           "description": "Sample-efficient program evolution framework from Sakana AI, reaching competitive solutions in far fewer evaluations than prior evolutionary search.",
           "tagline": "Sample-efficient LLM program evolution",
           "note": "",
-          "stars": 1577,
-          "trend": 74,
+          "stars": 1578,
+          "trend": 75,
           "trendDays": 28,
           "score": 73,
           "license": "Apache-2.0",
@@ -12800,7 +12800,7 @@
             ],
             [
               "2026-12-07",
-              1577
+              1578
             ]
           ]
         },
@@ -12985,8 +12985,8 @@
           "description": "Open-source terminal research agent with workflows for deep research, literature review, paper audit against public code, replication plans and bounded autoresearch experiment loops.",
           "tagline": "Terminal research agent for papers, audits and experiments",
           "note": "",
-          "stars": 10179,
-          "trend": 79,
+          "stars": 10182,
+          "trend": 82,
           "trendDays": 28,
           "score": 72,
           "license": "MIT",
@@ -13024,7 +13024,7 @@
             ],
             [
               "2026-12-07",
-              10179
+              10182
             ]
           ]
         },
@@ -13035,8 +13035,8 @@
           "description": "23-stage autonomous research pipeline that turns a topic into a conference-style paper with literature search, sandboxed experiments, statistical analysis and multi-agent review; supports human-in-the-loop modes (UNC AIMING Lab).",
           "tagline": "Idea-to-paper research pipeline with human co-pilot mode",
           "note": "Quiet - minimal recent development.",
-          "stars": 15048,
-          "trend": 203,
+          "stars": 15049,
+          "trend": 204,
           "trendDays": 28,
           "score": 68,
           "license": "MIT",
@@ -13074,7 +13074,7 @@
             ],
             [
               "2026-12-07",
-              15048
+              15049
             ]
           ]
         }
@@ -13092,8 +13092,8 @@
           "description": "AutoML-style framework for RAG optimization that automatically finds the best retrieval, generation, and prompt pipeline configuration; the original Python tool now lives in the repository's legacy directory.",
           "tagline": "AutoML-style search for optimal RAG pipelines",
           "note": "Repository now hosts AutoRAG 2.0, a file-search desktop agent; the RAG AutoML tool continues in maintenance mode under legacy/.",
-          "stars": 6753,
-          "trend": 1301,
+          "stars": 6795,
+          "trend": 1343,
           "trendDays": 28,
           "score": 82,
           "license": "Apache-2.0",
@@ -13169,7 +13169,7 @@
             ],
             [
               "2026-12-07",
-              6753
+              6795
             ]
           ]
         },
@@ -13180,12 +13180,12 @@
           "description": "Test and red-team LLM applications with automated evaluations, CI/CD integration, and vulnerability scanning.",
           "tagline": "Test and red-team LLMs with CI/CD integration",
           "note": "Now part of OpenAI; the project remains open source under the MIT license.",
-          "stars": 28109,
-          "trend": 1111,
+          "stars": 28119,
+          "trend": 1121,
           "trendDays": 28,
           "score": 82,
           "license": "MIT",
-          "lastCommit": "2026-12-07T15:53:32Z",
+          "lastCommit": "2026-12-07T22:42:24Z",
           "lastRelease": "2026-12-02T22:46:07Z",
           "archived": false,
           "status": "active",
@@ -13257,7 +13257,7 @@
             ],
             [
               "2026-12-07",
-              28109
+              28119
             ]
           ]
         },
@@ -13268,8 +13268,8 @@
           "description": "Pytest-like framework with 14+ evaluation metrics for RAG, fine-tuning, and alignment assessment.",
           "tagline": "Pytest-style LLM evaluation with 14+ metrics",
           "note": "",
-          "stars": 19946,
-          "trend": 560,
+          "stars": 19955,
+          "trend": 569,
           "trendDays": 28,
           "score": 79,
           "license": "Apache-2.0",
@@ -13343,7 +13343,7 @@
             ],
             [
               "2026-12-07",
-              19946
+              19955
             ]
           ]
         },
@@ -13354,8 +13354,8 @@
           "description": "Evaluation framework for RAG quality assessment measuring both retrieval and generation with LLM-based and traditional metrics.",
           "tagline": "Evaluate RAG retrieval and generation quality",
           "note": "",
-          "stars": 16563,
-          "trend": 291,
+          "stars": 16565,
+          "trend": 293,
           "trendDays": 28,
           "score": 76,
           "license": "Apache-2.0",
@@ -13428,7 +13428,7 @@
             ],
             [
               "2026-12-07",
-              16563
+              16565
             ]
           ]
         },
@@ -13439,12 +13439,12 @@
           "description": "Standard framework for few-shot evaluation of language models across hundreds of benchmarks (EleutherAI).",
           "tagline": "Standard few-shot LLM evaluation across hundreds of benchmarks",
           "note": "",
-          "stars": 14612,
-          "trend": 179,
+          "stars": 14614,
+          "trend": 181,
           "trendDays": 28,
-          "score": 73,
+          "score": 75,
           "license": "MIT",
-          "lastCommit": "2026-09-14T10:51:05Z",
+          "lastCommit": "2026-12-07T18:35:22Z",
           "lastRelease": "2026-08-31T20:42:30Z",
           "archived": false,
           "status": "active",
@@ -13514,7 +13514,7 @@
             ],
             [
               "2026-12-07",
-              14612
+              14614
             ]
           ]
         },
@@ -13525,8 +13525,8 @@
           "description": "One-stop evaluation platform supporting 100+ models across academic and real-world benchmarks.",
           "tagline": "One-stop evaluation for 100+ LLMs and benchmarks",
           "note": "",
-          "stars": 7679,
-          "trend": 101,
+          "stars": 7680,
+          "trend": 102,
           "trendDays": 28,
           "score": 72,
           "license": "Apache-2.0",
@@ -13602,7 +13602,7 @@
             ],
             [
               "2026-12-07",
-              7679
+              7680
             ]
           ]
         },
@@ -13613,8 +13613,8 @@
           "description": "OpenTelemetry-based tracing and evaluation for RAG and agent workflows with built-in feedback functions (Snowflake/TruEra).",
           "tagline": "OpenTelemetry tracing and evaluation for RAG agents",
           "note": "",
-          "stars": 3716,
-          "trend": 83,
+          "stars": 3717,
+          "trend": 84,
           "trendDays": 28,
           "score": 71,
           "license": "MIT",
@@ -13690,7 +13690,7 @@
             ],
             [
               "2026-12-07",
-              3716
+              3717
             ]
           ]
         },
@@ -13706,8 +13706,8 @@
           "trendDays": 28,
           "score": 70,
           "license": "Apache-2.0",
-          "lastCommit": "2026-12-07T16:01:53Z",
-          "lastRelease": "2026-12-07T16:02:35Z",
+          "lastCommit": "2026-12-07T22:24:31Z",
+          "lastRelease": "2026-12-07T20:50:08Z",
           "archived": false,
           "status": "active",
           "bucket": "live",
@@ -13874,12 +13874,12 @@
           "description": "Framework for reproducible LLM evals with sandboxed agent execution, 100+ prebuilt evaluations, and VS Code integration (UK AI Safety Institute).",
           "tagline": "Reproducible sandboxed LLM evals, 100+ prebuilt",
           "note": "",
-          "stars": 3446,
-          "trend": 237,
+          "stars": 3452,
+          "trend": 243,
           "trendDays": 28,
           "score": 79,
           "license": "MIT",
-          "lastCommit": "2026-12-07T16:00:34Z",
+          "lastCommit": "2026-12-07T22:48:25Z",
           "lastRelease": "2026-12-04T17:22:38Z",
           "archived": false,
           "status": "active",
@@ -13951,7 +13951,7 @@
             ],
             [
               "2026-12-07",
-              3446
+              3452
             ]
           ]
         },
@@ -13962,8 +13962,8 @@
           "description": "Reference framework and open registry of LLM benchmarks from OpenAI - the original eval harness many downstream frameworks build on.",
           "tagline": "OpenAI's reference LLM eval framework and benchmark registry",
           "note": "OpenAI now runs evals in its dashboard; Inspect AI and DeepEval cover open-source evals for new work.",
-          "stars": 19850,
-          "trend": 130,
+          "stars": 19851,
+          "trend": 131,
           "trendDays": 28,
           "score": 56,
           "license": "Other",
@@ -14040,7 +14040,7 @@
             ],
             [
               "2026-12-07",
-              19850
+              19851
             ]
           ]
         },
@@ -14311,12 +14311,12 @@
           "description": "Framework from the creators of Terminal-Bench for evaluating and optimizing agents in containerized and cloud sandboxes, running Claude Code, OpenHands, Codex CLI and custom agents against shared benchmarks and generating RL rollouts.",
           "tagline": "Sandboxed agent evaluation framework behind Terminal-Bench",
           "note": "",
-          "stars": 7813,
-          "trend": 899,
+          "stars": 7820,
+          "trend": 906,
           "trendDays": 28,
           "score": 82,
           "license": "Apache-2.0",
-          "lastCommit": "2026-12-05T01:05:07Z",
+          "lastCommit": "2026-12-07T22:21:15Z",
           "lastRelease": "2026-12-04T01:14:34Z",
           "archived": false,
           "status": "active",
@@ -14348,7 +14348,7 @@
             ],
             [
               "2026-12-07",
-              7813
+              7820
             ]
           ]
         },
@@ -14464,13 +14464,13 @@
           "description": "Unified API gateway for 100+ LLMs with load balancing, cost tracking, and automatic fallback routing.",
           "tagline": "Unified API gateway for 100+ LLMs",
           "note": "",
-          "stars": 64671,
-          "trend": 1689,
+          "stars": 64684,
+          "trend": 1702,
           "trendDays": 28,
-          "score": 78,
+          "score": 79,
           "license": "Other",
-          "lastCommit": "2026-12-06T20:14:55Z",
-          "lastRelease": "2026-12-04T22:43:20Z",
+          "lastCommit": "2026-12-07T22:43:18Z",
+          "lastRelease": "2026-12-07T21:03:44Z",
           "archived": false,
           "status": "active",
           "bucket": "live",
@@ -14541,7 +14541,7 @@
             ],
             [
               "2026-12-07",
-              64671
+              64684
             ]
           ]
         },
@@ -14552,8 +14552,8 @@
           "description": "AI gateway for intelligent routing, caching, load balancing, and fallbacks across 200+ LLMs.",
           "tagline": "AI gateway routing and caching across 200+ LLMs",
           "note": "Portkey was acquired by Palo Alto Networks and folded into its AI security platform; open-source gateway activity has slowed since, and LiteLLM and Bifrost cover self-hosted gateways for new work.",
-          "stars": 13488,
-          "trend": 135,
+          "stars": 13487,
+          "trend": 134,
           "trendDays": 28,
           "score": 61,
           "license": "MIT",
@@ -14629,7 +14629,7 @@
             ],
             [
               "2026-12-07",
-              13488
+              13487
             ]
           ]
         },
@@ -14815,8 +14815,8 @@
           "description": "Open-source LLMOps platform unifying an LLM gateway, observability, evaluation, optimization, and experimentation with A/B testing across models.",
           "tagline": "LLMOps platform with gateway, evals, and A/B testing",
           "note": "Archived upstream; LiteLLM and Bifrost cover gateway routing for new work.",
-          "stars": 11700,
-          "trend": -5,
+          "stars": 11701,
+          "trend": -4,
           "trendDays": 28,
           "score": 0,
           "license": "Apache-2.0",
@@ -14892,7 +14892,7 @@
             ],
             [
               "2026-12-07",
-              11700
+              11701
             ]
           ]
         },
@@ -14903,12 +14903,12 @@
           "description": "High-performance open-source AI gateway with adaptive load balancing, cluster mode, guardrails, MCP gateway support, and 1000+ model support (Maxim AI).",
           "tagline": "Enterprise AI gateway with <100µs overhead at 5K RPS",
           "note": "",
-          "stars": 10258,
-          "trend": 805,
+          "stars": 10265,
+          "trend": 812,
           "trendDays": 28,
           "score": 83,
           "license": "Apache-2.0",
-          "lastCommit": "2026-12-07T11:05:40Z",
+          "lastCommit": "2026-12-07T22:43:33Z",
           "lastRelease": "2026-12-02T22:28:52Z",
           "archived": false,
           "status": "active",
@@ -14980,7 +14980,7 @@
             ],
             [
               "2026-12-07",
-              10258
+              10265
             ]
           ]
         },
@@ -15107,7 +15107,7 @@
           "trendDays": 28,
           "score": 76,
           "license": "Apache-2.0",
-          "lastCommit": "2026-12-07T15:16:25Z",
+          "lastCommit": "2026-12-07T18:17:46Z",
           "lastRelease": "2026-12-02T20:41:24Z",
           "archived": false,
           "status": "active",
@@ -15154,12 +15154,12 @@
           "description": "Linux Foundation open-source proxy for agent-to-LLM, agent-to-tool (MCP), and agent-to-agent (A2A) traffic with an OpenAI-compatible LLM gateway, budget controls, failover, and policy.",
           "tagline": "Open-source LLM, MCP, and A2A proxy for agents",
           "note": "",
-          "stars": 6698,
-          "trend": 631,
+          "stars": 6701,
+          "trend": 634,
           "trendDays": 28,
           "score": 82,
           "license": "Apache-2.0",
-          "lastCommit": "2026-12-07T15:50:09Z",
+          "lastCommit": "2026-12-07T22:47:35Z",
           "lastRelease": "2026-12-01T16:30:21Z",
           "archived": false,
           "status": "active",
@@ -15195,7 +15195,7 @@
             ],
             [
               "2026-12-07",
-              6698
+              6701
             ]
           ]
         }
@@ -15657,7 +15657,7 @@
           "trendDays": 28,
           "score": 71,
           "license": "Apache-2.0",
-          "lastCommit": "2026-12-07T14:46:11Z",
+          "lastCommit": "2026-12-07T18:55:07Z",
           "lastRelease": "2026-11-16T19:09:47Z",
           "archived": false,
           "status": "active",
@@ -15828,12 +15828,12 @@
           "description": "Open-source LLM engineering platform with tracing, evaluations, prompt management, and cost analytics (ClickHouse).",
           "tagline": "Open-source LLM tracing, evals, and prompt management",
           "note": "",
-          "stars": 38320,
-          "trend": 1118,
+          "stars": 38328,
+          "trend": 1126,
           "trendDays": 28,
           "score": 77,
           "license": "Other",
-          "lastCommit": "2026-12-07T15:53:45Z",
+          "lastCommit": "2026-12-07T20:12:41Z",
           "lastRelease": "2026-12-04T10:53:21Z",
           "archived": false,
           "status": "active",
@@ -15905,7 +15905,7 @@
             ],
             [
               "2026-12-07",
-              38320
+              38328
             ]
           ]
         },
@@ -15916,12 +15916,12 @@
           "description": "AI observability platform with OpenTelemetry-native tracing and LLM evaluation, source-available under the Elastic License 2.0 (Arize).",
           "tagline": "OpenTelemetry-native AI observability and evaluation",
           "note": "",
-          "stars": 12573,
-          "trend": 355,
+          "stars": 12575,
+          "trend": 357,
           "trendDays": 28,
           "score": 73,
           "license": "Other",
-          "lastCommit": "2026-12-07T15:39:47Z",
+          "lastCommit": "2026-12-07T22:00:20Z",
           "lastRelease": "2026-11-26T07:57:33Z",
           "archived": false,
           "status": "active",
@@ -15993,7 +15993,7 @@
             ],
             [
               "2026-12-07",
-              12573
+              12575
             ]
           ]
         },
@@ -16004,12 +16004,12 @@
           "description": "LLM observability and evaluation platform with agent tracing, online evaluation, prompt management, and dashboards, fully Apache-2.0 and self-hostable (Comet).",
           "tagline": "LLM tracing, evaluation, and monitoring platform",
           "note": "",
-          "stars": 23579,
-          "trend": 292,
+          "stars": 23578,
+          "trend": 291,
           "trendDays": 28,
           "score": 76,
           "license": "Apache-2.0",
-          "lastCommit": "2026-12-07T15:59:52Z",
+          "lastCommit": "2026-12-07T17:07:56Z",
           "lastRelease": "2026-12-07T09:53:20Z",
           "archived": false,
           "status": "active",
@@ -16081,7 +16081,7 @@
             ],
             [
               "2026-12-07",
-              23579
+              23578
             ]
           ]
         }
@@ -16099,12 +16099,12 @@
           "description": "LLM vulnerability scanner with 100+ attack modules covering prompt injection, data leakage, and jailbreaking.",
           "tagline": "LLM vulnerability scanner with 100+ attack modules",
           "note": "",
-          "stars": 10342,
-          "trend": 375,
+          "stars": 10346,
+          "trend": 379,
           "trendDays": 28,
           "score": 78,
           "license": "Apache-2.0",
-          "lastCommit": "2026-12-04T16:21:11Z",
+          "lastCommit": "2026-12-07T21:20:40Z",
           "lastRelease": "2026-12-04T03:02:04Z",
           "archived": false,
           "status": "active",
@@ -16173,7 +16173,7 @@
             ],
             [
               "2026-12-07",
-              10342
+              10346
             ]
           ]
         },
@@ -16275,7 +16275,7 @@
           "trendDays": 28,
           "score": 71,
           "license": "Other",
-          "lastCommit": "2026-12-01T21:30:53Z",
+          "lastCommit": "2026-12-07T20:10:54Z",
           "lastRelease": "2026-11-19T09:28:07Z",
           "archived": false,
           "status": "active",
@@ -16531,12 +16531,12 @@
           "description": "Automated red-teaming framework for generative AI that runs multi-turn attack strategies against a target and scores the responses for risk.",
           "tagline": "Automated red teaming for generative AI",
           "note": "",
-          "stars": 5296,
-          "trend": 519,
+          "stars": 5299,
+          "trend": 522,
           "trendDays": 28,
           "score": 81,
           "license": "MIT",
-          "lastCommit": "2026-12-07T14:50:13Z",
+          "lastCommit": "2026-12-07T22:15:24Z",
           "lastRelease": "2026-11-18T20:12:13Z",
           "archived": false,
           "status": "active",
@@ -16607,7 +16607,7 @@
             ],
             [
               "2026-12-07",
-              5296
+              5299
             ]
           ]
         },
@@ -16664,8 +16664,8 @@
           "description": "Tencent Zhuque Lab full-stack AI red-teaming platform that scans agents, MCP servers, agent skills, and AI infrastructure for vulnerabilities and runs LLM jailbreak evaluations.",
           "tagline": "Full-stack AI red teaming for agents, MCP, and infra",
           "note": "",
-          "stars": 7901,
-          "trend": 454,
+          "stars": 7900,
+          "trend": 453,
           "trendDays": 28,
           "score": 81,
           "license": "Apache-2.0",
@@ -16705,7 +16705,7 @@
             ],
             [
               "2026-12-07",
-              7901
+              7900
             ]
           ]
         }
@@ -16723,8 +16723,8 @@
           "description": "Pretrained decoder-only time-series foundation model for zero-shot forecasting, with TimesFM 3.0 adding multivariate support and availability in BigQuery ML (Google).",
           "tagline": "Zero-shot time-series forecasting foundation model",
           "note": "",
-          "stars": 36066,
-          "trend": 713,
+          "stars": 36068,
+          "trend": 715,
           "trendDays": 28,
           "score": 79,
           "license": "Apache-2.0",
@@ -16800,7 +16800,7 @@
             ],
             [
               "2026-12-07",
-              36066
+              36068
             ]
           ]
         },
@@ -16811,10 +16811,10 @@
           "description": "Family of pretrained time-series foundation models, including Chronos-2 with zero-shot univariate, multivariate, and covariate-informed probabilistic forecasting (Amazon).",
           "tagline": "Pretrained probabilistic forecasting on unseen time-series",
           "note": "",
-          "stars": 6455,
-          "trend": 177,
+          "stars": 6462,
+          "trend": 184,
           "trendDays": 28,
-          "score": 74,
+          "score": 75,
           "license": "Apache-2.0",
           "lastCommit": "2026-12-04T20:54:18Z",
           "lastRelease": "2026-12-04T21:03:20Z",
@@ -16888,7 +16888,7 @@
             ],
             [
               "2026-12-07",
-              6455
+              6462
             ]
           ]
         },
@@ -16986,8 +16986,8 @@
           "description": "Unified framework for time-series forecasting, classification, regression, and clustering with scikit-learn-compatible interfaces.",
           "tagline": "Unified sklearn-compatible time-series ML toolkit",
           "note": "",
-          "stars": 10118,
-          "trend": 24,
+          "stars": 10117,
+          "trend": 23,
           "trendDays": 28,
           "score": 71,
           "license": "BSD-3-Clause",
@@ -17063,7 +17063,7 @@
             ],
             [
               "2026-12-07",
-              10118
+              10117
             ]
           ]
         },
@@ -17074,8 +17074,8 @@
           "description": "Unified API for 30+ forecasting models from ARIMA to transformers, with backtesting and ensembling built in.",
           "tagline": "Unified API for 30+ forecasting models with backtesting",
           "note": "",
-          "stars": 9611,
-          "trend": 31,
+          "stars": 9613,
+          "trend": 33,
           "trendDays": 28,
           "score": 71,
           "license": "Apache-2.0",
@@ -17149,7 +17149,7 @@
             ],
             [
               "2026-12-07",
-              9611
+              9613
             ]
           ]
         },
@@ -17253,7 +17253,7 @@
           "trendDays": 28,
           "score": 69,
           "license": "Apache-2.0",
-          "lastCommit": "2026-12-07T15:35:51Z",
+          "lastCommit": "2026-12-07T20:45:46Z",
           "lastRelease": "2026-11-24T16:24:09Z",
           "archived": false,
           "status": "active",
@@ -17513,8 +17513,8 @@
           "description": "Scikit-learn-compatible multi-step forecasting with XGBoost, LightGBM, CatBoost, and feature engineering utilities.",
           "tagline": "Sklearn-compatible multi-step forecasting with gradient boosting",
           "note": "",
-          "stars": 1555,
-          "trend": 9,
+          "stars": 1556,
+          "trend": 10,
           "trendDays": 28,
           "score": 65,
           "license": "BSD-3-Clause",
@@ -17590,7 +17590,7 @@
             ],
             [
               "2026-12-07",
-              1555
+              1556
             ]
           ]
         },
@@ -17694,7 +17694,7 @@
           "trendDays": 28,
           "score": 65,
           "license": "BSD-3-Clause",
-          "lastCommit": "2026-12-06T22:08:27Z",
+          "lastCommit": "2026-12-07T18:03:47Z",
           "lastRelease": "2026-09-18T16:13:58Z",
           "archived": false,
           "status": "active",
@@ -17782,7 +17782,7 @@
           "trendDays": 28,
           "score": 65,
           "license": "Apache-2.0",
-          "lastCommit": "2026-12-04T16:43:23Z",
+          "lastCommit": "2026-12-07T16:22:36Z",
           "lastRelease": "2026-07-10T00:51:51Z",
           "archived": false,
           "status": "active",
@@ -18034,8 +18034,8 @@
           "description": "Additive forecasting procedure with automatic handling of seasonality, holidays, and trend changes, built for analysts and large-scale automated forecasting (Meta).",
           "tagline": "Automated additive forecasting with seasonality and holidays",
           "note": "",
-          "stars": 20537,
-          "trend": 64,
+          "stars": 20538,
+          "trend": 65,
           "trendDays": 28,
           "score": 74,
           "license": "MIT",
@@ -18072,7 +18072,7 @@
             ],
             [
               "2026-12-07",
-              20537
+              20538
             ]
           ]
         },
@@ -18370,12 +18370,12 @@
           "description": "Statistical data testing and validation for dataframes with expressive schema definitions.",
           "tagline": "Statistical schema validation for dataframes",
           "note": "",
-          "stars": 4552,
-          "trend": 30,
+          "stars": 4553,
+          "trend": 31,
           "trendDays": 28,
           "score": 69,
           "license": "MIT",
-          "lastCommit": "2026-12-06T16:05:12Z",
+          "lastCommit": "2026-12-07T18:17:25Z",
           "lastRelease": "2026-11-10T03:39:54Z",
           "archived": false,
           "status": "active",
@@ -18447,7 +18447,7 @@
             ],
             [
               "2026-12-07",
-              4552
+              4553
             ]
           ]
         },
@@ -18639,7 +18639,7 @@
           "trendDays": 28,
           "score": 64,
           "license": "MIT",
-          "lastCommit": "2026-12-05T05:26:19Z",
+          "lastCommit": "2026-12-07T22:39:48Z",
           "lastRelease": "2026-12-05T05:26:26Z",
           "archived": false,
           "status": "active",
@@ -18721,8 +18721,8 @@
           "description": "Microsoft Research tool that uses AI to iteratively transform, reshape, and visualize tabular data through a concept-driven chart authoring UI.",
           "tagline": "AI-driven data transformation and charts",
           "note": "",
-          "stars": 17757,
-          "trend": 84,
+          "stars": 17758,
+          "trend": 85,
           "trendDays": 28,
           "score": 71,
           "license": "MIT",
@@ -18794,7 +18794,7 @@
             ],
             [
               "2026-12-07",
-              17757
+              17758
             ]
           ]
         },
@@ -18810,7 +18810,7 @@
           "trendDays": 28,
           "score": 68,
           "license": "Apache-2.0",
-          "lastCommit": "2026-12-07T06:48:25Z",
+          "lastCommit": "2026-12-07T21:50:44Z",
           "lastRelease": "2026-10-09T01:13:48Z",
           "archived": false,
           "status": "active",
@@ -18893,8 +18893,8 @@
           "description": "PII detection and anonymization framework that redacts, masks, and de-identifies sensitive data across text, images, and structured records.",
           "tagline": "PII detection and anonymization framework",
           "note": "",
-          "stars": 12219,
-          "trend": 418,
+          "stars": 12223,
+          "trend": 422,
           "trendDays": 28,
           "score": 78,
           "license": "MIT",
@@ -18969,7 +18969,7 @@
             ],
             [
               "2026-12-07",
-              12219
+              12223
             ]
           ]
         },
@@ -19032,8 +19032,8 @@
           "description": "Library to process, filter, and deduplicate text data at very large scale with platform-agnostic pipelines running locally, on Slurm, or on Ray (Hugging Face).",
           "tagline": "Large-scale text filtering and deduplication pipelines",
           "note": "",
-          "stars": 3448,
-          "trend": 28,
+          "stars": 3449,
+          "trend": 29,
           "trendDays": 28,
           "score": 69,
           "license": "Apache-2.0",
@@ -19067,7 +19067,7 @@
             ],
             [
               "2026-12-07",
-              3448
+              3449
             ]
           ]
         }
@@ -19178,7 +19178,7 @@
           "trendDays": 28,
           "score": 76,
           "license": "Apache-2.0",
-          "lastCommit": "2026-12-07T12:12:44Z",
+          "lastCommit": "2026-12-07T21:36:32Z",
           "lastRelease": "2026-09-29T14:47:15Z",
           "archived": false,
           "status": "active",
@@ -19523,8 +19523,8 @@
           "description": "AI-assisted annotation with Segment Anything and other foundation models for automatic segmentation, detection, and classification pre-labeling.",
           "tagline": "SAM-powered annotation for auto-segmentation and detection",
           "note": "",
-          "stars": 11118,
-          "trend": 193,
+          "stars": 11119,
+          "trend": 194,
           "trendDays": 28,
           "score": 73,
           "license": "GPL-3.0",
@@ -19600,7 +19600,7 @@
             ],
             [
               "2026-12-07",
-              11118
+              11119
             ]
           ]
         },
@@ -19785,8 +19785,8 @@
           "description": "Open-source annotation platform for image, video, audio, and 3D data with model-assisted and automatic annotation using foundation and detection models.",
           "tagline": "Open-source annotation with automatic model-assisted labeling",
           "note": "",
-          "stars": 17266,
-          "trend": 164,
+          "stars": 17268,
+          "trend": 166,
           "trendDays": 28,
           "score": 75,
           "license": "MIT",
@@ -19826,7 +19826,7 @@
             ],
             [
               "2026-12-07",
-              17266
+              17268
             ]
           ]
         },
@@ -19837,8 +19837,8 @@
           "description": "Open-source toolkit for curating and refining visual datasets, with automated label-mistake detection, embeddings-based selection, and model-assisted labeling workflows.",
           "tagline": "Refine visual datasets with model-driven curation",
           "note": "",
-          "stars": 11378,
-          "trend": 95,
+          "stars": 11380,
+          "trend": 97,
           "trendDays": 28,
           "score": 73,
           "license": "Apache-2.0",
@@ -19878,7 +19878,7 @@
             ],
             [
               "2026-12-07",
-              11378
+              11380
             ]
           ]
         }
@@ -20244,12 +20244,12 @@
           "description": "Generates high-quality synthetic data from scratch or seed data with built-in evaluation and quality control for LLM training pipelines (NVIDIA).",
           "tagline": "Generates and evaluates synthetic data for LLM pipelines",
           "note": "",
-          "stars": 2449,
-          "trend": 47,
+          "stars": 2450,
+          "trend": 48,
           "trendDays": 28,
           "score": 69,
           "license": "Apache-2.0",
-          "lastCommit": "2026-12-03T18:06:06Z",
+          "lastCommit": "2026-12-07T22:46:09Z",
           "lastRelease": "2026-11-30T19:21:44Z",
           "archived": false,
           "status": "active",
@@ -20321,7 +20321,7 @@
             ],
             [
               "2026-12-07",
-              2449
+              2450
             ]
           ]
         },
@@ -20332,8 +20332,8 @@
           "description": "Framework for synthetic data generation, AI feedback, and instruction tuning using Self-Instruct and EvolInstruct techniques.",
           "tagline": "Synthetic data generation with Self-Instruct and EvolInstruct",
           "note": "Community-maintained after its original authors moved on; Curator and NeMo Data Designer are the maintained synthetic-data pipelines.",
-          "stars": 3480,
-          "trend": 26,
+          "stars": 3481,
+          "trend": 27,
           "trendDays": 28,
           "score": 53,
           "license": "Apache-2.0",
@@ -20409,7 +20409,7 @@
             ],
             [
               "2026-12-07",
-              3480
+              3481
             ]
           ]
         }
@@ -20427,8 +20427,8 @@
           "description": "Activation-aware weight quantization achieving lossless 4-bit compression for LLMs (MIT HAN Lab, MLSys 2024 Best Paper).",
           "tagline": "Lossless 4-bit LLM quantization via activation awareness",
           "note": "Superseded by LLM Compressor for production quantization.",
-          "stars": 3679,
-          "trend": 16,
+          "stars": 3680,
+          "trend": 17,
           "trendDays": 28,
           "score": 53,
           "license": "MIT",
@@ -20504,7 +20504,7 @@
             ],
             [
               "2026-12-07",
-              3679
+              3680
             ]
           ]
         },
@@ -20607,7 +20607,7 @@
           "trendDays": 28,
           "score": 70,
           "license": "Apache-2.0",
-          "lastCommit": "2026-12-05T15:38:43Z",
+          "lastCommit": "2026-12-07T22:17:02Z",
           "lastRelease": "2026-10-29T17:18:28Z",
           "archived": false,
           "status": "active",
@@ -20775,12 +20775,12 @@
           "description": "Library of model optimization techniques including quantization, pruning, distillation, sparsity, speculative decoding, and neural architecture search, with export to TensorRT-LLM, vLLM, and SGLang (NVIDIA).",
           "tagline": "Quantization and pruning optimized for TensorRT and vLLM",
           "note": "",
-          "stars": 5746,
-          "trend": 176,
+          "stars": 5747,
+          "trend": 177,
           "trendDays": 28,
           "score": 75,
           "license": "Apache-2.0",
-          "lastCommit": "2026-12-07T12:33:59Z",
+          "lastCommit": "2026-12-07T22:42:55Z",
           "lastRelease": "2026-11-02T10:57:53Z",
           "archived": false,
           "status": "active",
@@ -20852,7 +20852,7 @@
             ],
             [
               "2026-12-07",
-              5746
+              5747
             ]
           ]
         },
@@ -20956,7 +20956,7 @@
           "trendDays": 28,
           "score": 71,
           "license": "MIT",
-          "lastCommit": "2026-12-03T22:05:56Z",
+          "lastCommit": "2026-12-07T20:06:16Z",
           "lastRelease": "2026-08-27T00:13:56Z",
           "archived": false,
           "status": "active",
@@ -21036,8 +21036,8 @@
           "description": "Toolkit for accelerating Transformers inference with hardware-optimized quantization, pruning, and graph optimization for ONNX Runtime, OpenVINO, and more (Hugging Face).",
           "tagline": "Hardware-optimized Transformers inference and quantization",
           "note": "",
-          "stars": 3542,
-          "trend": 23,
+          "stars": 3543,
+          "trend": 24,
           "trendDays": 28,
           "score": 68,
           "license": "Apache-2.0",
@@ -21113,7 +21113,7 @@
             ],
             [
               "2026-12-07",
-              3542
+              3543
             ]
           ]
         },
@@ -21289,8 +21289,8 @@
           "description": "Memory-efficient inference engine for NAS-optimized models on microcontrollers (MIT HAN Lab).",
           "tagline": "Inference engine for NAS models on microcontrollers",
           "note": "Reference implementation behind the TinyML papers.",
-          "stars": 970,
-          "trend": 1,
+          "stars": 971,
+          "trend": 2,
           "trendDays": 28,
           "score": 48,
           "license": "MIT",
@@ -21364,7 +21364,7 @@
             ],
             [
               "2026-12-07",
-              970
+              971
             ]
           ]
         },
@@ -21432,7 +21432,7 @@
           "trendDays": 28,
           "score": 63,
           "license": "Other",
-          "lastCommit": "2026-12-07T15:22:56Z",
+          "lastCommit": "2026-12-07T21:23:40Z",
           "lastRelease": "2026-11-30T16:11:20Z",
           "archived": false,
           "status": "active",
@@ -21486,12 +21486,12 @@
           "description": "Unified AI compute engine for distributed training, tuning, and model serving with Ray Train, Ray Tune, and Ray Serve.",
           "tagline": "Unified distributed AI compute; see Ray Tune for HPO",
           "note": "",
-          "stars": 44476,
-          "trend": 233,
+          "stars": 44481,
+          "trend": 238,
           "trendDays": 28,
           "score": 77,
           "license": "Apache-2.0",
-          "lastCommit": "2026-12-07T11:40:16Z",
+          "lastCommit": "2026-12-07T22:45:58Z",
           "lastRelease": "2026-12-05T02:07:10Z",
           "archived": false,
           "status": "active",
@@ -21563,7 +21563,7 @@
             ],
             [
               "2026-12-07",
-              44476
+              44481
             ]
           ]
         },
@@ -21574,12 +21574,12 @@
           "description": "End-to-end ML lifecycle platform with experiment tracking, model registry, and integrated prompt optimization.",
           "tagline": "End-to-end ML lifecycle with experiment tracking and registry",
           "note": "",
-          "stars": 29121,
-          "trend": 387,
+          "stars": 29130,
+          "trend": 396,
           "trendDays": 28,
           "score": 77,
           "license": "Apache-2.0",
-          "lastCommit": "2026-12-07T11:13:14Z",
+          "lastCommit": "2026-12-07T22:37:01Z",
           "lastRelease": "2026-11-04T06:51:02Z",
           "archived": false,
           "status": "active",
@@ -21651,7 +21651,7 @@
             ],
             [
               "2026-12-07",
-              29121
+              29130
             ]
           ]
         },
@@ -21667,7 +21667,7 @@
           "trendDays": 28,
           "score": 75,
           "license": "Apache-2.0",
-          "lastCommit": "2026-12-07T15:45:08Z",
+          "lastCommit": "2026-12-07T22:26:03Z",
           "lastRelease": "2026-11-30T19:39:39Z",
           "archived": false,
           "status": "active",
@@ -21838,8 +21838,8 @@
           "description": "Version control for data and models with built-in experiment tracking and pipeline management.",
           "tagline": "Git-like version control for data and ML models",
           "note": "",
-          "stars": 16030,
-          "trend": 61,
+          "stars": 16031,
+          "trend": 62,
           "trendDays": 28,
           "score": 71,
           "license": "Apache-2.0",
@@ -21913,7 +21913,7 @@
             ],
             [
               "2026-12-07",
-              16030
+              16031
             ]
           ]
         },
@@ -21924,12 +21924,12 @@
           "description": "Asset-centric orchestration built for ML pipelines with data lineage tracking and observability.",
           "tagline": "Asset-centric ML pipeline orchestration with lineage tracking",
           "note": "",
-          "stars": 16515,
-          "trend": 135,
+          "stars": 16516,
+          "trend": 136,
           "trendDays": 28,
           "score": 74,
           "license": "Apache-2.0",
-          "lastCommit": "2026-12-07T15:40:49Z",
+          "lastCommit": "2026-12-07T21:01:51Z",
           "lastRelease": "2026-12-04T20:32:34Z",
           "archived": false,
           "status": "active",
@@ -22001,7 +22001,7 @@
             ],
             [
               "2026-12-07",
-              16515
+              16516
             ]
           ]
         },
@@ -22012,12 +22012,12 @@
           "description": "Experiment tracking, visualization, and collaboration platform for ML teams (Weights and Biases).",
           "tagline": "Experiment tracking and visualization for ML teams",
           "note": "",
-          "stars": 11356,
-          "trend": 42,
+          "stars": 11365,
+          "trend": 51,
           "trendDays": 28,
           "score": 72,
           "license": "MIT",
-          "lastCommit": "2026-12-07T15:41:09Z",
+          "lastCommit": "2026-12-07T22:17:26Z",
           "lastRelease": "2026-12-04T00:07:50Z",
           "archived": false,
           "status": "active",
@@ -22089,7 +22089,7 @@
             ],
             [
               "2026-12-07",
-              11356
+              11365
             ]
           ]
         },
@@ -22100,8 +22100,8 @@
           "description": "Framework for reproducible, maintainable ML pipelines with clean coding patterns.",
           "tagline": "Reproducible, maintainable ML pipelines with clean patterns",
           "note": "",
-          "stars": 11076,
-          "trend": 28,
+          "stars": 11077,
+          "trend": 29,
           "trendDays": 28,
           "score": 68,
           "license": "Other",
@@ -22177,7 +22177,7 @@
             ],
             [
               "2026-12-07",
-              11076
+              11077
             ]
           ]
         },
@@ -22364,8 +22364,8 @@
           "description": "Unified experiment manager, pipeline orchestrator, and data/model management platform.",
           "tagline": "Unified experiment manager and pipeline orchestrator",
           "note": "",
-          "stars": 6966,
-          "trend": 32,
+          "stars": 6968,
+          "trend": 34,
           "trendDays": 28,
           "score": 70,
           "license": "Apache-2.0",
@@ -22440,7 +22440,7 @@
             ],
             [
               "2026-12-07",
-              6966
+              6968
             ]
           ]
         },
@@ -22539,8 +22539,8 @@
           "description": "Framework for building portable, production-ready ML pipelines that run on any infrastructure.",
           "tagline": "Portable production-ready ML pipelines on any infrastructure",
           "note": "",
-          "stars": 5652,
-          "trend": 13,
+          "stars": 5655,
+          "trend": 16,
           "trendDays": 28,
           "score": 69,
           "license": "Apache-2.0",
@@ -22616,7 +22616,7 @@
             ],
             [
               "2026-12-07",
-              5652
+              5655
             ]
           ]
         },
@@ -22711,12 +22711,12 @@
           "description": "Platform to programmatically author, schedule, and monitor workflows as Python DAGs, the most widely deployed orchestrator for data and ML pipelines (Apache).",
           "tagline": "Python-defined workflow orchestration for data and ML pipelines",
           "note": "",
-          "stars": 47860,
-          "trend": 433,
+          "stars": 47867,
+          "trend": 440,
           "trendDays": 28,
           "score": 78,
           "license": "Apache-2.0",
-          "lastCommit": "2026-12-07T15:57:20Z",
+          "lastCommit": "2026-12-07T22:29:42Z",
           "lastRelease": "2026-11-06T13:08:22Z",
           "archived": false,
           "status": "active",
@@ -22752,7 +22752,7 @@
             ],
             [
               "2026-12-07",
-              47860
+              47867
             ]
           ]
         },
@@ -22768,7 +22768,7 @@
           "trendDays": 28,
           "score": 69,
           "license": "Apache-2.0",
-          "lastCommit": "2026-12-07T07:59:54Z",
+          "lastCommit": "2026-12-07T22:05:47Z",
           "lastRelease": "2026-11-30T20:54:31Z",
           "archived": false,
           "status": "active",
@@ -22820,7 +22820,7 @@
           "trendDays": 28,
           "score": 70,
           "license": "Apache-2.0",
-          "lastCommit": "2026-12-01T21:46:24Z",
+          "lastCommit": "2026-12-07T20:10:53Z",
           "lastRelease": "2026-12-03T02:04:28Z",
           "archived": false,
           "status": "active",
@@ -22868,10 +22868,10 @@
           "description": "Cross-platform inference accelerator supporting PyTorch, TensorFlow, scikit-learn, and XGBoost via the ONNX format (Microsoft).",
           "tagline": "Cross-platform inference accelerator via ONNX format",
           "note": "GitHub dropped its stars when Microsoft briefly made the repository private during a security review, so the star count restarted from zero and says nothing about adoption.",
-          "stars": 6,
+          "stars": 22,
           "trend": null,
           "trendDays": null,
-          "score": 31,
+          "score": 50,
           "license": "MIT",
           "lastCommit": "2026-12-07T14:21:53Z",
           "lastRelease": "2026-11-13T09:36:22Z",
@@ -22888,7 +22888,7 @@
           "history": [
             [
               "2026-12-07",
-              6
+              22
             ]
           ]
         },
@@ -22984,12 +22984,12 @@
           "description": "Inference optimization and deployment toolkit for CPUs, GPUs, and edge accelerators (Intel).",
           "tagline": "Intel inference optimization for CPU, GPU, and edge",
           "note": "",
-          "stars": 13820,
-          "trend": 2682,
+          "stars": 13822,
+          "trend": 2684,
           "trendDays": 28,
           "score": 85,
           "license": "Apache-2.0",
-          "lastCommit": "2026-12-07T12:26:32Z",
+          "lastCommit": "2026-12-07T21:20:45Z",
           "lastRelease": "2026-11-30T15:09:28Z",
           "archived": false,
           "status": "active",
@@ -23061,7 +23061,7 @@
             ],
             [
               "2026-12-07",
-              13820
+              13822
             ]
           ]
         },
@@ -23072,8 +23072,8 @@
           "description": "Build production-ready inference APIs, batch jobs, and multi-model pipelines with unified Python framework.",
           "tagline": "Python framework for production inference APIs and pipelines",
           "note": "",
-          "stars": 8966,
-          "trend": 31,
+          "stars": 8967,
+          "trend": 32,
           "trendDays": 28,
           "score": 71,
           "license": "Apache-2.0",
@@ -23149,7 +23149,7 @@
             ],
             [
               "2026-12-07",
-              8966
+              8967
             ]
           ]
         },
@@ -23160,12 +23160,12 @@
           "description": "Kubernetes-native standardized model serving with canary rollouts, autoscaling, and multi-framework support (CNCF Incubating).",
           "tagline": "Kubernetes-native model serving with canary rollouts",
           "note": "",
-          "stars": 6300,
-          "trend": 91,
+          "stars": 6302,
+          "trend": 93,
           "trendDays": 28,
           "score": 72,
           "license": "Apache-2.0",
-          "lastCommit": "2026-12-07T15:34:03Z",
+          "lastCommit": "2026-12-07T19:19:55Z",
           "lastRelease": "2026-09-25T17:04:20Z",
           "archived": false,
           "status": "active",
@@ -23237,7 +23237,7 @@
             ],
             [
               "2026-12-07",
-              6300
+              6302
             ]
           ]
         },
@@ -23253,7 +23253,7 @@
           "trendDays": 28,
           "score": 66,
           "license": "Other",
-          "lastCommit": "2026-12-07T15:49:12Z",
+          "lastCommit": "2026-12-07T22:09:00Z",
           "lastRelease": "2026-11-12T17:01:41Z",
           "archived": false,
           "status": "active",
@@ -23333,8 +23333,8 @@
           "description": "Minimal, high-performance Python framework for AI model serving (Lightning AI).",
           "tagline": "Minimal high-performance Python AI serving framework",
           "note": "",
-          "stars": 4031,
-          "trend": 38,
+          "stars": 4032,
+          "trend": 39,
           "trendDays": 28,
           "score": 69,
           "license": "Apache-2.0",
@@ -23410,7 +23410,7 @@
             ],
             [
               "2026-12-07",
-              4031
+              4032
             ]
           ]
         },
@@ -23506,12 +23506,12 @@
           "description": "Google's on-device inference framework and successor to TensorFlow Lite, with GPU and NPU acceleration and direct PyTorch and JAX model conversion.",
           "tagline": "Google's on-device inference runtime, successor to TensorFlow Lite",
           "note": "",
-          "stars": 3651,
-          "trend": 72,
+          "stars": 3653,
+          "trend": 74,
           "trendDays": 28,
           "score": 71,
           "license": "Apache-2.0",
-          "lastCommit": "2026-12-07T14:41:43Z",
+          "lastCommit": "2026-12-07T22:42:41Z",
           "lastRelease": "2026-11-28T19:19:18Z",
           "archived": false,
           "status": "active",
@@ -23541,7 +23541,7 @@
             ],
             [
               "2026-12-07",
-              3651
+              3653
             ]
           ]
         },
@@ -23611,12 +23611,12 @@
           "description": "Docker-like local LLM runner for getting models up and running quickly for prototyping.",
           "tagline": "Docker-like local LLM runner for fast prototyping",
           "note": "",
-          "stars": 189479,
-          "trend": 3038,
+          "stars": 189507,
+          "trend": 3066,
           "trendDays": 28,
-          "score": 84,
+          "score": 85,
           "license": "MIT",
-          "lastCommit": "2026-12-04T23:15:13Z",
+          "lastCommit": "2026-12-07T22:21:43Z",
           "lastRelease": "2026-12-04T03:20:31Z",
           "archived": false,
           "status": "active",
@@ -23688,7 +23688,7 @@
             ],
             [
               "2026-12-07",
-              189479
+              189507
             ]
           ]
         },
@@ -23699,12 +23699,12 @@
           "description": "LLM inference in C/C++ with broad hardware support - the foundation for most local LLM applications.",
           "tagline": "C/C++ LLM inference, foundation for local apps",
           "note": "",
-          "stars": 138026,
-          "trend": 4186,
+          "stars": 138066,
+          "trend": 4226,
           "trendDays": 28,
           "score": 86,
           "license": "MIT",
-          "lastCommit": "2026-12-07T15:53:14Z",
+          "lastCommit": "2026-12-07T22:27:27Z",
           "lastRelease": "2026-12-04T08:21:49Z",
           "archived": false,
           "status": "active",
@@ -23772,7 +23772,7 @@
             ],
             [
               "2026-12-07",
-              138026
+              138066
             ]
           ]
         },
@@ -23783,12 +23783,12 @@
           "description": "High-throughput LLM serving engine with PagedAttention, powering most open-source LLM deployments in production.",
           "tagline": "High-throughput PagedAttention engine for production LLMs",
           "note": "",
-          "stars": 98394,
-          "trend": 1779,
+          "stars": 98415,
+          "trend": 1800,
           "trendDays": 28,
-          "score": 82,
+          "score": 83,
           "license": "Apache-2.0",
-          "lastCommit": "2026-12-07T16:02:10Z",
+          "lastCommit": "2026-12-07T21:58:35Z",
           "lastRelease": "2026-11-16T23:22:00Z",
           "archived": false,
           "status": "active",
@@ -23860,7 +23860,7 @@
             ],
             [
               "2026-12-07",
-              98394
+              98415
             ]
           ]
         },
@@ -23871,12 +23871,12 @@
           "description": "High-performance LLM serving framework powering 400K+ GPUs with best-in-class structured and constrained decoding.",
           "tagline": "High-performance LLM serving with constrained decoding",
           "note": "",
-          "stars": 39513,
-          "trend": 895,
+          "stars": 39534,
+          "trend": 916,
           "trendDays": 28,
           "score": 80,
           "license": "Apache-2.0",
-          "lastCommit": "2026-12-07T15:26:17Z",
+          "lastCommit": "2026-12-07T22:49:01Z",
           "lastRelease": "2026-12-04T22:25:32Z",
           "archived": false,
           "status": "active",
@@ -23948,7 +23948,7 @@
             ],
             [
               "2026-12-07",
-              39513
+              39534
             ]
           ]
         },
@@ -23964,7 +23964,7 @@
           "trendDays": 28,
           "score": 70,
           "license": "Other",
-          "lastCommit": "2026-12-07T14:17:32Z",
+          "lastCommit": "2026-12-07T19:52:01Z",
           "lastRelease": "2026-11-20T02:45:00Z",
           "archived": false,
           "status": "active",
@@ -24046,12 +24046,12 @@
           "description": "Toolkit for compressing, deploying, and serving large language and vision-language models.",
           "tagline": "Compress, deploy, and serve LLMs and vision models",
           "note": "",
-          "stars": 8169,
-          "trend": 33,
+          "stars": 8170,
+          "trend": 34,
           "trendDays": 28,
           "score": 71,
           "license": "Apache-2.0",
-          "lastCommit": "2026-12-07T11:36:56Z",
+          "lastCommit": "2026-12-07T21:27:15Z",
           "lastRelease": "2026-09-28T07:04:58Z",
           "archived": false,
           "status": "active",
@@ -24122,7 +24122,7 @@
             ],
             [
               "2026-12-07",
-              8169
+              8170
             ]
           ]
         },
@@ -24220,8 +24220,8 @@
           "description": "Heterogeneous inference framework that places experts across GPU and CPU, running large mixture-of-experts models on constrained hardware.",
           "tagline": "Heterogeneous GPU/CPU inference for MoE models",
           "note": "",
-          "stars": 19738,
-          "trend": 79,
+          "stars": 19740,
+          "trend": 81,
           "trendDays": 28,
           "score": 74,
           "license": "Apache-2.0",
@@ -24295,7 +24295,7 @@
             ],
             [
               "2026-12-07",
-              19738
+              19740
             ]
           ]
         },
@@ -24311,7 +24311,7 @@
           "trendDays": 28,
           "score": 70,
           "license": "Other",
-          "lastCommit": "2026-12-07T16:00:52Z",
+          "lastCommit": "2026-12-07T22:47:39Z",
           "lastRelease": "2026-12-04T02:46:11Z",
           "archived": false,
           "status": "active",
@@ -24481,10 +24481,10 @@
           "description": "Runs and fine-tunes language models on Apple silicon via MLX, with quantization and unified-memory execution across the Mac line.",
           "tagline": "LLM inference and tuning on Apple silicon",
           "note": "",
-          "stars": 7873,
-          "trend": 271,
+          "stars": 7879,
+          "trend": 277,
           "trendDays": 28,
-          "score": 76,
+          "score": 77,
           "license": "MIT",
           "lastCommit": "2026-12-01T07:50:14Z",
           "lastRelease": "2026-10-16T02:49:02Z",
@@ -24556,7 +24556,7 @@
             ],
             [
               "2026-12-07",
-              7873
+              7879
             ]
           ]
         },
@@ -24655,10 +24655,10 @@
           "description": "Machine learning compiler and high-performance deployment engine that runs LLMs natively on NVIDIA, AMD, Apple, and Intel GPUs as well as phones and browsers.",
           "tagline": "Universal LLM deployment engine built on ML compilation",
           "note": "",
-          "stars": 23509,
-          "trend": 192,
+          "stars": 23517,
+          "trend": 200,
           "trendDays": 28,
-          "score": 75,
+          "score": 76,
           "license": "Apache-2.0",
           "lastCommit": "2026-11-21T11:36:49Z",
           "lastRelease": null,
@@ -24692,7 +24692,7 @@
             ],
             [
               "2026-12-07",
-              23509
+              23517
             ]
           ]
         },
@@ -24703,12 +24703,12 @@
           "description": "Self-hosted, OpenAI-compatible local inference server that runs LLMs, vision, and audio models on consumer hardware through multiple backends such as llama.cpp and vLLM.",
           "tagline": "Self-hosted OpenAI-compatible local inference server",
           "note": "",
-          "stars": 50735,
-          "trend": 457,
+          "stars": 50739,
+          "trend": 461,
           "trendDays": 28,
           "score": 78,
           "license": "MIT",
-          "lastCommit": "2026-12-07T15:19:15Z",
+          "lastCommit": "2026-12-07T22:44:38Z",
           "lastRelease": "2026-12-05T09:08:37Z",
           "archived": false,
           "status": "active",
@@ -24744,7 +24744,7 @@
             ],
             [
               "2026-12-07",
-              50735
+              50739
             ]
           ]
         },
@@ -24755,12 +24755,12 @@
           "description": "Distributes and runs LLMs as a single portable executable by combining llama.cpp with Cosmopolitan Libc, now maintained by Mozilla.ai.",
           "tagline": "Run LLMs from a single portable executable",
           "note": "",
-          "stars": 26803,
-          "trend": 211,
+          "stars": 26805,
+          "trend": 213,
           "trendDays": 28,
           "score": 72,
           "license": "Other",
-          "lastCommit": "2026-12-06T20:39:57Z",
+          "lastCommit": "2026-12-07T21:17:17Z",
           "lastRelease": "2026-12-04T21:15:06Z",
           "archived": false,
           "status": "active",
@@ -24793,7 +24793,7 @@
             ],
             [
               "2026-12-07",
-              26803
+              26805
             ]
           ]
         },
@@ -24804,8 +24804,8 @@
           "description": "Runs frontier LLMs by pooling everyday devices such as Macs and GPUs into one cluster with automatic model partitioning and an OpenAI-compatible API.",
           "tagline": "Distributed LLM inference across everyday devices",
           "note": "",
-          "stars": 48719,
-          "trend": 451,
+          "stars": 48723,
+          "trend": 455,
           "trendDays": 28,
           "score": 78,
           "license": "Apache-2.0",
@@ -24839,7 +24839,7 @@
             ],
             [
               "2026-12-07",
-              48719
+              48723
             ]
           ]
         },
@@ -24850,8 +24850,8 @@
           "description": "Official inference framework for 1-bit LLMs (bitnet.cpp) with optimized CPU and GPU kernels for lossless 2-bit-per-weight inference (Microsoft).",
           "tagline": "Official inference framework for 1-bit LLMs",
           "note": "Quiet - minimal recent development.",
-          "stars": 42734,
-          "trend": 1220,
+          "stars": 42736,
+          "trend": 1222,
           "trendDays": 28,
           "score": 66,
           "license": "MIT",
@@ -24885,7 +24885,7 @@
             ],
             [
               "2026-12-07",
-              42734
+              42736
             ]
           ]
         },
@@ -24896,12 +24896,12 @@
           "description": "KV cache layer that shares and offloads attention caches across GPU, CPU, and storage for vLLM and SGLang, cutting time to first token.",
           "tagline": "KV cache layer for faster LLM serving",
           "note": "",
-          "stars": 12588,
-          "trend": 270,
+          "stars": 12589,
+          "trend": 271,
           "trendDays": 28,
           "score": 76,
           "license": "Apache-2.0",
-          "lastCommit": "2026-12-07T13:36:02Z",
+          "lastCommit": "2026-12-07T22:20:18Z",
           "lastRelease": "2026-12-02T12:05:42Z",
           "archived": false,
           "status": "active",
@@ -24936,7 +24936,7 @@
             ],
             [
               "2026-12-07",
-              12588
+              12589
             ]
           ]
         }
@@ -25674,8 +25674,8 @@
           "description": "Curated list of ML frameworks, libraries, and software organized by language.",
           "tagline": "ML frameworks and libraries organized by language",
           "note": "",
-          "stars": 74978,
-          "trend": 192,
+          "stars": 74980,
+          "trend": 194,
           "trendDays": 28,
           "score": 75,
           "license": "Other",
@@ -25748,7 +25748,7 @@
             ],
             [
               "2026-12-07",
-              74978
+              74980
             ]
           ]
         },
@@ -25759,8 +25759,8 @@
           "description": "Curated list of deep learning tutorials, projects, and communities.",
           "tagline": "Deep learning tutorials, projects, and communities",
           "note": "Kept as a reference index; see awesome-machine-learning for a maintained one.",
-          "stars": 29266,
-          "trend": 97,
+          "stars": 29269,
+          "trend": 100,
           "trendDays": 28,
           "score": 52,
           "license": null,
@@ -25833,7 +25833,7 @@
             ],
             [
               "2026-12-07",
-              29266
+              29269
             ]
           ]
         },
@@ -25844,8 +25844,8 @@
           "description": "Curated list of large language model resources covering papers, tools, and applications.",
           "tagline": "LLM resources covering papers, tools, and applications",
           "note": "Kept as a reference index; see awesome-generative-ai for a maintained one.",
-          "stars": 27544,
-          "trend": 53,
+          "stars": 27543,
+          "trend": 52,
           "trendDays": 28,
           "score": 60,
           "license": "CC0-1.0",
@@ -25920,7 +25920,7 @@
             ],
             [
               "2026-12-07",
-              27544
+              27543
             ]
           ]
         },
@@ -25931,8 +25931,8 @@
           "description": "Curated list of tools for deploying, monitoring, and scaling ML in production.",
           "tagline": "Tools for deploying and scaling ML in production",
           "note": "",
-          "stars": 21140,
-          "trend": 56,
+          "stars": 21143,
+          "trend": 59,
           "trendDays": 28,
           "score": 74,
           "license": "MIT",
@@ -26008,7 +26008,7 @@
             ],
             [
               "2026-12-07",
-              21140
+              21143
             ]
           ]
         },
@@ -26193,8 +26193,8 @@
           "description": "Ranked list of Python ML libraries scored on project quality across dozens of categories.",
           "tagline": "Python ML libraries ranked by project quality",
           "note": "Quiet - minimal recent development.",
-          "stars": 23889,
-          "trend": 30,
+          "stars": 23891,
+          "trend": 32,
           "trendDays": 28,
           "score": 60,
           "license": "CC-BY-SA-4.0",
@@ -26270,7 +26270,7 @@
             ],
             [
               "2026-12-07",
-              23889
+              23891
             ]
           ]
         },

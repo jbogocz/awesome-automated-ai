@@ -118,7 +118,7 @@ A curated list of tools for Automated AI/ML - from hyperparameter optimization t
 
 *End-to-end frameworks that automate model selection, hyperparameter tuning, and pipeline construction. Covers both open-source libraries and enterprise commercial platforms.*
 
-<details><summary>🟢 🥇 <b><a href="https://github.com/autogluon/autogluon">AutoGluon</a></b> <code>⭐ 10.9K</code> <code>↗️ +37</code> <code>Apache-2.0</code> Multi-modal stack ensembling, Kaggle champion</summary>
+<details><summary>🟢 🥇 <b><a href="https://github.com/autogluon/autogluon">AutoGluon</a></b> <code>⭐ 10.9K</code> <code>↗️ +39</code> <code>Apache-2.0</code> Multi-modal stack ensembling, Kaggle champion</summary>
 
 <br>
 
@@ -126,7 +126,7 @@ Multi-layer stack ensembling for tabular, text, image, time-series, and multimod
 
 ```
   Score     72/100
-  Stars     ⭐ 10,859 (+37 last 28d, +8 last 7d)
+  Stars     ⭐ 10,861 (+39 last 28d, +10 last 7d)
   Activity  🟢 Dec 2026
   Release   📦 Sep 2026
   License   Apache-2.0
@@ -185,7 +185,7 @@ Distributed machine learning platform with automatic training and tuning of many
 
 </details>
 
-<details><summary>🟢 <b>5</b> <b><a href="https://github.com/microsoft/FLAML">FLAML</a></b> <code>⭐ 4.4K</code> <code>↗️ +12</code> <code>MIT</code> Fast AutoML with minimal compute resources</summary>
+<details><summary>🟢 <b>5</b> <b><a href="https://github.com/microsoft/FLAML">FLAML</a></b> <code>⭐ 4.4K</code> <code>↗️ +13</code> <code>MIT</code> Fast AutoML with minimal compute resources</summary>
 
 <br>
 
@@ -193,7 +193,7 @@ Fast and lightweight AutoML that finds good models with minimal resources - ofte
 
 ```
   Score     68/100
-  Stars     ⭐ 4,430 (+12 last 28d, +7 last 7d)
+  Stars     ⭐ 4,431 (+13 last 28d, +8 last 7d)
   Activity  🟢 Dec 2026
   Release   📦 Dec 2026
   License   MIT
@@ -210,7 +210,7 @@ Build and evaluate dozens of scikit-learn models in a single line of code for ra
 
 ```
   Score     67/100
-  Stars     ⭐ 3,353 (+3 last 28d, 0 last 7d)
+  Stars     ⭐ 3,354 (+4 last 28d, +1 last 7d)
   Activity  🟢 Oct 2026
   Release   📦 Oct 2026
   License   MIT
@@ -510,7 +510,7 @@ Modular NAS framework for reproducible architecture search research (Microsoft).
 
 ```
   Score     51/100
-  Stars     ⭐ 2,538 (n/a)
+  Stars     ⭐ 2,537 (n/a)
   Activity  🔴 Aug 2022 - unmaintained 12+ months
   Release   📦 Aug 2022
   License   Apache-2.0
@@ -576,7 +576,7 @@ Modular NAS framework for reproducible architecture search research (Microsoft).
 
 *Libraries dedicated to finding optimal hyperparameters via Bayesian optimization, bandits, evolutionary search, or population-based training.*
 
-<details><summary>🟢 🥇 <b><a href="https://docs.ray.io/en/latest/tune/">Ray Tune</a></b> <code>⭐ 44.5K</code> <code>↗️ +233</code> <code>Apache-2.0</code> Distributed HPO at scale for any ML framework</summary>
+<details><summary>🟢 🥇 <b><a href="https://docs.ray.io/en/latest/tune/">Ray Tune</a></b> <code>⭐ 44.5K</code> <code>↗️ +238</code> <code>Apache-2.0</code> Distributed HPO at scale for any ML framework</summary>
 
 <br>
 
@@ -584,7 +584,7 @@ Distributed hyperparameter tuning at scale with support for any ML framework and
 
 ```
   Score     77/100
-  Stars     ⭐ 44,476 (+233 last 28d, +62 last 7d)
+  Stars     ⭐ 44,481 (+238 last 28d, +67 last 7d)
   Activity  🟢 Dec 2026
   Release   📦 Dec 2026
   License   Apache-2.0
@@ -593,7 +593,7 @@ Distributed hyperparameter tuning at scale with support for any ML framework and
 
 </details>
 
-<details><summary>🟢 🥈 <b><a href="https://github.com/optuna/optuna">Optuna</a></b> <code>⭐ 15.2K</code> <code>↗️ +139</code> <code>MIT</code> Most widely adopted HPO framework with pruning</summary>
+<details><summary>🟢 🥈 <b><a href="https://github.com/optuna/optuna">Optuna</a></b> <code>⭐ 15.2K</code> <code>↗️ +141</code> <code>MIT</code> Most widely adopted HPO framework with pruning</summary>
 
 <br>
 
@@ -601,7 +601,7 @@ Define-by-run API with pruning, distributed execution, and a dashboard - the mos
 
 ```
   Score     74/100
-  Stars     ⭐ 15,162 (+139 last 28d, +45 last 7d)
+  Stars     ⭐ 15,164 (+141 last 28d, +47 last 7d)
   Activity  🟢 Nov 2026
   Release   📦 Nov 2026
   License   MIT
@@ -797,7 +797,7 @@ Library that prepares dataframes for scikit-learn, with TableVectorizer and tabu
 
 ```
   Score     65/100
-  Stars     ⭐ 1,674 (+5 last 28d, +1 last 7d)
+  Stars     ⭐ 1,675 (+6 last 28d, +2 last 7d)
   Activity  🟢 Dec 2026
   Release   📦 Nov 2026
   License   BSD-3-Clause
@@ -932,7 +932,7 @@ Scikit-learn-compatible automated feature engineering and selection that generat
 
 *Pretrained models that replace traditional tabular AutoML pipelines with a single forward pass or zero-shot inference on structured data.*
 
-<details><summary>🟢 🥇 <b><a href="https://github.com/PriorLabs/TabPFN">TabPFN</a></b> <code>⭐ 8.6K</code> <code>↗️ +211</code> <code>Apache-2.0</code> Beats tuned XGBoost in 2.8 seconds flat</summary>
+<details><summary>🟢 🥇 <b><a href="https://github.com/PriorLabs/TabPFN">TabPFN</a></b> <code>⭐ 8.6K</code> <code>↗️ +212</code> <code>Apache-2.0</code> Beats tuned XGBoost in 2.8 seconds flat</summary>
 
 <br>
 
@@ -940,7 +940,7 @@ Tabular foundation model that predicts in a single forward pass without per-data
 
 ```
   Score     75/100
-  Stars     ⭐ 8,608 (+211 last 28d, +49 last 7d)
+  Stars     ⭐ 8,609 (+212 last 28d, +50 last 7d)
   Activity  🟢 Dec 2026
   Release   📦 Nov 2026
   License   Apache-2.0
@@ -983,7 +983,7 @@ Structured-data foundation model that jointly models variables and missingness v
 
 </details>
 
-<details><summary>🟢 <b>4</b> <b><a href="https://github.com/google-research/tabfm">TabFM</a></b> <code>⭐ 2.9K</code> <code>↗️ +28</code> <code>Apache-2.0</code> Pretrained tabular foundation model from Google</summary>
+<details><summary>🟢 <b>4</b> <b><a href="https://github.com/google-research/tabfm">TabFM</a></b> <code>⭐ 2.9K</code> <code>↗️ +29</code> <code>Apache-2.0</code> Pretrained tabular foundation model from Google</summary>
 
 <br>
 
@@ -991,7 +991,7 @@ Pretrained tabular foundation model from Google Research for regression and clas
 
 ```
   Score     64/100
-  Stars     ⭐ 2,870 (+28 last 28d, +2 last 7d)
+  Stars     ⭐ 2,871 (+29 last 28d, +3 last 7d)
   Activity  🟢 Nov 2026
   Release   📦 Jul 2026
   License   Apache-2.0
@@ -1125,7 +1125,7 @@ Comprehensive toolkit and benchmark for tabular learning covering 35+ deep metho
 
 </details>
 
-<details><summary>🟡 <b>4</b> <b><a href="https://github.com/openai/mle-bench">MLE-Bench</a></b> <code>⭐ 1.8K</code> <code>↗️ +19</code> <code>Other</code> 75 Kaggle competitions for evaluating ML agents</summary>
+<details><summary>🟡 <b>4</b> <b><a href="https://github.com/openai/mle-bench">MLE-Bench</a></b> <code>⭐ 1.8K</code> <code>↗️ +20</code> <code>Other</code> 75 Kaggle competitions for evaluating ML agents</summary>
 
 <br>
 
@@ -1133,7 +1133,7 @@ Benchmark using 75 Kaggle competitions to evaluate ML engineering agents (OpenAI
 
 ```
   Score     48/100
-  Stars     ⭐ 1,812 (+19 last 28d, +5 last 7d)
+  Stars     ⭐ 1,813 (+20 last 28d, +6 last 7d)
   Activity  🟡 Apr 2026
   License   Other
   Tags      agents · openai · evaluation · benchmark · ml-engineering
@@ -1199,7 +1199,7 @@ Benchmark using 75 Kaggle competitions to evaluate ML engineering agents (OpenAI
 
 *Tools that automate adapting large language models to specific tasks and domains via SFT, LoRA, QLoRA, DPO, RLHF, and related methods.*
 
-<details><summary>🟢 🥇 <b><a href="https://github.com/unslothai/unsloth">Unsloth</a></b> <code>⭐ 82.0K</code> <code>↗️ +2733</code> <code>Apache-2.0</code> Fine-tune LLMs 2x faster with 70% less VRAM</summary>
+<details><summary>🟢 🥇 <b><a href="https://github.com/unslothai/unsloth">Unsloth</a></b> <code>⭐ 82.1K</code> <code>↗️ +2843</code> <code>Apache-2.0</code> Fine-tune LLMs 2x faster with 70% less VRAM</summary>
 
 <br>
 
@@ -1207,7 +1207,7 @@ Fine-tune LLMs, TTS, and embedding models 2x faster with 70% less VRAM through o
 
 ```
   Score     85/100
-  Stars     ⭐ 81,981 (+2733 last 28d, +1433 last 7d)
+  Stars     ⭐ 82,091 (+2843 last 28d, +1543 last 7d)
   Activity  🟢 Dec 2026
   Release   📦 Dec 2026
   License   Apache-2.0
@@ -1216,7 +1216,7 @@ Fine-tune LLMs, TTS, and embedding models 2x faster with 70% less VRAM through o
 
 </details>
 
-<details><summary>🟢 🥈 <b><a href="https://github.com/hiyouga/LlamaFactory">LLaMA-Factory</a></b> <code>⭐ 76.4K</code> <code>↗️ +471</code> <code>Apache-2.0</code> Unified fine-tuning for 100+ LLMs with web UI</summary>
+<details><summary>🟢 🥈 <b><a href="https://github.com/hiyouga/LlamaFactory">LLaMA-Factory</a></b> <code>⭐ 76.4K</code> <code>↗️ +472</code> <code>Apache-2.0</code> Unified fine-tuning for 100+ LLMs with web UI</summary>
 
 <br>
 
@@ -1224,7 +1224,7 @@ Unified fine-tuning framework for 100+ LLMs and VLMs with Full, LoRA, QLoRA, and
 
 ```
   Score     79/100
-  Stars     ⭐ 76,433 (+471 last 28d, +103 last 7d)
+  Stars     ⭐ 76,434 (+472 last 28d, +104 last 7d)
   Activity  🟢 Dec 2026
   Release   📦 May 2026
   License   Apache-2.0
@@ -1233,7 +1233,7 @@ Unified fine-tuning framework for 100+ LLMs and VLMs with Full, LoRA, QLoRA, and
 
 </details>
 
-<details><summary>🟢 🥉 <b><a href="https://github.com/huggingface/lerobot">LeRobot</a></b> <code>⭐ 29.3K</code> <code>↗️ +505</code> <code>Apache-2.0</code> End-to-end learning for robotics</summary>
+<details><summary>🟢 🥉 <b><a href="https://github.com/huggingface/lerobot">LeRobot</a></b> <code>⭐ 29.3K</code> <code>↗️ +509</code> <code>Apache-2.0</code> End-to-end learning for robotics</summary>
 
 <br>
 
@@ -1241,7 +1241,7 @@ Hugging Face's end-to-end library for robotics learning with pretrained policies
 
 ```
   Score     78/100
-  Stars     ⭐ 29,278 (+505 last 28d, +107 last 7d)
+  Stars     ⭐ 29,282 (+509 last 28d, +111 last 7d)
   Activity  🟢 Dec 2026
   Release   📦 Nov 2026
   License   Apache-2.0
@@ -1250,7 +1250,7 @@ Hugging Face's end-to-end library for robotics learning with pretrained policies
 
 </details>
 
-<details><summary>🟢 <b>4</b> <b><a href="https://github.com/verl-project/verl">verl</a></b> <code>⭐ 24.5K</code> <code>↗️ +309</code> <code>Apache-2.0</code> Flexible RL post-training framework for LLMs</summary>
+<details><summary>🟢 <b>4</b> <b><a href="https://github.com/verl-project/verl">verl</a></b> <code>⭐ 24.5K</code> <code>↗️ +310</code> <code>Apache-2.0</code> Flexible RL post-training framework for LLMs</summary>
 
 <br>
 
@@ -1258,7 +1258,7 @@ Flexible and efficient reinforcement-learning post-training framework for LLMs (
 
 ```
   Score     76/100
-  Stars     ⭐ 24,484 (+309 last 28d, +70 last 7d)
+  Stars     ⭐ 24,485 (+310 last 28d, +71 last 7d)
   Activity  🟢 Dec 2026
   Release   📦 Dec 2026
   License   Apache-2.0
@@ -1266,7 +1266,7 @@ Flexible and efficient reinforcement-learning post-training framework for LLMs (
 
 </details>
 
-<details><summary>🟢 <b>5</b> <b><a href="https://github.com/huggingface/trl">TRL</a></b> <code>⭐ 19.9K</code> <code>↗️ +223</code> <code>Apache-2.0</code> RLHF, DPO, and GRPO trainers for LLM alignment</summary>
+<details><summary>🟢 <b>5</b> <b><a href="https://github.com/huggingface/trl">TRL</a></b> <code>⭐ 19.9K</code> <code>↗️ +226</code> <code>Apache-2.0</code> RLHF, DPO, and GRPO trainers for LLM alignment</summary>
 
 <br>
 
@@ -1274,7 +1274,7 @@ Transformer Reinforcement Learning with SFT, DPO, RLHF, and GRPO trainers for al
 
 ```
   Score     75/100
-  Stars     ⭐ 19,919 (+223 last 28d, +54 last 7d)
+  Stars     ⭐ 19,922 (+226 last 28d, +57 last 7d)
   Activity  🟢 Dec 2026
   Release   📦 Nov 2026
   License   Apache-2.0
@@ -1300,7 +1300,7 @@ ModelScope framework for continued pretraining, SFT, DPO, and GRPO of 600+ LLMs 
 
 </details>
 
-<details><summary>🟢 <b>7</b> <b><a href="https://github.com/huggingface/peft">PEFT</a></b> <code>⭐ 22.0K</code> <code>↗️ +75</code> <code>Apache-2.0</code> Standard LoRA and parameter-efficient fine-tuning library</summary>
+<details><summary>🟢 <b>7</b> <b><a href="https://github.com/huggingface/peft">PEFT</a></b> <code>⭐ 22.0K</code> <code>↗️ +78</code> <code>Apache-2.0</code> Standard LoRA and parameter-efficient fine-tuning library</summary>
 
 <br>
 
@@ -1308,7 +1308,7 @@ Standard library for parameter-efficient fine-tuning - LoRA, QLoRA, Spectrum, an
 
 ```
   Score     74/100
-  Stars     ⭐ 21,955 (+75 last 28d, +22 last 7d)
+  Stars     ⭐ 21,958 (+78 last 28d, +25 last 7d)
   Activity  🟢 Dec 2026
   Release   📦 Nov 2026
   License   Apache-2.0
@@ -1317,7 +1317,7 @@ Standard library for parameter-efficient fine-tuning - LoRA, QLoRA, Spectrum, an
 
 </details>
 
-<details><summary>🟢 <b>8</b> <b><a href="https://github.com/microsoft/agent-lightning">Agent Lightning</a></b> <code>⭐ 19.0K</code> <code>↗️ +106</code> <code>MIT</code> Train and optimize agents with reinforcement learning</summary>
+<details><summary>🟢 <b>8</b> <b><a href="https://github.com/microsoft/agent-lightning">Agent Lightning</a></b> <code>⭐ 19.0K</code> <code>↗️ +108</code> <code>MIT</code> Train and optimize agents with reinforcement learning</summary>
 
 <br>
 
@@ -1325,7 +1325,7 @@ Trainer that turns agent execution traces into reinforcement-learning signal, op
 
 ```
   Score     74/100
-  Stars     ⭐ 19,036 (+106 last 28d, +21 last 7d)
+  Stars     ⭐ 19,038 (+108 last 28d, +23 last 7d)
   Activity  🟢 Nov 2026
   Release   📦 Nov 2026
   License   MIT
@@ -1334,7 +1334,7 @@ Trainer that turns agent execution traces into reinforcement-learning signal, op
 
 </details>
 
-<details><summary>🟢 <b>9</b> <b><a href="https://github.com/axolotl-ai-cloud/axolotl">Axolotl</a></b> <code>⭐ 12.8K</code> <code>↗️ +104</code> <code>Apache-2.0</code> Production-grade multi-GPU fine-tuning framework</summary>
+<details><summary>🟢 <b>9</b> <b><a href="https://github.com/axolotl-ai-cloud/axolotl">Axolotl</a></b> <code>⭐ 12.8K</code> <code>↗️ +106</code> <code>Apache-2.0</code> Production-grade multi-GPU fine-tuning framework</summary>
 
 <br>
 
@@ -1342,7 +1342,7 @@ Production-grade fine-tuning with multi-GPU support, sequence parallelism, and m
 
 ```
   Score     73/100
-  Stars     ⭐ 12,779 (+104 last 28d, +22 last 7d)
+  Stars     ⭐ 12,781 (+106 last 28d, +24 last 7d)
   Activity  🟢 Dec 2026
   Release   📦 Oct 2026
   License   Apache-2.0
@@ -1351,7 +1351,7 @@ Production-grade fine-tuning with multi-GPU support, sequence parallelism, and m
 
 </details>
 
-<details><summary>🟢 <b>10</b> <b><a href="https://github.com/Lightning-AI/litgpt">LitGPT</a></b> <code>⭐ 13.8K</code> <code>↗️ +29</code> <code>Apache-2.0</code> Pretrain, fine-tune, and deploy 20+ LLM architectures</summary>
+<details><summary>🟢 <b>10</b> <b><a href="https://github.com/Lightning-AI/litgpt">LitGPT</a></b> <code>⭐ 13.8K</code> <code>↗️ +30</code> <code>Apache-2.0</code> Pretrain, fine-tune, and deploy 20+ LLM architectures</summary>
 
 <br>
 
@@ -1359,7 +1359,7 @@ Recipes for pretraining, fine-tuning, and deploying 20+ LLM architectures on you
 
 ```
   Score     72/100
-  Stars     ⭐ 13,775 (+29 last 28d, +7 last 7d)
+  Stars     ⭐ 13,776 (+30 last 28d, +8 last 7d)
   Activity  🟢 Nov 2026
   Release   📦 Nov 2026
   License   Apache-2.0
@@ -1385,7 +1385,7 @@ Ray-based scalable framework for RLHF and agentic RL training of LLMs with PPO, 
 
 </details>
 
-<details><summary>🟢 <b>12</b> <b><a href="https://github.com/OpenPipe/ART">OpenPipe ART</a></b> <code>⭐ 10.9K</code> <code>↗️ +64</code> <code>Apache-2.0</code> GRPO training for multi-step agents</summary>
+<details><summary>🟢 <b>12</b> <b><a href="https://github.com/OpenPipe/ART">OpenPipe ART</a></b> <code>⭐ 10.9K</code> <code>↗️ +63</code> <code>Apache-2.0</code> GRPO training for multi-step agents</summary>
 
 <br>
 
@@ -1393,7 +1393,7 @@ Agent Reinforcement Trainer: trains multi-step LLM agents on real tasks with GRP
 
 ```
   Score     72/100
-  Stars     ⭐ 10,913 (+64 last 28d, +33 last 7d)
+  Stars     ⭐ 10,912 (+63 last 28d, +32 last 7d)
   Activity  🟢 Dec 2026
   Release   📦 Nov 2026
   License   Apache-2.0
@@ -1436,7 +1436,7 @@ No-code GUI for fine-tuning LLMs with SFT, DPO, and RLHF, plus experiment tracki
 
 </details>
 
-<details><summary>🟢 <b>15</b> <b><a href="https://github.com/meta-pytorch/torchtune">torchtune</a></b> <code>⭐ 5.8K</code> <code>↗️ +10</code> <code>BSD-3-Clause</code> Native PyTorch LLM fine-tuning with YAML configs</summary>
+<details><summary>🟢 <b>15</b> <b><a href="https://github.com/meta-pytorch/torchtune">torchtune</a></b> <code>⭐ 5.8K</code> <code>↗️ +11</code> <code>BSD-3-Clause</code> Native PyTorch LLM fine-tuning with YAML configs</summary>
 
 <br>
 
@@ -1444,7 +1444,7 @@ Native PyTorch library for fine-tuning LLMs with composable building blocks and 
 
 ```
   Score     63/100
-  Stars     ⭐ 5,829 (+10 last 28d, +3 last 7d)
+  Stars     ⭐ 5,830 (+11 last 28d, +4 last 7d)
   Activity  🟢 Nov 2026
   Release   📦 Apr 2025
   License   BSD-3-Clause
@@ -1527,7 +1527,7 @@ Managed service from Adaption that automates the research loop behind model trai
 
 *Systematic optimization of prompts, instructions, and demonstrations to improve LLM performance without manual tuning.*
 
-<details><summary>🟢 🥇 <b><a href="https://github.com/gepa-ai/gepa">GEPA</a></b> <code>⭐ 7.7K</code> <code>↗️ +375</code> <code>MIT</code> Reflective Pareto prompt evolution, ICLR 2026 Oral</summary>
+<details><summary>🟢 🥇 <b><a href="https://github.com/gepa-ai/gepa">GEPA</a></b> <code>⭐ 7.7K</code> <code>↗️ +380</code> <code>MIT</code> Reflective Pareto prompt evolution, ICLR 2026 Oral</summary>
 
 <br>
 
@@ -1535,7 +1535,7 @@ Genetic-Pareto reflective prompt optimizer - outperforms RL methods like GRPO by
 
 ```
   Score     79/100
-  Stars     ⭐ 7,725 (+375 last 28d, +82 last 7d)
+  Stars     ⭐ 7,730 (+380 last 28d, +87 last 7d)
   Activity  🟢 Nov 2026
   Release   📦 Jul 2026
   License   MIT
@@ -1544,7 +1544,7 @@ Genetic-Pareto reflective prompt optimizer - outperforms RL methods like GRPO by
 
 </details>
 
-<details><summary>🟢 🥈 <b><a href="https://github.com/stanfordnlp/dspy">DSPy</a></b> <code>⭐ 39.4K</code> <code>↗️ +428</code> <code>MIT</code> Automatic prompt optimizers replacing hand-written prompts</summary>
+<details><summary>🟢 🥈 <b><a href="https://github.com/stanfordnlp/dspy">DSPy</a></b> <code>⭐ 39.4K</code> <code>↗️ +433</code> <code>MIT</code> Automatic prompt optimizers replacing hand-written prompts</summary>
 
 <br>
 
@@ -1552,7 +1552,7 @@ Declarative framework replacing hand-written prompts with automatic optimizers -
 
 ```
   Score     78/100
-  Stars     ⭐ 39,413 (+428 last 28d, +93 last 7d)
+  Stars     ⭐ 39,418 (+433 last 28d, +98 last 7d)
   Activity  🟢 Dec 2026
   Release   📦 Nov 2026
   License   MIT
@@ -1613,6 +1613,23 @@ Open-source command-line tool for building, optimizing, and managing prompts at 
 
 ---
 
+<details><summary>🔴 🗄️ <i><a href="https://github.com/zou-group/textgrad">TextGrad</a></i> <code>⭐ 3.8K</code> <code>MIT</code> Gradient-like optimization of AI via text feedback</summary>
+
+<br>
+
+*Automatic differentiation via text feedback, enabling gradient-like optimization of compound AI systems (Nature 2024). **GEPA and DSPy carry this line of work forward.***
+
+```
+  Score     54/100
+  Stars     ⭐ 3,812 (n/a)
+  Activity  🔴 Jul 2025 - historical
+  Release   📦 Dec 2024
+  License   MIT
+  Tags      large-language-models · prompt-optimization
+```
+
+</details>
+
 <details><summary>🔴 💤 <i><a href="https://github.com/microsoft/PromptWizard">PromptWizard</a></i> <code>⭐ 4.0K</code> <code>MIT</code> Agent-driven self-evolving prompt optimization</summary>
 
 <br>
@@ -1625,23 +1642,6 @@ Open-source command-line tool for building, optimizing, and managing prompts at 
   Activity  🔴 Aug 2025 - unmaintained 12+ months
   License   MIT
   Tags      automl · prompt-engineering · prompt-optimization · microsoft
-```
-
-</details>
-
-<details><summary>🔴 🗄️ <i><a href="https://github.com/zou-group/textgrad">TextGrad</a></i> <code>⭐ 3.8K</code> <code>MIT</code> Gradient-like optimization of AI via text feedback</summary>
-
-<br>
-
-*Automatic differentiation via text feedback, enabling gradient-like optimization of compound AI systems (Nature 2024). **GEPA and DSPy carry this line of work forward.***
-
-```
-  Score     53/100
-  Stars     ⭐ 3,811 (n/a)
-  Activity  🔴 Jul 2025 - historical
-  Release   📦 Dec 2024
-  License   MIT
-  Tags      large-language-models · prompt-optimization
 ```
 
 </details>
@@ -1686,7 +1686,7 @@ Open-source command-line tool for building, optimizing, and managing prompts at 
 
 *Libraries and SDKs for building multi-agent systems, conversational agents, tool-using agents, and agentic workflows. Also includes agent infrastructure like memory, browser control, and sandboxes.*
 
-<details><summary>🟢 🥇 <b><a href="https://github.com/thedotmack/claude-mem">claude-mem</a></b> <code>⭐ 122.1K</code> <code>↗️ +6773</code> <code>Apache-2.0</code> Persistent compressed memory across coding-agent sessions</summary>
+<details><summary>🟢 🥇 <b><a href="https://github.com/thedotmack/claude-mem">claude-mem</a></b> <code>⭐ 122.1K</code> <code>↗️ +6804</code> <code>Apache-2.0</code> Persistent compressed memory across coding-agent sessions</summary>
 
 <br>
 
@@ -1694,7 +1694,7 @@ Persistent memory plugin for coding agents - captures what the agent does in a s
 
 ```
   Score     90/100
-  Stars     ⭐ 122,112 (+6773 last 28d, +1290 last 7d)
+  Stars     ⭐ 122,143 (+6804 last 28d, +1321 last 7d)
   Activity  🟢 Dec 2026
   Release   📦 Dec 2026
   License   Apache-2.0
@@ -1703,7 +1703,7 @@ Persistent memory plugin for coding agents - captures what the agent does in a s
 
 </details>
 
-<details><summary>🟢 🥈 <b><a href="https://github.com/hindsightai/hindsight">Hindsight</a></b> <code>⭐ 65.3K</code> <code>↗️ +5260</code> <code>MIT</code> Agent memory that learns, not just remembers</summary>
+<details><summary>🟢 🥈 <b><a href="https://github.com/hindsightai/hindsight">Hindsight</a></b> <code>⭐ 65.4K</code> <code>↗️ +5288</code> <code>MIT</code> Agent memory that learns, not just remembers</summary>
 
 <br>
 
@@ -1711,7 +1711,7 @@ Agent memory engine built for learning rather than plain recall - backed by a pu
 
 ```
   Score     90/100
-  Stars     ⭐ 65,345 (+5260 last 28d, +1089 last 7d)
+  Stars     ⭐ 65,373 (+5288 last 28d, +1117 last 7d)
   Activity  🟢 Dec 2026
   Release   📦 Dec 2026
   License   MIT
@@ -1720,7 +1720,7 @@ Agent memory engine built for learning rather than plain recall - backed by a pu
 
 </details>
 
-<details><summary>🟢 🥉 <b><a href="https://github.com/NousResearch/hermes-agent">Hermes Agent</a></b> <code>⭐ 268.9K</code> <code>↗️ +6919</code> <code>MIT</code> Self-improving agent that learns skills from experience</summary>
+<details><summary>🟢 🥉 <b><a href="https://github.com/NousResearch/hermes-agent">Hermes Agent</a></b> <code>⭐ 269.0K</code> <code>↗️ +6982</code> <code>MIT</code> Self-improving agent that learns skills from experience</summary>
 
 <br>
 
@@ -1728,7 +1728,7 @@ Self-improving agent with a built-in learning loop - it creates skills from expe
 
 ```
   Score     88/100
-  Stars     ⭐ 268,944 (+6919 last 28d, +1734 last 7d)
+  Stars     ⭐ 269,007 (+6982 last 28d, +1797 last 7d)
   Activity  🟢 Dec 2026
   Release   📦 Dec 2026
   License   MIT
@@ -1737,7 +1737,7 @@ Self-improving agent with a built-in learning loop - it creates skills from expe
 
 </details>
 
-<details><summary>🟢 <b>4</b> <b><a href="https://github.com/openclaw/openclaw">OpenClaw</a></b> <code>⭐ 395.8K</code> <code>↗️ +1538</code> <code>MIT</code> Self-hosted personal AI assistant on your channels</summary>
+<details><summary>🟢 <b>4</b> <b><a href="https://github.com/openclaw/openclaw">OpenClaw</a></b> <code>⭐ 395.8K</code> <code>↗️ +1562</code> <code>MIT</code> Self-hosted personal AI assistant on your channels</summary>
 
 <br>
 
@@ -1745,7 +1745,7 @@ Self-hosted personal AI assistant that answers on 15+ channels you already use -
 
 ```
   Score     85/100
-  Stars     ⭐ 395,784 (+1538 last 28d, +312 last 7d)
+  Stars     ⭐ 395,808 (+1562 last 28d, +336 last 7d)
   Activity  🟢 Dec 2026
   Release   📦 Dec 2026
   License   MIT
@@ -1754,7 +1754,7 @@ Self-hosted personal AI assistant that answers on 15+ channels you already use -
 
 </details>
 
-<details><summary>🟢 <b>5</b> <b><a href="https://github.com/browser-use/browser-use">Browser Use</a></b> <code>⭐ 123.0K</code> <code>↗️ +2527</code> <code>MIT</code> LLM-driven browser automation framework</summary>
+<details><summary>🟢 <b>5</b> <b><a href="https://github.com/browser-use/browser-use">Browser Use</a></b> <code>⭐ 123.0K</code> <code>↗️ +2543</code> <code>MIT</code> LLM-driven browser automation framework</summary>
 
 <br>
 
@@ -1762,7 +1762,7 @@ Playwright-powered agent harness that makes websites accessible to LLMs so they 
 
 ```
   Score     84/100
-  Stars     ⭐ 122,967 (+2527 last 28d, +562 last 7d)
+  Stars     ⭐ 122,983 (+2543 last 28d, +578 last 7d)
   Activity  🟢 Dec 2026
   Release   📦 Dec 2026
   License   MIT
@@ -1771,7 +1771,7 @@ Playwright-powered agent harness that makes websites accessible to LLMs so they 
 
 </details>
 
-<details><summary>🟢 <b>6</b> <b><a href="https://github.com/mem0ai/mem0">Mem0</a></b> <code>⭐ 70.2K</code> <code>↗️ +1468</code> <code>Apache-2.0</code> Universal memory layer for agents</summary>
+<details><summary>🟢 <b>6</b> <b><a href="https://github.com/mem0ai/mem0">Mem0</a></b> <code>⭐ 70.2K</code> <code>↗️ +1477</code> <code>Apache-2.0</code> Universal memory layer for agents</summary>
 
 <br>
 
@@ -1779,7 +1779,7 @@ Universal memory layer that gives AI agents persistent, personalized long-term m
 
 ```
   Score     82/100
-  Stars     ⭐ 70,169 (+1468 last 28d, +452 last 7d)
+  Stars     ⭐ 70,178 (+1477 last 28d, +461 last 7d)
   Activity  🟢 Nov 2026
   Release   📦 Sep 2026
   License   Apache-2.0
@@ -1788,7 +1788,7 @@ Universal memory layer that gives AI agents persistent, personalized long-term m
 
 </details>
 
-<details><summary>🟢 <b>7</b> <b><a href="https://github.com/langchain-ai/langchain">LangChain</a></b> <code>⭐ 150.5K</code> <code>↗️ +1195</code> <code>MIT</code> The original LLM framework, evolved for agents</summary>
+<details><summary>🟢 <b>7</b> <b><a href="https://github.com/langchain-ai/langchain">LangChain</a></b> <code>⭐ 150.5K</code> <code>↗️ +1213</code> <code>MIT</code> The original LLM framework, evolved for agents</summary>
 
 <br>
 
@@ -1796,7 +1796,7 @@ The framework that defined LLM application development, now an agent engineering
 
 ```
   Score     82/100
-  Stars     ⭐ 150,472 (+1195 last 28d, +283 last 7d)
+  Stars     ⭐ 150,490 (+1213 last 28d, +301 last 7d)
   Activity  🟢 Dec 2026
   Release   📦 Dec 2026
   License   MIT
@@ -1805,7 +1805,7 @@ The framework that defined LLM application development, now an agent engineering
 
 </details>
 
-<details><summary>🟢 <b>8</b> <b><a href="https://github.com/langflow-ai/langflow">Langflow</a></b> <code>⭐ 157.1K</code> <code>↗️ +663</code> <code>MIT</code> Visual builder for agents and workflows</summary>
+<details><summary>🟢 <b>8</b> <b><a href="https://github.com/langflow-ai/langflow">Langflow</a></b> <code>⭐ 157.1K</code> <code>↗️ +668</code> <code>MIT</code> Visual builder for agents and workflows</summary>
 
 <br>
 
@@ -1813,7 +1813,7 @@ Platform for building and deploying AI agents and workflows with a visual canvas
 
 ```
   Score     82/100
-  Stars     ⭐ 157,141 (+663 last 28d, +104 last 7d)
+  Stars     ⭐ 157,146 (+668 last 28d, +109 last 7d)
   Activity  🟢 Dec 2026
   Release   📦 Dec 2026
   License   MIT
@@ -1822,7 +1822,7 @@ Platform for building and deploying AI agents and workflows with a visual canvas
 
 </details>
 
-<details><summary>🟢 <b>9</b> <b><a href="https://github.com/langchain-ai/langgraph">LangGraph</a></b> <code>⭐ 46.0K</code> <code>↗️ +1248</code> <code>MIT</code> Stateful graph runtime for agents</summary>
+<details><summary>🟢 <b>9</b> <b><a href="https://github.com/langchain-ai/langgraph">LangGraph</a></b> <code>⭐ 46.0K</code> <code>↗️ +1257</code> <code>MIT</code> Stateful graph runtime for agents</summary>
 
 <br>
 
@@ -1830,7 +1830,7 @@ LangChain's graph-based runtime for building stateful, resilient agents with che
 
 ```
   Score     81/100
-  Stars     ⭐ 45,955 (+1248 last 28d, +335 last 7d)
+  Stars     ⭐ 45,964 (+1257 last 28d, +344 last 7d)
   Activity  🟢 Dec 2026
   Release   📦 Dec 2026
   License   MIT
@@ -1839,7 +1839,7 @@ LangChain's graph-based runtime for building stateful, resilient agents with che
 
 </details>
 
-<details><summary>🟢 <b>10</b> <b><a href="https://github.com/bytedance/deer-flow">DeerFlow</a></b> <code>⭐ 86.2K</code> <code>↗️ +1031</code> <code>MIT</code> Super-agent harness with sub-agents and sandboxes</summary>
+<details><summary>🟢 <b>10</b> <b><a href="https://github.com/bytedance/deer-flow">DeerFlow</a></b> <code>⭐ 86.2K</code> <code>↗️ +1039</code> <code>MIT</code> Super-agent harness with sub-agents and sandboxes</summary>
 
 <br>
 
@@ -1847,7 +1847,7 @@ Open-source super-agent harness that orchestrates sub-agents, memory, and sandbo
 
 ```
   Score     81/100
-  Stars     ⭐ 86,223 (+1031 last 28d, +223 last 7d)
+  Stars     ⭐ 86,231 (+1039 last 28d, +231 last 7d)
   Activity  🟢 Dec 2026
   Release   📦 Nov 2026
   License   MIT
@@ -1856,7 +1856,7 @@ Open-source super-agent harness that orchestrates sub-agents, memory, and sandbo
 
 </details>
 
-<details><summary>🟢 <b>11</b> <b><a href="https://github.com/crewAIInc/crewAI">CrewAI</a></b> <code>⭐ 61.6K</code> <code>↗️ +918</code> <code>MIT</code> Role-playing specialist agents for complex workflows</summary>
+<details><summary>🟢 <b>11</b> <b><a href="https://github.com/crewAIInc/crewAI">CrewAI</a></b> <code>⭐ 61.6K</code> <code>↗️ +921</code> <code>MIT</code> Role-playing specialist agents for complex workflows</summary>
 
 <br>
 
@@ -1864,7 +1864,7 @@ Multi-agent framework orchestrating role-playing specialist agents for complex A
 
 ```
   Score     80/100
-  Stars     ⭐ 61,610 (+918 last 28d, +224 last 7d)
+  Stars     ⭐ 61,613 (+921 last 28d, +227 last 7d)
   Activity  🟢 Dec 2026
   Release   📦 Dec 2026
   License   MIT
@@ -1873,7 +1873,7 @@ Multi-agent framework orchestrating role-playing specialist agents for complex A
 
 </details>
 
-<details><summary>🟢 <b>12</b> <b><a href="https://github.com/Mintplex-Labs/anything-llm">AnythingLLM</a></b> <code>⭐ 69.0K</code> <code>↗️ +873</code> <code>MIT</code> Local-first all-in-one agent and RAG workspace</summary>
+<details><summary>🟢 <b>12</b> <b><a href="https://github.com/Mintplex-Labs/anything-llm">AnythingLLM</a></b> <code>⭐ 69.0K</code> <code>↗️ +875</code> <code>MIT</code> Local-first all-in-one agent and RAG workspace</summary>
 
 <br>
 
@@ -1881,7 +1881,7 @@ All-in-one local-first AI workspace - chat with documents, run agents, and keep 
 
 ```
   Score     80/100
-  Stars     ⭐ 68,983 (+873 last 28d, +196 last 7d)
+  Stars     ⭐ 68,985 (+875 last 28d, +198 last 7d)
   Activity  🟢 Dec 2026
   Release   📦 Nov 2026
   License   MIT
@@ -1890,7 +1890,7 @@ All-in-one local-first AI workspace - chat with documents, run agents, and keep 
 
 </details>
 
-<details><summary>🟢 <b>13</b> <b><a href="https://github.com/langgenius/dify">Dify</a></b> <code>⭐ 162.6K</code> <code>↗️ +1799</code> <code>Other</code> Visual platform for production agentic workflows</summary>
+<details><summary>🟢 <b>13</b> <b><a href="https://github.com/langgenius/dify">Dify</a></b> <code>⭐ 162.6K</code> <code>↗️ +1822</code> <code>Other</code> Visual platform for production agentic workflows</summary>
 
 <br>
 
@@ -1898,7 +1898,7 @@ Production-ready platform for building agentic workflows visually, with built-in
 
 ```
   Score     79/100
-  Stars     ⭐ 162,572 (+1799 last 28d, +407 last 7d)
+  Stars     ⭐ 162,595 (+1822 last 28d, +430 last 7d)
   Activity  🟢 Dec 2026
   Release   📦 Nov 2026
   License   Other
@@ -1907,7 +1907,7 @@ Production-ready platform for building agentic workflows visually, with built-in
 
 </details>
 
-<details><summary>🟢 <b>14</b> <b><a href="https://github.com/HKUDS/nanobot">nanobot</a></b> <code>⭐ 50.6K</code> <code>↗️ +640</code> <code>MIT</code> Lightweight AI agent for tools and workflows</summary>
+<details><summary>🟢 <b>14</b> <b><a href="https://github.com/HKUDS/nanobot">nanobot</a></b> <code>⭐ 50.6K</code> <code>↗️ +643</code> <code>MIT</code> Lightweight AI agent for tools and workflows</summary>
 
 <br>
 
@@ -1915,7 +1915,7 @@ Lightweight open-source AI agent for your tools, chats, and workflows - pip-inst
 
 ```
   Score     79/100
-  Stars     ⭐ 50,614 (+640 last 28d, +153 last 7d)
+  Stars     ⭐ 50,617 (+643 last 28d, +156 last 7d)
   Activity  🟢 Dec 2026
   Release   📦 Dec 2026
   License   MIT
@@ -1924,7 +1924,7 @@ Lightweight open-source AI agent for your tools, chats, and workflows - pip-inst
 
 </details>
 
-<details><summary>🟢 <b>15</b> <b><a href="https://github.com/langchain-ai/deepagents">Deep Agents</a></b> <code>⭐ 31.8K</code> <code>↗️ +700</code> <code>MIT</code> Batteries-included long-horizon agent harness on LangGraph</summary>
+<details><summary>🟢 <b>15</b> <b><a href="https://github.com/langchain-ai/deepagents">Deep Agents</a></b> <code>⭐ 31.9K</code> <code>↗️ +705</code> <code>MIT</code> Batteries-included long-horizon agent harness on LangGraph</summary>
 
 <br>
 
@@ -1932,7 +1932,7 @@ Batteries-included, model-agnostic agent harness from LangChain, built on LangGr
 
 ```
   Score     79/100
-  Stars     ⭐ 31,847 (+700 last 28d, +152 last 7d)
+  Stars     ⭐ 31,852 (+705 last 28d, +157 last 7d)
   Activity  🟢 Dec 2026
   Release   📦 Dec 2026
   License   MIT
@@ -1941,7 +1941,7 @@ Batteries-included, model-agnostic agent harness from LangChain, built on LangGr
 
 </details>
 
-<details><summary>🟢 <b>16</b> <b><a href="https://github.com/getzep/graphiti">Graphiti</a></b> <code>⭐ 33.4K</code> <code>↗️ +689</code> <code>Apache-2.0</code> Temporal knowledge-graph memory for agents</summary>
+<details><summary>🟢 <b>16</b> <b><a href="https://github.com/getzep/graphiti">Graphiti</a></b> <code>⭐ 33.4K</code> <code>↗️ +694</code> <code>Apache-2.0</code> Temporal knowledge-graph memory for agents</summary>
 
 <br>
 
@@ -1949,7 +1949,7 @@ Framework for building real-time, temporally aware knowledge graphs that give AI
 
 ```
   Score     79/100
-  Stars     ⭐ 33,372 (+689 last 28d, +172 last 7d)
+  Stars     ⭐ 33,377 (+694 last 28d, +177 last 7d)
   Activity  🟢 Dec 2026
   Release   📦 Nov 2026
   License   Apache-2.0
@@ -1958,7 +1958,7 @@ Framework for building real-time, temporally aware knowledge graphs that give AI
 
 </details>
 
-<details><summary>🟢 <b>17</b> <b><a href="https://github.com/pydantic/pydantic-ai">Pydantic AI</a></b> <code>⭐ 21.6K</code> <code>↗️ +471</code> <code>MIT</code> Typed agents the Pydantic way</summary>
+<details><summary>🟢 <b>17</b> <b><a href="https://github.com/pydantic/pydantic-ai">Pydantic AI</a></b> <code>⭐ 21.6K</code> <code>↗️ +479</code> <code>MIT</code> Typed agents the Pydantic way</summary>
 
 <br>
 
@@ -1966,7 +1966,7 @@ Agent framework from the Pydantic team that brings typed validation, dependency 
 
 ```
   Score     78/100
-  Stars     ⭐ 21,576 (+471 last 28d, +105 last 7d)
+  Stars     ⭐ 21,584 (+479 last 28d, +113 last 7d)
   Activity  🟢 Dec 2026
   Release   📦 Dec 2026
   License   MIT
@@ -1975,7 +1975,7 @@ Agent framework from the Pydantic team that brings typed validation, dependency 
 
 </details>
 
-<details><summary>🟢 <b>18</b> <b><a href="https://github.com/huggingface/smolagents">smolagents</a></b> <code>⭐ 30.7K</code> <code>↗️ +428</code> <code>Apache-2.0</code> Barebones code-writing agents library</summary>
+<details><summary>🟢 <b>18</b> <b><a href="https://github.com/huggingface/smolagents">smolagents</a></b> <code>⭐ 30.7K</code> <code>↗️ +430</code> <code>Apache-2.0</code> Barebones code-writing agents library</summary>
 
 <br>
 
@@ -1983,7 +1983,7 @@ Hugging Face's minimalist agent library where agents reason by writing and execu
 
 ```
   Score     78/100
-  Stars     ⭐ 30,709 (+428 last 28d, +111 last 7d)
+  Stars     ⭐ 30,711 (+430 last 28d, +113 last 7d)
   Activity  🟢 Dec 2026
   Release   📦 May 2026
   License   Apache-2.0
@@ -1992,7 +1992,7 @@ Hugging Face's minimalist agent library where agents reason by writing and execu
 
 </details>
 
-<details><summary>🟢 <b>19</b> <b><a href="https://github.com/openai/openai-agents-python">OpenAI Agents SDK</a></b> <code>⭐ 31.1K</code> <code>↗️ +498</code> <code>MIT</code> OpenAI's multi-agent and voice-agent SDK</summary>
+<details><summary>🟢 <b>19</b> <b><a href="https://github.com/openai/openai-agents-python">OpenAI Agents SDK</a></b> <code>⭐ 31.1K</code> <code>↗️ +501</code> <code>MIT</code> OpenAI's multi-agent and voice-agent SDK</summary>
 
 <br>
 
@@ -2000,7 +2000,7 @@ Lightweight framework for multi-agent workflows with handoffs, guardrails, traci
 
 ```
   Score     78/100
-  Stars     ⭐ 31,078 (+498 last 28d, +128 last 7d)
+  Stars     ⭐ 31,081 (+501 last 28d, +131 last 7d)
   Activity  🟢 Dec 2026
   Release   📦 Dec 2026
   License   MIT
@@ -2009,7 +2009,7 @@ Lightweight framework for multi-agent workflows with handoffs, guardrails, traci
 
 </details>
 
-<details><summary>🟢 <b>20</b> <b><a href="https://github.com/Significant-Gravitas/AutoGPT">AutoGPT</a></b> <code>⭐ 188.3K</code> <code>↗️ +359</code> <code>Other</code> The original autonomous agent, now a platform</summary>
+<details><summary>🟢 <b>20</b> <b><a href="https://github.com/Significant-Gravitas/AutoGPT">AutoGPT</a></b> <code>⭐ 188.3K</code> <code>↗️ +368</code> <code>Other</code> The original autonomous agent, now a platform</summary>
 
 <br>
 
@@ -2017,7 +2017,7 @@ The project that ignited the autonomous-agent wave in 2023, now a full platform 
 
 ```
   Score     78/100
-  Stars     ⭐ 188,331 (+359 last 28d, +100 last 7d)
+  Stars     ⭐ 188,340 (+368 last 28d, +109 last 7d)
   Activity  🟢 Dec 2026
   Release   📦 Dec 2026
   License   Other
@@ -2026,7 +2026,7 @@ The project that ignited the autonomous-agent wave in 2023, now a full platform 
 
 </details>
 
-<details><summary>🟢 <b>21</b> <b><a href="https://github.com/run-llama/llama_index">LlamaIndex</a></b> <code>⭐ 53.2K</code> <code>↗️ +316</code> <code>MIT</code> Document agents and retrieval over private data</summary>
+<details><summary>🟢 <b>21</b> <b><a href="https://github.com/run-llama/llama_index">LlamaIndex</a></b> <code>⭐ 53.2K</code> <code>↗️ +323</code> <code>MIT</code> Document agents and retrieval over private data</summary>
 
 <br>
 
@@ -2034,7 +2034,7 @@ Framework for building document agents over private data, covering ingestion, pa
 
 ```
   Score     78/100
-  Stars     ⭐ 53,178 (+316 last 28d, +94 last 7d)
+  Stars     ⭐ 53,185 (+323 last 28d, +101 last 7d)
   Activity  🟢 Dec 2026
   Release   📦 Nov 2026
   License   MIT
@@ -2043,7 +2043,7 @@ Framework for building document agents over private data, covering ingestion, pa
 
 </details>
 
-<details><summary>🟢 <b>22</b> <b><a href="https://github.com/pipecat-ai/pipecat">Pipecat</a></b> <code>⭐ 17.6K</code> <code>↗️ +487</code> <code>BSD-2-Clause</code> Python framework for realtime voice agents</summary>
+<details><summary>🟢 <b>22</b> <b><a href="https://github.com/pipecat-ai/pipecat">Pipecat</a></b> <code>⭐ 17.7K</code> <code>↗️ +493</code> <code>BSD-2-Clause</code> Python framework for realtime voice agents</summary>
 
 <br>
 
@@ -2051,7 +2051,7 @@ Open-source Python framework for voice agents and realtime multimodal apps, comp
 
 ```
   Score     78/100
-  Stars     ⭐ 17,645 (+487 last 28d, +113 last 7d)
+  Stars     ⭐ 17,651 (+493 last 28d, +119 last 7d)
   Activity  🟢 Dec 2026
   Release   📦 Dec 2026
   License   BSD-2-Clause
@@ -2060,7 +2060,7 @@ Open-source Python framework for voice agents and realtime multimodal apps, comp
 
 </details>
 
-<details><summary>🟢 <b>23</b> <b><a href="https://github.com/google/adk-python">Google ADK for Python</a></b> <code>⭐ 22.6K</code> <code>↗️ +422</code> <code>Apache-2.0</code> Google's production agent development kit</summary>
+<details><summary>🟢 <b>23</b> <b><a href="https://github.com/google/adk-python">Google ADK for Python</a></b> <code>⭐ 22.6K</code> <code>↗️ +429</code> <code>Apache-2.0</code> Google's production agent development kit</summary>
 
 <br>
 
@@ -2068,7 +2068,7 @@ Google's code-first Python toolkit for building, evaluating, and deploying produ
 
 ```
   Score     77/100
-  Stars     ⭐ 22,584 (+422 last 28d, +132 last 7d)
+  Stars     ⭐ 22,591 (+429 last 28d, +139 last 7d)
   Activity  🟢 Dec 2026
   Release   📦 Dec 2026
   License   Apache-2.0
@@ -2077,7 +2077,7 @@ Google's code-first Python toolkit for building, evaluating, and deploying produ
 
 </details>
 
-<details><summary>🟢 <b>24</b> <b><a href="https://github.com/e2b-dev/E2B">E2B</a></b> <code>⭐ 15.2K</code> <code>↗️ +378</code> <code>Apache-2.0</code> Secure code sandboxes for agents</summary>
+<details><summary>🟢 <b>24</b> <b><a href="https://github.com/e2b-dev/E2B">E2B</a></b> <code>⭐ 15.2K</code> <code>↗️ +379</code> <code>Apache-2.0</code> Secure code sandboxes for agents</summary>
 
 <br>
 
@@ -2085,7 +2085,7 @@ Open-source secure cloud sandboxes that give AI agents isolated Linux VMs to run
 
 ```
   Score     77/100
-  Stars     ⭐ 15,161 (+378 last 28d, +86 last 7d)
+  Stars     ⭐ 15,162 (+379 last 28d, +87 last 7d)
   Activity  🟢 Dec 2026
   Release   📦 Nov 2026
   License   Apache-2.0
@@ -2094,7 +2094,7 @@ Open-source secure cloud sandboxes that give AI agents isolated Linux VMs to run
 
 </details>
 
-<details><summary>🟢 <b>25</b> <b><a href="https://github.com/strands-agents/harness-sdk">Strands Agents</a></b> <code>⭐ 9.4K</code> <code>↗️ +327</code> <code>Apache-2.0</code> AWS model-driven agents SDK, 14M downloads</summary>
+<details><summary>🟢 <b>25</b> <b><a href="https://github.com/strands-agents/harness-sdk">Strands Agents</a></b> <code>⭐ 9.4K</code> <code>↗️ +332</code> <code>Apache-2.0</code> AWS model-driven agents SDK, 14M downloads</summary>
 
 <br>
 
@@ -2102,7 +2102,7 @@ Model-driven SDK that builds agents in a few lines of code - 14M+ downloads, Pyt
 
 ```
   Score     77/100
-  Stars     ⭐ 9,416 (+327 last 28d, +95 last 7d)
+  Stars     ⭐ 9,421 (+332 last 28d, +100 last 7d)
   Activity  🟢 Dec 2026
   Release   📦 Dec 2026
   License   Apache-2.0
@@ -2111,7 +2111,7 @@ Model-driven SDK that builds agents in a few lines of code - 14M+ downloads, Pyt
 
 </details>
 
-<details><summary>🟢 <b>26</b> <b><a href="https://github.com/agno-agi/agno">Agno</a></b> <code>⭐ 43.4K</code> <code>↗️ +300</code> <code>Apache-2.0</code> Full-stack framework for building agent platforms</summary>
+<details><summary>🟢 <b>26</b> <b><a href="https://github.com/agno-agi/agno">Agno</a></b> <code>⭐ 43.4K</code> <code>↗️ +304</code> <code>Apache-2.0</code> Full-stack framework for building agent platforms</summary>
 
 <br>
 
@@ -2119,7 +2119,7 @@ Full-stack framework (formerly Phidata) for building and operating agent platfor
 
 ```
   Score     77/100
-  Stars     ⭐ 43,419 (+300 last 28d, +77 last 7d)
+  Stars     ⭐ 43,423 (+304 last 28d, +81 last 7d)
   Activity  🟢 Dec 2026
   Release   📦 Dec 2026
   License   Apache-2.0
@@ -2128,7 +2128,7 @@ Full-stack framework (formerly Phidata) for building and operating agent platfor
 
 </details>
 
-<details><summary>🟢 <b>27</b> <b><a href="https://github.com/livekit/agents">LiveKit Agents</a></b> <code>⭐ 15.5K</code> <code>↗️ +351</code> <code>Apache-2.0</code> Realtime voice and video agent framework</summary>
+<details><summary>🟢 <b>27</b> <b><a href="https://github.com/livekit/agents">LiveKit Agents</a></b> <code>⭐ 15.5K</code> <code>↗️ +356</code> <code>Apache-2.0</code> Realtime voice and video agent framework</summary>
 
 <br>
 
@@ -2136,7 +2136,7 @@ Framework for building realtime voice, video, and multimodal AI agents on the Li
 
 ```
   Score     77/100
-  Stars     ⭐ 15,508 (+351 last 28d, +95 last 7d)
+  Stars     ⭐ 15,513 (+356 last 28d, +100 last 7d)
   Activity  🟢 Dec 2026
   Release   📦 Dec 2026
   License   Apache-2.0
@@ -2145,7 +2145,7 @@ Framework for building realtime voice, video, and multimodal AI agents on the Li
 
 </details>
 
-<details><summary>🟢 <b>28</b> <b><a href="https://github.com/deepset-ai/haystack">Haystack</a></b> <code>⭐ 27.2K</code> <code>↗️ +215</code> <code>Apache-2.0</code> Modular pipelines for production LLM apps</summary>
+<details><summary>🟢 <b>28</b> <b><a href="https://github.com/deepset-ai/haystack">Haystack</a></b> <code>⭐ 27.2K</code> <code>↗️ +219</code> <code>Apache-2.0</code> Modular pipelines for production LLM apps</summary>
 
 <br>
 
@@ -2153,7 +2153,7 @@ Orchestration framework for production LLM applications, composing retrieval, ro
 
 ```
   Score     76/100
-  Stars     ⭐ 27,178 (+215 last 28d, +42 last 7d)
+  Stars     ⭐ 27,182 (+219 last 28d, +46 last 7d)
   Activity  🟢 Dec 2026
   Release   📦 Nov 2026
   License   Apache-2.0
@@ -2162,7 +2162,7 @@ Orchestration framework for production LLM applications, composing retrieval, ro
 
 </details>
 
-<details><summary>🟢 <b>29</b> <b><a href="https://github.com/browserbase/stagehand">Stagehand</a></b> <code>⭐ 26.3K</code> <code>↗️ +288</code> <code>MIT</code> AI browser automation SDK mixing code and prompts</summary>
+<details><summary>🟢 <b>29</b> <b><a href="https://github.com/browserbase/stagehand">Stagehand</a></b> <code>⭐ 26.3K</code> <code>↗️ +290</code> <code>MIT</code> AI browser automation SDK mixing code and prompts</summary>
 
 <br>
 
@@ -2170,7 +2170,7 @@ Browserbase's SDK for AI browser automation that mixes natural-language actions 
 
 ```
   Score     76/100
-  Stars     ⭐ 26,281 (+288 last 28d, +84 last 7d)
+  Stars     ⭐ 26,283 (+290 last 28d, +86 last 7d)
   Activity  🟢 Dec 2026
   Release   📦 Nov 2026
   License   MIT
@@ -2179,7 +2179,7 @@ Browserbase's SDK for AI browser automation that mixes natural-language actions 
 
 </details>
 
-<details><summary>🟢 <b>30</b> <b><a href="https://github.com/mastra-ai/mastra">Mastra</a></b> <code>⭐ 30.1K</code> <code>↗️ +625</code> <code>Other</code> TypeScript agent framework with typed workflows</summary>
+<details><summary>🟢 <b>30</b> <b><a href="https://github.com/mastra-ai/mastra">Mastra</a></b> <code>⭐ 30.1K</code> <code>↗️ +632</code> <code>Other</code> TypeScript agent framework with typed workflows</summary>
 
 <br>
 
@@ -2187,7 +2187,7 @@ TypeScript framework for AI agents with typed workflows, tool calling, memory, a
 
 ```
   Score     75/100
-  Stars     ⭐ 30,059 (+625 last 28d, +139 last 7d)
+  Stars     ⭐ 30,066 (+632 last 28d, +146 last 7d)
   Activity  🟢 Dec 2026
   Release   📦 Dec 2026
   License   Other
@@ -2196,7 +2196,7 @@ TypeScript framework for AI agents with typed workflows, tool calling, memory, a
 
 </details>
 
-<details><summary>🟢 <b>31</b> <b><a href="https://github.com/vercel/ai">Vercel AI SDK</a></b> <code>⭐ 28.4K</code> <code>↗️ +594</code> <code>Other</code> TypeScript toolkit for AI apps and agents</summary>
+<details><summary>🟢 <b>31</b> <b><a href="https://github.com/vercel/ai">Vercel AI SDK</a></b> <code>⭐ 28.4K</code> <code>↗️ +597</code> <code>Other</code> TypeScript toolkit for AI apps and agents</summary>
 
 <br>
 
@@ -2204,7 +2204,7 @@ TypeScript toolkit from the creators of Next.js with a unified provider API, too
 
 ```
   Score     75/100
-  Stars     ⭐ 28,431 (+594 last 28d, +139 last 7d)
+  Stars     ⭐ 28,434 (+597 last 28d, +142 last 7d)
   Activity  🟢 Dec 2026
   Release   📦 Dec 2026
   License   Other
@@ -2229,7 +2229,7 @@ Anthropic's SDK for Python and TypeScript that exposes the Claude Code agent loo
 
 </details>
 
-<details><summary>🟢 <b>33</b> <b><a href="https://github.com/Fosowl/agenticSeek">AgenticSeek</a></b> <code>⭐ 27.7K</code> <code>↗️ +71</code> <code>GPL-3.0</code> Fully local autonomous agent, no API bills</summary>
+<details><summary>🟢 <b>33</b> <b><a href="https://github.com/Fosowl/agenticSeek">AgenticSeek</a></b> <code>⭐ 27.7K</code> <code>↗️ +72</code> <code>GPL-3.0</code> Fully local autonomous agent, no API bills</summary>
 
 <br>
 
@@ -2237,7 +2237,7 @@ Fully local autonomous agent - a self-hosted Manus alternative that thinks, brow
 
 ```
   Score     74/100
-  Stars     ⭐ 27,720 (+71 last 28d, 0 last 7d)
+  Stars     ⭐ 27,721 (+72 last 28d, +1 last 7d)
   Activity  🟢 Nov 2026
   License   GPL-3.0
   Tags      autonomous-agents · self-hosted · voice · browser-automation · local-ai
@@ -2279,7 +2279,7 @@ Community-governed open-source fork of AutoGen, led by its original creators, fo
 
 </details>
 
-<details><summary>🟢 <b>36</b> <b><a href="https://github.com/letta-ai/letta">Letta</a></b> <code>⭐ 25.7K</code> <code>↗️ +281</code> <code>Apache-2.0</code> Stateful agents with editable long-term memory</summary>
+<details><summary>🟢 <b>36</b> <b><a href="https://github.com/letta-ai/letta">Letta</a></b> <code>⭐ 25.7K</code> <code>↗️ +283</code> <code>Apache-2.0</code> Stateful agents with editable long-term memory</summary>
 
 <br>
 
@@ -2287,7 +2287,7 @@ Stateful agents framework from the team behind MemGPT - agents get editable long
 
 ```
   Score     70/100
-  Stars     ⭐ 25,676 (+281 last 28d, +78 last 7d)
+  Stars     ⭐ 25,678 (+283 last 28d, +80 last 7d)
   Activity  🟢 Oct 2026
   Release   📦 May 2026
   License   Apache-2.0
@@ -2296,7 +2296,24 @@ Stateful agents framework from the team behind MemGPT - agents get editable long
 
 </details>
 
-<details><summary>🟡 <b>37</b> <b><a href="https://github.com/microsoft/magentic-ui">Magentic-UI</a></b> <code>⭐ 10.1K</code> <code>↗️ +23</code> <code>MIT</code> Human-in-the-loop web agent prototype</summary>
+<details><summary>🟢 <b>37</b> <b><a href="https://github.com/microsoft/agent-framework">Microsoft Agent Framework</a></b> <code>⭐ 207</code> <code>MIT</code> Unified Semantic Kernel plus AutoGen successor</summary>
+
+<br>
+
+Unified 1.0 SDK (April 2026) that merges Semantic Kernel and AutoGen into a single production-ready framework for agents and multi-agent workflows (Microsoft). **GitHub dropped its stars when Microsoft briefly made the repository private during a security review, so the star count restarted from zero and says nothing about adoption.**
+
+```
+  Score     69/100
+  Stars     ⭐ 207 (+204 last 7d)
+  Activity  🟢 Dec 2026
+  Release   📦 Nov 2026
+  License   MIT
+  Tags      agent · multi-agent · autogen
+```
+
+</details>
+
+<details><summary>🟡 <b>38</b> <b><a href="https://github.com/microsoft/magentic-ui">Magentic-UI</a></b> <code>⭐ 10.1K</code> <code>↗️ +24</code> <code>MIT</code> Human-in-the-loop web agent prototype</summary>
 
 <br>
 
@@ -2304,28 +2321,11 @@ Microsoft Research prototype for a human-centered web agent with co-planning, ac
 
 ```
   Score     64/100
-  Stars     ⭐ 10,133 (+23 last 28d, +4 last 7d)
+  Stars     ⭐ 10,134 (+24 last 28d, +5 last 7d)
   Activity  🟡 Nov 2026
   Release   📦 May 2026
   License   MIT
   Tags      agents · autogen · browser-use · ui
-```
-
-</details>
-
-<details><summary>🟢 <b>38</b> <b><a href="https://github.com/microsoft/agent-framework">Microsoft Agent Framework</a></b> <code>⭐ 202</code> <code>MIT</code> Unified Semantic Kernel plus AutoGen successor</summary>
-
-<br>
-
-Unified 1.0 SDK (April 2026) that merges Semantic Kernel and AutoGen into a single production-ready framework for agents and multi-agent workflows (Microsoft). **GitHub dropped its stars when Microsoft briefly made the repository private during a security review, so the star count restarted from zero and says nothing about adoption.**
-
-```
-  Score     44/100
-  Stars     ⭐ 202 (+199 last 7d)
-  Activity  🟢 Dec 2026
-  Release   📦 Nov 2026
-  License   MIT
-  Tags      agent · multi-agent · autogen
 ```
 
 </details>
@@ -2340,7 +2340,7 @@ Unified 1.0 SDK (April 2026) that merges Semantic Kernel and AutoGen into a sing
 
 ```
   Score     0/100
-  Stars     ⭐ 55,607 (n/a)
+  Stars     ⭐ 55,608 (n/a)
   Activity  🔴 Aug 2026 - archived
   Release   📦 Jul 2026
   License   Other
@@ -2357,7 +2357,7 @@ Unified 1.0 SDK (April 2026) that merges Semantic Kernel and AutoGen into a sing
 
 ```
   Score     0/100
-  Stars     ⭐ 71,178 (n/a)
+  Stars     ⭐ 71,176 (n/a)
   Activity  🔴 Jun 2026 - archived
   Release   📦 Jun 2026
   License   -
@@ -2373,7 +2373,7 @@ Unified 1.0 SDK (April 2026) that merges Semantic Kernel and AutoGen into a sing
 
 *Ready-to-use AI agents that autonomously write, debug, refactor, and review software code.*
 
-<details><summary>🟢 🥇 <b><a href="https://github.com/anomalyco/opencode">OpenCode</a></b> <code>⭐ 231.6K</code> <code>↗️ +5944</code> <code>MIT</code> Terminal-native, model-agnostic coding agent</summary>
+<details><summary>🟢 🥇 <b><a href="https://github.com/anomalyco/opencode">OpenCode</a></b> <code>⭐ 231.6K</code> <code>↗️ +5991</code> <code>MIT</code> Terminal-native, model-agnostic coding agent</summary>
 
 <br>
 
@@ -2381,7 +2381,7 @@ Terminal-native AI coding agent that is model-agnostic and scriptable for headle
 
 ```
   Score     87/100
-  Stars     ⭐ 231,584 (+5944 last 28d, +1391 last 7d)
+  Stars     ⭐ 231,631 (+5991 last 28d, +1438 last 7d)
   Activity  🟢 Dec 2026
   Release   📦 Dec 2026
   License   MIT
@@ -2390,7 +2390,7 @@ Terminal-native AI coding agent that is model-agnostic and scriptable for headle
 
 </details>
 
-<details><summary>🟢 🥈 <b><a href="https://github.com/QwenLM/qwen-code">Qwen Code</a></b> <code>⭐ 31.2K</code> <code>↗️ +2053</code> <code>Apache-2.0</code> Terminal coding agent tuned for Qwen3-Coder</summary>
+<details><summary>🟢 🥈 <b><a href="https://github.com/QwenLM/qwen-code">Qwen Code</a></b> <code>⭐ 31.2K</code> <code>↗️ +2058</code> <code>Apache-2.0</code> Terminal coding agent tuned for Qwen3-Coder</summary>
 
 <br>
 
@@ -2398,7 +2398,7 @@ Terminal coding agent from the Qwen team, adapted for Qwen3-Coder models with pa
 
 ```
   Score     87/100
-  Stars     ⭐ 31,186 (+2053 last 28d, +135 last 7d)
+  Stars     ⭐ 31,191 (+2058 last 28d, +140 last 7d)
   Activity  🟢 Dec 2026
   Release   📦 Dec 2026
   License   Apache-2.0
@@ -2407,7 +2407,7 @@ Terminal coding agent from the Qwen team, adapted for Qwen3-Coder models with pa
 
 </details>
 
-<details><summary>🟢 🥉 <b><a href="https://github.com/earendil-works/pi">pi</a></b> <code>⭐ 126.0K</code> <code>↗️ +4994</code> <code>MIT</code> Minimal extensible terminal coding agent and toolkit</summary>
+<details><summary>🟢 🥉 <b><a href="https://github.com/earendil-works/pi">pi</a></b> <code>⭐ 126.1K</code> <code>↗️ +5029</code> <code>MIT</code> Minimal extensible terminal coding agent and toolkit</summary>
 
 <br>
 
@@ -2415,7 +2415,7 @@ Minimal, extensible terminal coding agent and agent toolkit with a unified multi
 
 ```
   Score     87/100
-  Stars     ⭐ 126,050 (+4994 last 28d, +1172 last 7d)
+  Stars     ⭐ 126,085 (+5029 last 28d, +1207 last 7d)
   Activity  🟢 Dec 2026
   Release   📦 Dec 2026
   License   MIT
@@ -2423,7 +2423,7 @@ Minimal, extensible terminal coding agent and agent toolkit with a unified multi
 
 </details>
 
-<details><summary>🟢 <b>4</b> <b><a href="https://github.com/openai/codex">Codex</a></b> <code>⭐ 137.5K</code> <code>↗️ +3223</code> <code>Apache-2.0</code> Terminal coding agent from OpenAI</summary>
+<details><summary>🟢 <b>4</b> <b><a href="https://github.com/openai/codex">Codex</a></b> <code>⭐ 137.5K</code> <code>↗️ +3246</code> <code>Apache-2.0</code> Terminal coding agent from OpenAI</summary>
 
 <br>
 
@@ -2431,7 +2431,7 @@ OpenAI's terminal coding agent that reads, edits, and runs code in a local sandb
 
 ```
   Score     85/100
-  Stars     ⭐ 137,525 (+3223 last 28d, +639 last 7d)
+  Stars     ⭐ 137,548 (+3246 last 28d, +662 last 7d)
   Activity  🟢 Dec 2026
   Release   📦 Dec 2026
   License   Apache-2.0
@@ -2440,7 +2440,7 @@ OpenAI's terminal coding agent that reads, edits, and runs code in a local sandb
 
 </details>
 
-<details><summary>🟢 <b>5</b> <b><a href="https://github.com/OpenHands/OpenHands">OpenHands</a></b> <code>⭐ 95.1K</code> <code>↗️ +2020</code> <code>MIT</code> Open-source platform for AI software development agents</summary>
+<details><summary>🟢 <b>5</b> <b><a href="https://github.com/OpenHands/OpenHands">OpenHands</a></b> <code>⭐ 95.1K</code> <code>↗️ +2043</code> <code>MIT</code> Open-source platform for AI software development agents</summary>
 
 <br>
 
@@ -2448,7 +2448,7 @@ Open-source platform for AI software development agents with a CLI, local GUI, S
 
 ```
   Score     83/100
-  Stars     ⭐ 95,067 (+2020 last 28d, +450 last 7d)
+  Stars     ⭐ 95,090 (+2043 last 28d, +473 last 7d)
   Activity  🟢 Dec 2026
   Release   📦 Dec 2026
   License   MIT
@@ -2457,7 +2457,7 @@ Open-source platform for AI software development agents with a CLI, local GUI, S
 
 </details>
 
-<details><summary>🟢 <b>6</b> <b><a href="https://github.com/google-gemini/gemini-cli">Gemini CLI</a></b> <code>⭐ 109.7K</code> <code>↗️ +993</code> <code>Apache-2.0</code> Google's open-source agentic terminal for Gemini</summary>
+<details><summary>🟢 <b>6</b> <b><a href="https://github.com/google-gemini/gemini-cli">Gemini CLI</a></b> <code>⭐ 109.7K</code> <code>↗️ +999</code> <code>Apache-2.0</code> Google's open-source agentic terminal for Gemini</summary>
 
 <br>
 
@@ -2465,7 +2465,7 @@ Open-source agentic CLI bringing Gemini models and ReAct-style tool use directly
 
 ```
   Score     81/100
-  Stars     ⭐ 109,740 (+993 last 28d, +310 last 7d)
+  Stars     ⭐ 109,746 (+999 last 28d, +316 last 7d)
   Activity  🟢 Dec 2026
   Release   📦 Dec 2026
   License   Apache-2.0
@@ -2474,7 +2474,7 @@ Open-source agentic CLI bringing Gemini models and ReAct-style tool use directly
 
 </details>
 
-<details><summary>🟢 <b>7</b> <b><a href="https://github.com/SWE-agent/mini-swe-agent">mini-swe-agent</a></b> <code>⭐ 10.4K</code> <code>↗️ +914</code> <code>MIT</code> 100-line agent that supersedes SWE-agent</summary>
+<details><summary>🟢 <b>7</b> <b><a href="https://github.com/SWE-agent/mini-swe-agent">mini-swe-agent</a></b> <code>⭐ 10.4K</code> <code>↗️ +924</code> <code>MIT</code> 100-line agent that supersedes SWE-agent</summary>
 
 <br>
 
@@ -2482,7 +2482,7 @@ Minimalist roughly 100-line coding agent from the SWE-agent team that matches SW
 
 ```
   Score     80/100
-  Stars     ⭐ 10,382 (+914 last 28d, +176 last 7d)
+  Stars     ⭐ 10,392 (+924 last 28d, +186 last 7d)
   Activity  🟢 Sep 2026
   Release   📦 Jul 2026
   License   MIT
@@ -2508,7 +2508,7 @@ Autonomous VS Code extension with Plan and Act modes where every file edit, term
 
 </details>
 
-<details><summary>🟢 <b>9</b> <b><a href="https://github.com/aaif-goose/goose">Goose</a></b> <code>⭐ 57.4K</code> <code>↗️ +988</code> <code>Apache-2.0</code> Local MCP-based engineering agent</summary>
+<details><summary>🟢 <b>9</b> <b><a href="https://github.com/aaif-goose/goose">Goose</a></b> <code>⭐ 57.4K</code> <code>↗️ +1002</code> <code>Apache-2.0</code> Local MCP-based engineering agent</summary>
 
 <br>
 
@@ -2516,7 +2516,7 @@ Local, extensible AI agent that handles complex engineering tasks end-to-end via
 
 ```
   Score     80/100
-  Stars     ⭐ 57,394 (+988 last 28d, +231 last 7d)
+  Stars     ⭐ 57,408 (+1002 last 28d, +245 last 7d)
   Activity  🟢 Dec 2026
   Release   📦 Dec 2026
   License   Apache-2.0
@@ -2525,7 +2525,7 @@ Local, extensible AI agent that handles complex engineering tasks end-to-end via
 
 </details>
 
-<details><summary>🟢 <b>10</b> <b><a href="https://github.com/openinterpreter/openinterpreter">Open Interpreter</a></b> <code>⭐ 69.0K</code> <code>↗️ +188</code> <code>Apache-2.0</code> Coding agent for low-cost open models</summary>
+<details><summary>🟢 <b>10</b> <b><a href="https://github.com/openinterpreter/openinterpreter">Open Interpreter</a></b> <code>⭐ 69.0K</code> <code>↗️ +191</code> <code>Apache-2.0</code> Coding agent for low-cost open models</summary>
 
 <br>
 
@@ -2533,7 +2533,7 @@ Terminal coding agent optimized for low-cost and open-weight models, rebuilt in 
 
 ```
   Score     78/100
-  Stars     ⭐ 69,036 (+188 last 28d, +26 last 7d)
+  Stars     ⭐ 69,039 (+191 last 28d, +29 last 7d)
   Activity  🟢 Dec 2026
   Release   📦 Dec 2026
   License   Apache-2.0
@@ -2542,7 +2542,7 @@ Terminal coding agent optimized for low-cost and open-weight models, rebuilt in 
 
 </details>
 
-<details><summary>🟢 <b>11</b> <b><a href="https://github.com/anthropics/claude-code">Claude Code</a></b> <code>⭐ 158.4K</code> <code>↗️ +3340</code> Anthropic's terminal-native agentic coding tool</summary>
+<details><summary>🟢 <b>11</b> <b><a href="https://github.com/anthropics/claude-code">Claude Code</a></b> <code>⭐ 158.4K</code> <code>↗️ +3362</code> Anthropic's terminal-native agentic coding tool</summary>
 
 <br>
 
@@ -2550,7 +2550,7 @@ Terminal-native coding agent that reads your codebase, edits files, and runs com
 
 ```
   Score     77/100
-  Stars     ⭐ 158,411 (+3340 last 28d, +799 last 7d)
+  Stars     ⭐ 158,433 (+3362 last 28d, +821 last 7d)
   Activity  🟢 Dec 2026
   Release   📦 Dec 2026
   License   -
@@ -2559,7 +2559,7 @@ Terminal-native coding agent that reads your codebase, edits files, and runs com
 
 </details>
 
-<details><summary>🟢 <b>12</b> <b><a href="https://github.com/Kilo-Org/kilocode">Kilo Code</a></b> <code>⭐ 28.2K</code> <code>↗️ +315</code> <code>MIT</code> Agentic coding for VS Code and JetBrains</summary>
+<details><summary>🟢 <b>12</b> <b><a href="https://github.com/Kilo-Org/kilocode">Kilo Code</a></b> <code>⭐ 28.2K</code> <code>↗️ +317</code> <code>MIT</code> Agentic coding for VS Code and JetBrains</summary>
 
 <br>
 
@@ -2567,7 +2567,7 @@ Agentic coding platform for VS Code and JetBrains that plans, edits across files
 
 ```
   Score     77/100
-  Stars     ⭐ 28,231 (+315 last 28d, +64 last 7d)
+  Stars     ⭐ 28,233 (+317 last 28d, +66 last 7d)
   Activity  🟢 Dec 2026
   Release   📦 Nov 2026
   License   MIT
@@ -2576,15 +2576,15 @@ Agentic coding platform for VS Code and JetBrains that plans, edits across files
 
 </details>
 
-<details><summary>🟢 <b>13</b> <b><a href="https://github.com/charmbracelet/crush">Crush</a></b> <code>⭐ 29.3K</code> <code>↗️ +275</code> <code>Other</code> Glamorous terminal coding agent from Charm</summary>
+<details><summary>🟢 <b>13</b> <b><a href="https://github.com/charmbracelet/crush">Crush</a></b> <code>⭐ 29.3K</code> <code>↗️ +278</code> <code>Other</code> Glamorous terminal coding agent from Charm</summary>
 
 <br>
 
 Terminal-native coding agent with the signature glamorous TUI - model-agnostic, with LSP integration and MCP support, from the makers of Bubble Tea (Charm).
 
 ```
-  Score     72/100
-  Stars     ⭐ 29,292 (+275 last 28d, +51 last 7d)
+  Score     73/100
+  Stars     ⭐ 29,295 (+278 last 28d, +54 last 7d)
   Activity  🟢 Dec 2026
   Release   📦 Dec 2026
   License   Other
@@ -2610,7 +2610,7 @@ Open-source IDE assistant and CLI that supports source-controlled AI checks enfo
 
 </details>
 
-<details><summary>🟡 <b>15</b> <b><a href="https://github.com/Aider-AI/aider">Aider</a></b> <code>⭐ 50.4K</code> <code>↗️ +352</code> <code>Apache-2.0</code> AI pair programmer editing your local repository</summary>
+<details><summary>🟡 <b>15</b> <b><a href="https://github.com/Aider-AI/aider">Aider</a></b> <code>⭐ 50.4K</code> <code>↗️ +357</code> <code>Apache-2.0</code> AI pair programmer editing your local repository</summary>
 
 <br>
 
@@ -2618,7 +2618,7 @@ AI pair programmer in the terminal that edits code directly in your local reposi
 
 ```
   Score     66/100
-  Stars     ⭐ 50,387 (+352 last 28d, +66 last 7d)
+  Stars     ⭐ 50,392 (+357 last 28d, +71 last 7d)
   Activity  🟡 May 2026
   Release   📦 Aug 2025
   License   Apache-2.0
@@ -2627,7 +2627,7 @@ AI pair programmer in the terminal that edits code directly in your local reposi
 
 </details>
 
-<details><summary>🟡 <b>16</b> <b><a href="https://github.com/SWE-agent/SWE-agent">SWE-agent</a></b> <code>⭐ 20.9K</code> <code>↗️ +170</code> <code>MIT</code> Autonomous agent solving real GitHub issues</summary>
+<details><summary>🟡 <b>16</b> <b><a href="https://github.com/SWE-agent/SWE-agent">SWE-agent</a></b> <code>⭐ 20.9K</code> <code>↗️ +172</code> <code>MIT</code> Autonomous agent solving real GitHub issues</summary>
 
 <br>
 
@@ -2635,7 +2635,7 @@ Autonomous agent that solves real GitHub issues by reading, editing, and testing
 
 ```
   Score     60/100
-  Stars     ⭐ 20,936 (+170 last 28d, +39 last 7d)
+  Stars     ⭐ 20,938 (+172 last 28d, +41 last 7d)
   Activity  🟡 Jul 2026
   Release   📦 May 2025
   License   MIT
@@ -2754,7 +2754,7 @@ Autonomous research agent that plans queries, scrapes sources, and writes cited 
 
 </details>
 
-<details><summary>🟢 🥈 <b><a href="https://github.com/microsoft/RD-Agent">R&amp;D-Agent</a></b> <code>⭐ 15.7K</code> <code>↗️ +354</code> <code>MIT</code> Microsoft multi-agent R&amp;D loop for data-driven AI</summary>
+<details><summary>🟢 🥈 <b><a href="https://github.com/microsoft/RD-Agent">R&amp;D-Agent</a></b> <code>⭐ 15.7K</code> <code>↗️ +356</code> <code>MIT</code> Microsoft multi-agent R&amp;D loop for data-driven AI</summary>
 
 <br>
 
@@ -2762,7 +2762,7 @@ Multi-agent framework automating the full R&amp;D loop for data-driven AI (hypot
 
 ```
   Score     76/100
-  Stars     ⭐ 15,655 (+354 last 28d, +100 last 7d)
+  Stars     ⭐ 15,657 (+356 last 28d, +102 last 7d)
   Activity  🟢 Sep 2026
   Release   📦 Sep 2026
   License   MIT
@@ -2771,7 +2771,7 @@ Multi-agent framework automating the full R&amp;D loop for data-driven AI (hypot
 
 </details>
 
-<details><summary>🟢 🥉 <b><a href="https://github.com/algorithmicsuperintelligence/openevolve">OpenEvolve</a></b> <code>⭐ 8.0K</code> <code>↗️ +213</code> <code>Apache-2.0</code> LLM-guided evolutionary program search</summary>
+<details><summary>🟢 🥉 <b><a href="https://github.com/algorithmicsuperintelligence/openevolve">OpenEvolve</a></b> <code>⭐ 8.0K</code> <code>↗️ +217</code> <code>Apache-2.0</code> LLM-guided evolutionary program search</summary>
 
 <br>
 
@@ -2779,7 +2779,7 @@ Open implementation of AlphaEvolve that evolves whole programs with an LLM-guide
 
 ```
   Score     75/100
-  Stars     ⭐ 7,957 (+213 last 28d, +58 last 7d)
+  Stars     ⭐ 7,961 (+217 last 28d, +62 last 7d)
   Activity  🟢 Dec 2026
   Release   📦 Nov 2026
   License   Apache-2.0
@@ -2788,7 +2788,7 @@ Open implementation of AlphaEvolve that evolves whole programs with an LLM-guide
 
 </details>
 
-<details><summary>🟢 <b>4</b> <b><a href="https://github.com/SakanaAI/ShinkaEvolve">ShinkaEvolve</a></b> <code>⭐ 1.6K</code> <code>↗️ +74</code> <code>Apache-2.0</code> Sample-efficient LLM program evolution</summary>
+<details><summary>🟢 <b>4</b> <b><a href="https://github.com/SakanaAI/ShinkaEvolve">ShinkaEvolve</a></b> <code>⭐ 1.6K</code> <code>↗️ +75</code> <code>Apache-2.0</code> Sample-efficient LLM program evolution</summary>
 
 <br>
 
@@ -2796,7 +2796,7 @@ Sample-efficient program evolution framework from Sakana AI, reaching competitiv
 
 ```
   Score     73/100
-  Stars     ⭐ 1,577 (+74 last 28d, +19 last 7d)
+  Stars     ⭐ 1,578 (+75 last 28d, +20 last 7d)
   Activity  🟢 Dec 2026
   Release   📦 Nov 2026
   License   Apache-2.0
@@ -2805,7 +2805,7 @@ Sample-efficient program evolution framework from Sakana AI, reaching competitiv
 
 </details>
 
-<details><summary>🟢 <b>5</b> <b><a href="https://github.com/Companion-Inc/feynman">Feynman</a></b> <code>⭐ 10.2K</code> <code>↗️ +79</code> <code>MIT</code> Terminal research agent for papers, audits and experiments</summary>
+<details><summary>🟢 <b>5</b> <b><a href="https://github.com/Companion-Inc/feynman">Feynman</a></b> <code>⭐ 10.2K</code> <code>↗️ +82</code> <code>MIT</code> Terminal research agent for papers, audits and experiments</summary>
 
 <br>
 
@@ -2813,7 +2813,7 @@ Open-source terminal research agent with workflows for deep research, literature
 
 ```
   Score     72/100
-  Stars     ⭐ 10,179 (+79 last 28d, +19 last 7d)
+  Stars     ⭐ 10,182 (+82 last 28d, +22 last 7d)
   Activity  🟢 Dec 2026
   Release   📦 Dec 2026
   License   MIT
@@ -2822,7 +2822,7 @@ Open-source terminal research agent with workflows for deep research, literature
 
 </details>
 
-<details><summary>🟢 <b>6</b> <b><a href="https://github.com/Future-House/paper-qa">PaperQA</a></b> <code>⭐ 9.7K</code> <code>↗️ +176</code> <code>Apache-2.0</code> High-accuracy RAG over scientific literature</summary>
+<details><summary>🟢 <b>6</b> <b><a href="https://github.com/Future-House/paper-qa">PaperQA</a></b> <code>⭐ 9.7K</code> <code>↗️ +177</code> <code>Apache-2.0</code> High-accuracy RAG over scientific literature</summary>
 
 <br>
 
@@ -2830,7 +2830,7 @@ High-accuracy retrieval-augmented generation for answering questions from scient
 
 ```
   Score     71/100
-  Stars     ⭐ 9,747 (+176 last 28d, +31 last 7d)
+  Stars     ⭐ 9,748 (+177 last 28d, +32 last 7d)
   Activity  🟢 Oct 2026
   Release   📦 Aug 2026
   License   Apache-2.0
@@ -2855,7 +2855,7 @@ Agentic LLM for autonomous data science that plans analyses, writes and runs cod
 
 </details>
 
-<details><summary>🟡 <b>8</b> <b><a href="https://github.com/aiming-lab/AutoResearchClaw">AutoResearchClaw</a></b> <code>⭐ 15.0K</code> <code>↗️ +203</code> <code>MIT</code> Idea-to-paper research pipeline with human co-pilot mode</summary>
+<details><summary>🟡 <b>8</b> <b><a href="https://github.com/aiming-lab/AutoResearchClaw">AutoResearchClaw</a></b> <code>⭐ 15.0K</code> <code>↗️ +204</code> <code>MIT</code> Idea-to-paper research pipeline with human co-pilot mode</summary>
 
 <br>
 
@@ -2863,7 +2863,7 @@ Agentic LLM for autonomous data science that plans analyses, writes and runs cod
 
 ```
   Score     68/100
-  Stars     ⭐ 15,048 (+203 last 28d, +30 last 7d)
+  Stars     ⭐ 15,049 (+204 last 28d, +31 last 7d)
   Activity  🟡 Aug 2026
   Release   📦 May 2026
   License   MIT
@@ -2906,7 +2906,7 @@ Hierarchical agent system for autonomous AI model development; reported a 63.1% 
 
 </details>
 
-<details><summary>🟡 <b>11</b> <b><a href="https://github.com/karpathy/autoresearch">AutoResearch</a></b> <code>⭐ 101.6K</code> <code>↗️ +1901</code> Agents run 100 ML experiments overnight autonomously</summary>
+<details><summary>🟡 <b>11</b> <b><a href="https://github.com/karpathy/autoresearch">AutoResearch</a></b> <code>⭐ 101.6K</code> <code>↗️ +1924</code> Agents run 100 ML experiments overnight autonomously</summary>
 
 <br>
 
@@ -2914,7 +2914,7 @@ Minimal script enabling AI agents to autonomously run ~100 ML experiments overni
 
 ```
   Score     60/100
-  Stars     ⭐ 101,581 (+1901 last 28d, +754 last 7d)
+  Stars     ⭐ 101,604 (+1924 last 28d, +777 last 7d)
   Activity  🟡 Mar 2026
   License   -
   Tags      agents · autonomous-agents · research · automated-research
@@ -2954,7 +2954,7 @@ Fully automated open-ended scientific discovery from idea generation to experime
 
 </details>
 
-<details><summary>🟡 <b>14</b> <b><a href="https://github.com/SakanaAI/AI-Scientist-v2">AI-Scientist-v2</a></b> <code>⭐ 7.6K</code> <code>↗️ +112</code> <code>Other</code> First AI paper accepted at peer-reviewed workshop</summary>
+<details><summary>🟡 <b>14</b> <b><a href="https://github.com/SakanaAI/AI-Scientist-v2">AI-Scientist-v2</a></b> <code>⭐ 7.6K</code> <code>↗️ +114</code> <code>Other</code> First AI paper accepted at peer-reviewed workshop</summary>
 
 <br>
 
@@ -2962,7 +2962,7 @@ Second generation using agentic tree search, producing the first AI-generated pa
 
 ```
   Score     54/100
-  Stars     ⭐ 7,596 (+112 last 28d, +24 last 7d)
+  Stars     ⭐ 7,598 (+114 last 28d, +26 last 7d)
   Activity  🟡 Dec 2025
   License   Other
   Tags      agents · autonomous-agents · automated-research · scientific-discovery
@@ -3013,7 +3013,7 @@ Multi-agent system that turns a raw multimodal dataset and a plain-language obje
 
 ```
   Score     61/100
-  Stars     ⭐ 32,020 (n/a)
+  Stars     ⭐ 32,022 (n/a)
   Activity  🔴 Sep 2025 - unmaintained 12+ months
   Release   📦 Jan 2025
   License   MIT
@@ -3029,7 +3029,7 @@ Multi-agent system that turns a raw multimodal dataset and a plain-language obje
 
 *Frameworks for automated evaluation, testing, benchmarking, and red-teaming of language models, RAG pipelines, and agentic systems.*
 
-<details><summary>🟢 🥇 <b><a href="https://github.com/Marker-Inc-Korea/AutoRAG">AutoRAG</a></b> <code>⭐ 6.8K</code> <code>↗️ +1301</code> <code>Apache-2.0</code> AutoML-style search for optimal RAG pipelines</summary>
+<details><summary>🟢 🥇 <b><a href="https://github.com/Marker-Inc-Korea/AutoRAG">AutoRAG</a></b> <code>⭐ 6.8K</code> <code>↗️ +1343</code> <code>Apache-2.0</code> AutoML-style search for optimal RAG pipelines</summary>
 
 <br>
 
@@ -3037,7 +3037,7 @@ AutoML-style framework for RAG optimization that automatically finds the best re
 
 ```
   Score     82/100
-  Stars     ⭐ 6,753 (+1301 last 28d, +572 last 7d)
+  Stars     ⭐ 6,795 (+1343 last 28d, +614 last 7d)
   Activity  🟢 Dec 2026
   Release   📦 Dec 2026
   License   Apache-2.0
@@ -3046,7 +3046,7 @@ AutoML-style framework for RAG optimization that automatically finds the best re
 
 </details>
 
-<details><summary>🟢 🥈 <b><a href="https://github.com/promptfoo/promptfoo">Promptfoo</a></b> <code>⭐ 28.1K</code> <code>↗️ +1111</code> <code>MIT</code> Test and red-team LLMs with CI/CD integration</summary>
+<details><summary>🟢 🥈 <b><a href="https://github.com/promptfoo/promptfoo">Promptfoo</a></b> <code>⭐ 28.1K</code> <code>↗️ +1121</code> <code>MIT</code> Test and red-team LLMs with CI/CD integration</summary>
 
 <br>
 
@@ -3054,7 +3054,7 @@ Test and red-team LLM applications with automated evaluations, CI/CD integration
 
 ```
   Score     82/100
-  Stars     ⭐ 28,109 (+1111 last 28d, +256 last 7d)
+  Stars     ⭐ 28,119 (+1121 last 28d, +266 last 7d)
   Activity  🟢 Dec 2026
   Release   📦 Dec 2026
   License   MIT
@@ -3063,7 +3063,7 @@ Test and red-team LLM applications with automated evaluations, CI/CD integration
 
 </details>
 
-<details><summary>🟢 🥉 <b><a href="https://github.com/harbor-framework/harbor">Harbor</a></b> <code>⭐ 7.8K</code> <code>↗️ +899</code> <code>Apache-2.0</code> Sandboxed agent evaluation framework behind Terminal-Bench</summary>
+<details><summary>🟢 🥉 <b><a href="https://github.com/harbor-framework/harbor">Harbor</a></b> <code>⭐ 7.8K</code> <code>↗️ +906</code> <code>Apache-2.0</code> Sandboxed agent evaluation framework behind Terminal-Bench</summary>
 
 <br>
 
@@ -3071,7 +3071,7 @@ Framework from the creators of Terminal-Bench for evaluating and optimizing agen
 
 ```
   Score     82/100
-  Stars     ⭐ 7,813 (+899 last 28d, +221 last 7d)
+  Stars     ⭐ 7,820 (+906 last 28d, +228 last 7d)
   Activity  🟢 Dec 2026
   Release   📦 Dec 2026
   License   Apache-2.0
@@ -3080,7 +3080,7 @@ Framework from the creators of Terminal-Bench for evaluating and optimizing agen
 
 </details>
 
-<details><summary>🟢 <b>4</b> <b><a href="https://github.com/confident-ai/deepeval">DeepEval</a></b> <code>⭐ 19.9K</code> <code>↗️ +560</code> <code>Apache-2.0</code> Pytest-style LLM evaluation with 14+ metrics</summary>
+<details><summary>🟢 <b>4</b> <b><a href="https://github.com/confident-ai/deepeval">DeepEval</a></b> <code>⭐ 20.0K</code> <code>↗️ +569</code> <code>Apache-2.0</code> Pytest-style LLM evaluation with 14+ metrics</summary>
 
 <br>
 
@@ -3088,7 +3088,7 @@ Pytest-like framework with 14+ evaluation metrics for RAG, fine-tuning, and alig
 
 ```
   Score     79/100
-  Stars     ⭐ 19,946 (+560 last 28d, +207 last 7d)
+  Stars     ⭐ 19,955 (+569 last 28d, +216 last 7d)
   Activity  🟢 Dec 2026
   Release   📦 Sep 2026
   License   Apache-2.0
@@ -3097,7 +3097,7 @@ Pytest-like framework with 14+ evaluation metrics for RAG, fine-tuning, and alig
 
 </details>
 
-<details><summary>🟢 <b>5</b> <b><a href="https://github.com/UKGovernmentBEIS/inspect_ai">Inspect AI</a></b> <code>⭐ 3.4K</code> <code>↗️ +237</code> <code>MIT</code> Reproducible sandboxed LLM evals, 100+ prebuilt</summary>
+<details><summary>🟢 <b>5</b> <b><a href="https://github.com/UKGovernmentBEIS/inspect_ai">Inspect AI</a></b> <code>⭐ 3.5K</code> <code>↗️ +243</code> <code>MIT</code> Reproducible sandboxed LLM evals, 100+ prebuilt</summary>
 
 <br>
 
@@ -3105,7 +3105,7 @@ Framework for reproducible LLM evals with sandboxed agent execution, 100+ prebui
 
 ```
   Score     79/100
-  Stars     ⭐ 3,446 (+237 last 28d, +73 last 7d)
+  Stars     ⭐ 3,452 (+243 last 28d, +79 last 7d)
   Activity  🟢 Dec 2026
   Release   📦 Dec 2026
   License   MIT
@@ -3114,7 +3114,7 @@ Framework for reproducible LLM evals with sandboxed agent execution, 100+ prebui
 
 </details>
 
-<details><summary>🟢 <b>6</b> <b><a href="https://github.com/vibrantlabsai/ragas">RAGAS</a></b> <code>⭐ 16.6K</code> <code>↗️ +291</code> <code>Apache-2.0</code> Evaluate RAG retrieval and generation quality</summary>
+<details><summary>🟢 <b>6</b> <b><a href="https://github.com/vibrantlabsai/ragas">RAGAS</a></b> <code>⭐ 16.6K</code> <code>↗️ +293</code> <code>Apache-2.0</code> Evaluate RAG retrieval and generation quality</summary>
 
 <br>
 
@@ -3122,7 +3122,7 @@ Evaluation framework for RAG quality assessment measuring both retrieval and gen
 
 ```
   Score     76/100
-  Stars     ⭐ 16,563 (+291 last 28d, +80 last 7d)
+  Stars     ⭐ 16,565 (+293 last 28d, +82 last 7d)
   Activity  🟢 Nov 2026
   Release   📦 Nov 2026
   License   Apache-2.0
@@ -3131,16 +3131,16 @@ Evaluation framework for RAG quality assessment measuring both retrieval and gen
 
 </details>
 
-<details><summary>🟢 <b>7</b> <b><a href="https://github.com/EleutherAI/lm-evaluation-harness">lm-evaluation-harness</a></b> <code>⭐ 14.6K</code> <code>↗️ +179</code> <code>MIT</code> Standard few-shot LLM evaluation across hundreds of benchmarks</summary>
+<details><summary>🟢 <b>7</b> <b><a href="https://github.com/EleutherAI/lm-evaluation-harness">lm-evaluation-harness</a></b> <code>⭐ 14.6K</code> <code>↗️ +181</code> <code>MIT</code> Standard few-shot LLM evaluation across hundreds of benchmarks</summary>
 
 <br>
 
 Standard framework for few-shot evaluation of language models across hundreds of benchmarks (EleutherAI).
 
 ```
-  Score     73/100
-  Stars     ⭐ 14,612 (+179 last 28d, +52 last 7d)
-  Activity  🟢 Sep 2026
+  Score     75/100
+  Stars     ⭐ 14,614 (+181 last 28d, +54 last 7d)
+  Activity  🟢 Dec 2026
   Release   📦 Aug 2026
   License   MIT
   Tags      transformer · evaluation-framework · language-model
@@ -3148,7 +3148,7 @@ Standard framework for few-shot evaluation of language models across hundreds of
 
 </details>
 
-<details><summary>🟢 <b>8</b> <b><a href="https://github.com/open-compass/opencompass">OpenCompass</a></b> <code>⭐ 7.7K</code> <code>↗️ +101</code> <code>Apache-2.0</code> One-stop evaluation for 100+ LLMs and benchmarks</summary>
+<details><summary>🟢 <b>8</b> <b><a href="https://github.com/open-compass/opencompass">OpenCompass</a></b> <code>⭐ 7.7K</code> <code>↗️ +102</code> <code>Apache-2.0</code> One-stop evaluation for 100+ LLMs and benchmarks</summary>
 
 <br>
 
@@ -3156,7 +3156,7 @@ One-stop evaluation platform supporting 100+ models across academic and real-wor
 
 ```
   Score     72/100
-  Stars     ⭐ 7,679 (+101 last 28d, +22 last 7d)
+  Stars     ⭐ 7,680 (+102 last 28d, +23 last 7d)
   Activity  🟢 Dec 2026
   Release   📦 Nov 2026
   License   Apache-2.0
@@ -3165,7 +3165,7 @@ One-stop evaluation platform supporting 100+ models across academic and real-wor
 
 </details>
 
-<details><summary>🟢 <b>9</b> <b><a href="https://github.com/truera/trulens">TruLens</a></b> <code>⭐ 3.7K</code> <code>↗️ +83</code> <code>MIT</code> OpenTelemetry tracing and evaluation for RAG agents</summary>
+<details><summary>🟢 <b>9</b> <b><a href="https://github.com/truera/trulens">TruLens</a></b> <code>⭐ 3.7K</code> <code>↗️ +84</code> <code>MIT</code> OpenTelemetry tracing and evaluation for RAG agents</summary>
 
 <br>
 
@@ -3173,7 +3173,7 @@ OpenTelemetry-based tracing and evaluation for RAG and agent workflows with buil
 
 ```
   Score     71/100
-  Stars     ⭐ 3,716 (+83 last 28d, +8 last 7d)
+  Stars     ⭐ 3,717 (+84 last 28d, +9 last 7d)
   Activity  🟢 Dec 2026
   Release   📦 Dec 2026
   License   MIT
@@ -3310,7 +3310,7 @@ UC Berkeley project training and evaluating LLMs for function and tool calling, 
 
 ```
   Score     56/100
-  Stars     ⭐ 19,850 (n/a)
+  Stars     ⭐ 19,851 (n/a)
   Activity  🟡 Apr 2026 - historical
   License   Other
   Tags      openai · evaluation · llm-evaluation · gpt · benchmark
@@ -3325,7 +3325,7 @@ UC Berkeley project training and evaluating LLMs for function and tool calling, 
 
 *Gateways and routers that proxy, load-balance, cache, and intelligently select between LLM providers - unifying model access, controlling cost, and improving reliability.*
 
-<details><summary>🟢 🥇 <b><a href="https://github.com/maximhq/bifrost">Bifrost</a></b> <code>⭐ 10.3K</code> <code>↗️ +805</code> <code>Apache-2.0</code> Enterprise AI gateway with &lt;100µs overhead at 5K RPS</summary>
+<details><summary>🟢 🥇 <b><a href="https://github.com/maximhq/bifrost">Bifrost</a></b> <code>⭐ 10.3K</code> <code>↗️ +812</code> <code>Apache-2.0</code> Enterprise AI gateway with &lt;100µs overhead at 5K RPS</summary>
 
 <br>
 
@@ -3333,7 +3333,7 @@ High-performance open-source AI gateway with adaptive load balancing, cluster mo
 
 ```
   Score     83/100
-  Stars     ⭐ 10,258 (+805 last 28d, +133 last 7d)
+  Stars     ⭐ 10,265 (+812 last 28d, +140 last 7d)
   Activity  🟢 Dec 2026
   Release   📦 Dec 2026
   License   Apache-2.0
@@ -3342,7 +3342,7 @@ High-performance open-source AI gateway with adaptive load balancing, cluster mo
 
 </details>
 
-<details><summary>🟢 🥈 <b><a href="https://github.com/agentgateway/agentgateway">agentgateway</a></b> <code>⭐ 6.7K</code> <code>↗️ +631</code> <code>Apache-2.0</code> Open-source LLM, MCP, and A2A proxy for agents</summary>
+<details><summary>🟢 🥈 <b><a href="https://github.com/agentgateway/agentgateway">agentgateway</a></b> <code>⭐ 6.7K</code> <code>↗️ +634</code> <code>Apache-2.0</code> Open-source LLM, MCP, and A2A proxy for agents</summary>
 
 <br>
 
@@ -3350,7 +3350,7 @@ Linux Foundation open-source proxy for agent-to-LLM, agent-to-tool (MCP), and ag
 
 ```
   Score     82/100
-  Stars     ⭐ 6,698 (+631 last 28d, +156 last 7d)
+  Stars     ⭐ 6,701 (+634 last 28d, +159 last 7d)
   Activity  🟢 Dec 2026
   Release   📦 Dec 2026
   License   Apache-2.0
@@ -3359,15 +3359,15 @@ Linux Foundation open-source proxy for agent-to-LLM, agent-to-tool (MCP), and ag
 
 </details>
 
-<details><summary>🟢 🥉 <b><a href="https://github.com/BerriAI/litellm">LiteLLM</a></b> <code>⭐ 64.7K</code> <code>↗️ +1689</code> <code>Other</code> Unified API gateway for 100+ LLMs</summary>
+<details><summary>🟢 🥉 <b><a href="https://github.com/BerriAI/litellm">LiteLLM</a></b> <code>⭐ 64.7K</code> <code>↗️ +1702</code> <code>Other</code> Unified API gateway for 100+ LLMs</summary>
 
 <br>
 
 Unified API gateway for 100+ LLMs with load balancing, cost tracking, and automatic fallback routing.
 
 ```
-  Score     78/100
-  Stars     ⭐ 64,671 (+1689 last 28d, +491 last 7d)
+  Score     79/100
+  Stars     ⭐ 64,684 (+1702 last 28d, +504 last 7d)
   Activity  🟢 Dec 2026
   Release   📦 Dec 2026
   License   Other
@@ -3426,7 +3426,7 @@ Unified library with 16+ router implementations and standardized evaluation via 
 
 </details>
 
-<details><summary>🟡 <b>7</b> <b><a href="https://github.com/Portkey-AI/gateway">Portkey Gateway</a></b> <code>⭐ 13.5K</code> <code>↗️ +135</code> <code>MIT</code> AI gateway routing and caching across 200+ LLMs</summary>
+<details><summary>🟡 <b>7</b> <b><a href="https://github.com/Portkey-AI/gateway">Portkey Gateway</a></b> <code>⭐ 13.5K</code> <code>↗️ +134</code> <code>MIT</code> AI gateway routing and caching across 200+ LLMs</summary>
 
 <br>
 
@@ -3434,7 +3434,7 @@ AI gateway for intelligent routing, caching, load balancing, and fallbacks acros
 
 ```
   Score     61/100
-  Stars     ⭐ 13,488 (+135 last 28d, +22 last 7d)
+  Stars     ⭐ 13,487 (+134 last 28d, +21 last 7d)
   Activity  🟡 May 2026
   Release   📦 Jan 2026
   License   MIT
@@ -3469,7 +3469,7 @@ AI gateway for intelligent routing, caching, load balancing, and fallbacks acros
 
 ```
   Score     0/100
-  Stars     ⭐ 11,700 (n/a)
+  Stars     ⭐ 11,701 (n/a)
   Activity  🔴 Jun 2026 - archived
   Release   📦 Jun 2026
   License   Apache-2.0
@@ -3500,7 +3500,7 @@ Hosted AI gateway and marketplace exposing 600+ models from 80+ providers behind
 
 *Automated drift detection, performance monitoring, and quality observability for models deployed in production.*
 
-<details><summary>🟢 🥇 <b><a href="https://github.com/langfuse/langfuse">Langfuse</a></b> <code>⭐ 38.3K</code> <code>↗️ +1118</code> <code>Other</code> Open-source LLM tracing, evals, and prompt management</summary>
+<details><summary>🟢 🥇 <b><a href="https://github.com/langfuse/langfuse">Langfuse</a></b> <code>⭐ 38.3K</code> <code>↗️ +1126</code> <code>Other</code> Open-source LLM tracing, evals, and prompt management</summary>
 
 <br>
 
@@ -3508,7 +3508,7 @@ Open-source LLM engineering platform with tracing, evaluations, prompt managemen
 
 ```
   Score     77/100
-  Stars     ⭐ 38,320 (+1118 last 28d, +304 last 7d)
+  Stars     ⭐ 38,328 (+1126 last 28d, +312 last 7d)
   Activity  🟢 Dec 2026
   Release   📦 Dec 2026
   License   Other
@@ -3517,7 +3517,7 @@ Open-source LLM engineering platform with tracing, evaluations, prompt managemen
 
 </details>
 
-<details><summary>🟢 🥈 <b><a href="https://github.com/comet-ml/opik">Opik</a></b> <code>⭐ 23.6K</code> <code>↗️ +292</code> <code>Apache-2.0</code> LLM tracing, evaluation, and monitoring platform</summary>
+<details><summary>🟢 🥈 <b><a href="https://github.com/comet-ml/opik">Opik</a></b> <code>⭐ 23.6K</code> <code>↗️ +291</code> <code>Apache-2.0</code> LLM tracing, evaluation, and monitoring platform</summary>
 
 <br>
 
@@ -3525,7 +3525,7 @@ LLM observability and evaluation platform with agent tracing, online evaluation,
 
 ```
   Score     76/100
-  Stars     ⭐ 23,579 (+292 last 28d, +49 last 7d)
+  Stars     ⭐ 23,578 (+291 last 28d, +48 last 7d)
   Activity  🟢 Dec 2026
   Release   📦 Dec 2026
   License   Apache-2.0
@@ -3534,7 +3534,7 @@ LLM observability and evaluation platform with agent tracing, online evaluation,
 
 </details>
 
-<details><summary>🟢 🥉 <b><a href="https://github.com/Arize-ai/phoenix">Phoenix</a></b> <code>⭐ 12.6K</code> <code>↗️ +355</code> <code>Other</code> OpenTelemetry-native AI observability and evaluation</summary>
+<details><summary>🟢 🥉 <b><a href="https://github.com/Arize-ai/phoenix">Phoenix</a></b> <code>⭐ 12.6K</code> <code>↗️ +357</code> <code>Other</code> OpenTelemetry-native AI observability and evaluation</summary>
 
 <br>
 
@@ -3542,7 +3542,7 @@ AI observability platform with OpenTelemetry-native tracing and LLM evaluation, 
 
 ```
   Score     73/100
-  Stars     ⭐ 12,573 (+355 last 28d, +83 last 7d)
+  Stars     ⭐ 12,575 (+357 last 28d, +85 last 7d)
   Activity  🟢 Dec 2026
   Release   📦 Nov 2026
   License   Other
@@ -3679,7 +3679,7 @@ Outlier, adversarial, and drift detection algorithms for tabular, text, image, a
 
 *Tools for automated safety testing, alignment evaluation, jailbreak detection, and guardrails on deployed AI systems.*
 
-<details><summary>🟢 🥇 <b><a href="https://github.com/microsoft/PyRIT">PyRIT</a></b> <code>⭐ 5.3K</code> <code>↗️ +519</code> <code>MIT</code> Automated red teaming for generative AI</summary>
+<details><summary>🟢 🥇 <b><a href="https://github.com/microsoft/PyRIT">PyRIT</a></b> <code>⭐ 5.3K</code> <code>↗️ +522</code> <code>MIT</code> Automated red teaming for generative AI</summary>
 
 <br>
 
@@ -3687,7 +3687,7 @@ Automated red-teaming framework for generative AI that runs multi-turn attack st
 
 ```
   Score     81/100
-  Stars     ⭐ 5,296 (+519 last 28d, +91 last 7d)
+  Stars     ⭐ 5,299 (+522 last 28d, +94 last 7d)
   Activity  🟢 Dec 2026
   Release   📦 Nov 2026
   License   MIT
@@ -3696,7 +3696,7 @@ Automated red-teaming framework for generative AI that runs multi-turn attack st
 
 </details>
 
-<details><summary>🟢 🥈 <b><a href="https://github.com/Tencent/AI-Infra-Guard">AI-Infra-Guard</a></b> <code>⭐ 7.9K</code> <code>↗️ +454</code> <code>Apache-2.0</code> Full-stack AI red teaming for agents, MCP, and infra</summary>
+<details><summary>🟢 🥈 <b><a href="https://github.com/Tencent/AI-Infra-Guard">AI-Infra-Guard</a></b> <code>⭐ 7.9K</code> <code>↗️ +453</code> <code>Apache-2.0</code> Full-stack AI red teaming for agents, MCP, and infra</summary>
 
 <br>
 
@@ -3704,7 +3704,7 @@ Tencent Zhuque Lab full-stack AI red-teaming platform that scans agents, MCP ser
 
 ```
   Score     81/100
-  Stars     ⭐ 7,901 (+454 last 28d, +90 last 7d)
+  Stars     ⭐ 7,900 (+453 last 28d, +89 last 7d)
   Activity  🟢 Dec 2026
   Release   📦 Dec 2026
   License   Apache-2.0
@@ -3713,7 +3713,7 @@ Tencent Zhuque Lab full-stack AI red-teaming platform that scans agents, MCP ser
 
 </details>
 
-<details><summary>🟢 🥉 <b><a href="https://github.com/NVIDIA/garak">Garak</a></b> <code>⭐ 10.3K</code> <code>↗️ +375</code> <code>Apache-2.0</code> LLM vulnerability scanner with 100+ attack modules</summary>
+<details><summary>🟢 🥉 <b><a href="https://github.com/NVIDIA/garak">Garak</a></b> <code>⭐ 10.3K</code> <code>↗️ +379</code> <code>Apache-2.0</code> LLM vulnerability scanner with 100+ attack modules</summary>
 
 <br>
 
@@ -3721,7 +3721,7 @@ LLM vulnerability scanner with 100+ attack modules covering prompt injection, da
 
 ```
   Score     78/100
-  Stars     ⭐ 10,342 (+375 last 28d, +87 last 7d)
+  Stars     ⭐ 10,346 (+379 last 28d, +91 last 7d)
   Activity  🟢 Dec 2026
   Release   📦 Dec 2026
   License   Apache-2.0
@@ -3821,7 +3821,7 @@ Meta's open trust-and-safety suite bundling Llama Guard input/output safeguards,
 
 *Automated forecasting, classification, and anomaly detection for temporal data, including modern time-series foundation models.*
 
-<details><summary>🟢 🥇 <b><a href="https://github.com/google-research/timesfm">TimesFM</a></b> <code>⭐ 36.1K</code> <code>↗️ +713</code> <code>Apache-2.0</code> Zero-shot time-series forecasting foundation model</summary>
+<details><summary>🟢 🥇 <b><a href="https://github.com/google-research/timesfm">TimesFM</a></b> <code>⭐ 36.1K</code> <code>↗️ +715</code> <code>Apache-2.0</code> Zero-shot time-series forecasting foundation model</summary>
 
 <br>
 
@@ -3829,7 +3829,7 @@ Pretrained decoder-only time-series foundation model for zero-shot forecasting, 
 
 ```
   Score     79/100
-  Stars     ⭐ 36,066 (+713 last 28d, +192 last 7d)
+  Stars     ⭐ 36,068 (+715 last 28d, +194 last 7d)
   Activity  🟢 Nov 2026
   Release   📦 Aug 2026
   License   Apache-2.0
@@ -3838,15 +3838,15 @@ Pretrained decoder-only time-series foundation model for zero-shot forecasting, 
 
 </details>
 
-<details><summary>🟢 🥈 <b><a href="https://github.com/amazon-science/chronos-forecasting">Chronos</a></b> <code>⭐ 6.5K</code> <code>↗️ +177</code> <code>Apache-2.0</code> Pretrained probabilistic forecasting on unseen time-series</summary>
+<details><summary>🟢 🥈 <b><a href="https://github.com/amazon-science/chronos-forecasting">Chronos</a></b> <code>⭐ 6.5K</code> <code>↗️ +184</code> <code>Apache-2.0</code> Pretrained probabilistic forecasting on unseen time-series</summary>
 
 <br>
 
 Family of pretrained time-series foundation models, including Chronos-2 with zero-shot univariate, multivariate, and covariate-informed probabilistic forecasting (Amazon).
 
 ```
-  Score     74/100
-  Stars     ⭐ 6,455 (+177 last 28d, +78 last 7d)
+  Score     75/100
+  Stars     ⭐ 6,462 (+184 last 28d, +85 last 7d)
   Activity  🟢 Dec 2026
   Release   📦 Dec 2026
   License   Apache-2.0
@@ -3855,7 +3855,7 @@ Family of pretrained time-series foundation models, including Chronos-2 with zer
 
 </details>
 
-<details><summary>🟢 🥉 <b><a href="https://github.com/meta/prophet">Prophet</a></b> <code>⭐ 20.5K</code> <code>↗️ +64</code> <code>MIT</code> Automated additive forecasting with seasonality and holidays</summary>
+<details><summary>🟢 🥉 <b><a href="https://github.com/meta/prophet">Prophet</a></b> <code>⭐ 20.5K</code> <code>↗️ +65</code> <code>MIT</code> Automated additive forecasting with seasonality and holidays</summary>
 
 <br>
 
@@ -3863,7 +3863,7 @@ Additive forecasting procedure with automatic handling of seasonality, holidays,
 
 ```
   Score     74/100
-  Stars     ⭐ 20,537 (+64 last 28d, +24 last 7d)
+  Stars     ⭐ 20,538 (+65 last 28d, +25 last 7d)
   Activity  🟢 Dec 2026
   Release   📦 Dec 2026
   License   MIT
@@ -3872,7 +3872,7 @@ Additive forecasting procedure with automatic handling of seasonality, holidays,
 
 </details>
 
-<details><summary>🟢 <b>4</b> <b><a href="https://github.com/sktime/sktime">sktime</a></b> <code>⭐ 10.1K</code> <code>↗️ +24</code> <code>BSD-3-Clause</code> Unified sklearn-compatible time-series ML toolkit</summary>
+<details><summary>🟢 <b>4</b> <b><a href="https://github.com/sktime/sktime">sktime</a></b> <code>⭐ 10.1K</code> <code>↗️ +23</code> <code>BSD-3-Clause</code> Unified sklearn-compatible time-series ML toolkit</summary>
 
 <br>
 
@@ -3880,7 +3880,7 @@ Unified framework for time-series forecasting, classification, regression, and c
 
 ```
   Score     71/100
-  Stars     ⭐ 10,118 (+24 last 28d, +7 last 7d)
+  Stars     ⭐ 10,117 (+23 last 28d, +6 last 7d)
   Activity  🟢 Dec 2026
   Release   📦 Nov 2026
   License   BSD-3-Clause
@@ -3889,7 +3889,7 @@ Unified framework for time-series forecasting, classification, regression, and c
 
 </details>
 
-<details><summary>🟢 <b>5</b> <b><a href="https://github.com/unit8co/darts">Darts</a></b> <code>⭐ 9.6K</code> <code>↗️ +31</code> <code>Apache-2.0</code> Unified API for 30+ forecasting models with backtesting</summary>
+<details><summary>🟢 <b>5</b> <b><a href="https://github.com/unit8co/darts">Darts</a></b> <code>⭐ 9.6K</code> <code>↗️ +33</code> <code>Apache-2.0</code> Unified API for 30+ forecasting models with backtesting</summary>
 
 <br>
 
@@ -3897,7 +3897,7 @@ Unified API for 30+ forecasting models from ARIMA to transformers, with backtest
 
 ```
   Score     71/100
-  Stars     ⭐ 9,611 (+31 last 28d, +8 last 7d)
+  Stars     ⭐ 9,613 (+33 last 28d, +10 last 7d)
   Activity  🟢 Dec 2026
   Release   📦 Oct 2026
   License   Apache-2.0
@@ -3974,7 +3974,7 @@ Toolbox with 50+ deep learning models for partially-observed time-series imputat
 
 </details>
 
-<details><summary>🟢 <b>10</b> <b><a href="https://github.com/skforecast/skforecast">skforecast</a></b> <code>⭐ 1.6K</code> <code>BSD-3-Clause</code> Sklearn-compatible multi-step forecasting with gradient boosting</summary>
+<details><summary>🟢 <b>10</b> <b><a href="https://github.com/skforecast/skforecast">skforecast</a></b> <code>⭐ 1.6K</code> <code>↗️ +10</code> <code>BSD-3-Clause</code> Sklearn-compatible multi-step forecasting with gradient boosting</summary>
 
 <br>
 
@@ -3982,7 +3982,7 @@ Scikit-learn-compatible multi-step forecasting with XGBoost, LightGBM, CatBoost,
 
 ```
   Score     65/100
-  Stars     ⭐ 1,555 (+9 last 28d, +4 last 7d)
+  Stars     ⭐ 1,556 (+10 last 28d, +5 last 7d)
   Activity  🟢 Nov 2026
   Release   📦 Nov 2026
   License   BSD-3-Clause
@@ -4134,7 +4134,7 @@ First billion-scale time-series foundation model using sparse mixture-of-experts
 
 *Automated cleaning, transformation, imputation, and quality assessment for raw data before training.*
 
-<details><summary>🟢 🥇 <b><a href="https://github.com/data-privacy-stack/presidio">Presidio</a></b> <code>⭐ 12.2K</code> <code>↗️ +418</code> <code>MIT</code> PII detection and anonymization framework</summary>
+<details><summary>🟢 🥇 <b><a href="https://github.com/data-privacy-stack/presidio">Presidio</a></b> <code>⭐ 12.2K</code> <code>↗️ +422</code> <code>MIT</code> PII detection and anonymization framework</summary>
 
 <br>
 
@@ -4142,7 +4142,7 @@ PII detection and anonymization framework that redacts, masks, and de-identifies
 
 ```
   Score     78/100
-  Stars     ⭐ 12,219 (+418 last 28d, +96 last 7d)
+  Stars     ⭐ 12,223 (+422 last 28d, +100 last 7d)
   Activity  🟢 Dec 2026
   Release   📦 Oct 2026
   License   MIT
@@ -4202,7 +4202,7 @@ Data processing system for foundation models with 200+ operators for filtering, 
 
 </details>
 
-<details><summary>🟢 <b>5</b> <b><a href="https://github.com/microsoft/data-formulator">Data Formulator</a></b> <code>⭐ 17.8K</code> <code>↗️ +84</code> <code>MIT</code> AI-driven data transformation and charts</summary>
+<details><summary>🟢 <b>5</b> <b><a href="https://github.com/microsoft/data-formulator">Data Formulator</a></b> <code>⭐ 17.8K</code> <code>↗️ +85</code> <code>MIT</code> AI-driven data transformation and charts</summary>
 
 <br>
 
@@ -4210,7 +4210,7 @@ Microsoft Research tool that uses AI to iteratively transform, reshape, and visu
 
 ```
   Score     71/100
-  Stars     ⭐ 17,757 (+84 last 28d, +40 last 7d)
+  Stars     ⭐ 17,758 (+85 last 28d, +41 last 7d)
   Activity  🟢 Aug 2026
   Release   📦 Aug 2026
   License   MIT
@@ -4219,7 +4219,7 @@ Microsoft Research tool that uses AI to iteratively transform, reshape, and visu
 
 </details>
 
-<details><summary>🟢 <b>6</b> <b><a href="https://github.com/unionai-oss/pandera">Pandera</a></b> <code>⭐ 4.6K</code> <code>↗️ +30</code> <code>MIT</code> Statistical schema validation for dataframes</summary>
+<details><summary>🟢 <b>6</b> <b><a href="https://github.com/unionai-oss/pandera">Pandera</a></b> <code>⭐ 4.6K</code> <code>↗️ +31</code> <code>MIT</code> Statistical schema validation for dataframes</summary>
 
 <br>
 
@@ -4227,7 +4227,7 @@ Statistical data testing and validation for dataframes with expressive schema de
 
 ```
   Score     69/100
-  Stars     ⭐ 4,552 (+30 last 28d, +10 last 7d)
+  Stars     ⭐ 4,553 (+31 last 28d, +11 last 7d)
   Activity  🟢 Dec 2026
   Release   📦 Nov 2026
   License   MIT
@@ -4236,7 +4236,7 @@ Statistical data testing and validation for dataframes with expressive schema de
 
 </details>
 
-<details><summary>🟢 <b>7</b> <b><a href="https://github.com/huggingface/datatrove">datatrove</a></b> <code>⭐ 3.4K</code> <code>↗️ +28</code> <code>Apache-2.0</code> Large-scale text filtering and deduplication pipelines</summary>
+<details><summary>🟢 <b>7</b> <b><a href="https://github.com/huggingface/datatrove">datatrove</a></b> <code>⭐ 3.4K</code> <code>↗️ +29</code> <code>Apache-2.0</code> Large-scale text filtering and deduplication pipelines</summary>
 
 <br>
 
@@ -4244,7 +4244,7 @@ Library to process, filter, and deduplicate text data at very large scale with p
 
 ```
   Score     69/100
-  Stars     ⭐ 3,448 (+28 last 28d, +6 last 7d)
+  Stars     ⭐ 3,449 (+29 last 28d, +7 last 7d)
   Activity  🟢 Dec 2026
   Release   📦 Sep 2026
   License   Apache-2.0
@@ -4344,7 +4344,7 @@ Multi-type data labeling platform with ML-assisted annotation and LLM integratio
 
 </details>
 
-<details><summary>🟢 🥈 <b><a href="https://github.com/cvat-ai/cvat">CVAT</a></b> <code>⭐ 17.3K</code> <code>↗️ +164</code> <code>MIT</code> Open-source annotation with automatic model-assisted labeling</summary>
+<details><summary>🟢 🥈 <b><a href="https://github.com/cvat-ai/cvat">CVAT</a></b> <code>⭐ 17.3K</code> <code>↗️ +166</code> <code>MIT</code> Open-source annotation with automatic model-assisted labeling</summary>
 
 <br>
 
@@ -4352,7 +4352,7 @@ Open-source annotation platform for image, video, audio, and 3D data with model-
 
 ```
   Score     75/100
-  Stars     ⭐ 17,266 (+164 last 28d, +32 last 7d)
+  Stars     ⭐ 17,268 (+166 last 28d, +34 last 7d)
   Activity  🟢 Dec 2026
   Release   📦 Nov 2026
   License   MIT
@@ -4361,7 +4361,7 @@ Open-source annotation platform for image, video, audio, and 3D data with model-
 
 </details>
 
-<details><summary>🟢 🥉 <b><a href="https://github.com/CVHub520/X-AnyLabeling">X-AnyLabeling</a></b> <code>⭐ 11.1K</code> <code>↗️ +193</code> <code>GPL-3.0</code> SAM-powered annotation for auto-segmentation and detection</summary>
+<details><summary>🟢 🥉 <b><a href="https://github.com/CVHub520/X-AnyLabeling">X-AnyLabeling</a></b> <code>⭐ 11.1K</code> <code>↗️ +194</code> <code>GPL-3.0</code> SAM-powered annotation for auto-segmentation and detection</summary>
 
 <br>
 
@@ -4369,7 +4369,7 @@ AI-assisted annotation with Segment Anything and other foundation models for aut
 
 ```
   Score     73/100
-  Stars     ⭐ 11,118 (+193 last 28d, +52 last 7d)
+  Stars     ⭐ 11,119 (+194 last 28d, +53 last 7d)
   Activity  🟢 Nov 2026
   Release   📦 Nov 2026
   License   GPL-3.0
@@ -4378,7 +4378,7 @@ AI-assisted annotation with Segment Anything and other foundation models for aut
 
 </details>
 
-<details><summary>🟢 <b>4</b> <b><a href="https://github.com/voxel51/fiftyone">FiftyOne</a></b> <code>⭐ 11.4K</code> <code>↗️ +95</code> <code>Apache-2.0</code> Refine visual datasets with model-driven curation</summary>
+<details><summary>🟢 <b>4</b> <b><a href="https://github.com/voxel51/fiftyone">FiftyOne</a></b> <code>⭐ 11.4K</code> <code>↗️ +97</code> <code>Apache-2.0</code> Refine visual datasets with model-driven curation</summary>
 
 <br>
 
@@ -4386,7 +4386,7 @@ Open-source toolkit for curating and refining visual datasets, with automated la
 
 ```
   Score     73/100
-  Stars     ⭐ 11,378 (+95 last 28d, +20 last 7d)
+  Stars     ⭐ 11,380 (+97 last 28d, +22 last 7d)
   Activity  🟢 Dec 2026
   Release   📦 Sep 2026
   License   Apache-2.0
@@ -4506,7 +4506,7 @@ Programmatic labeling via weak supervision - write labeling functions instead of
 
 *Automated creation of artificial training data that preserves statistical properties of real datasets, with optional privacy guarantees.*
 
-<details><summary>🟢 🥇 <b><a href="https://github.com/NVIDIA-NeMo/DataDesigner">NeMo Data Designer</a></b> <code>⭐ 2.4K</code> <code>↗️ +47</code> <code>Apache-2.0</code> Generates and evaluates synthetic data for LLM pipelines</summary>
+<details><summary>🟢 🥇 <b><a href="https://github.com/NVIDIA-NeMo/DataDesigner">NeMo Data Designer</a></b> <code>⭐ 2.5K</code> <code>↗️ +48</code> <code>Apache-2.0</code> Generates and evaluates synthetic data for LLM pipelines</summary>
 
 <br>
 
@@ -4514,7 +4514,7 @@ Generates high-quality synthetic data from scratch or seed data with built-in ev
 
 ```
   Score     69/100
-  Stars     ⭐ 2,449 (+47 last 28d, +13 last 7d)
+  Stars     ⭐ 2,450 (+48 last 28d, +14 last 7d)
   Activity  🟢 Dec 2026
   Release   📦 Nov 2026
   License   Apache-2.0
@@ -4557,7 +4557,7 @@ Synthetic Data Vault with multiple generative models (GaussianCopula, CTGAN, TVA
 
 </details>
 
-<details><summary>🟡 <b>4</b> <b><a href="https://github.com/argilla-io/distilabel">Distilabel</a></b> <code>⭐ 3.5K</code> <code>↗️ +26</code> <code>Apache-2.0</code> Synthetic data generation with Self-Instruct and EvolInstruct</summary>
+<details><summary>🟡 <b>4</b> <b><a href="https://github.com/argilla-io/distilabel">Distilabel</a></b> <code>⭐ 3.5K</code> <code>↗️ +27</code> <code>Apache-2.0</code> Synthetic data generation with Self-Instruct and EvolInstruct</summary>
 
 <br>
 
@@ -4565,7 +4565,7 @@ Framework for synthetic data generation, AI feedback, and instruction tuning usi
 
 ```
   Score     53/100
-  Stars     ⭐ 3,480 (+26 last 28d, +7 last 7d)
+  Stars     ⭐ 3,481 (+27 last 28d, +8 last 7d)
   Activity  🟡 Dec 2025
   Release   📦 Jan 2025
   License   Apache-2.0
@@ -4616,7 +4616,7 @@ Framework for synthetic data generation, AI feedback, and instruction tuning usi
 
 *Automated quantization, pruning, distillation, and low-rank compression for efficient inference.*
 
-<details><summary>🟢 🥇 <b><a href="https://github.com/NVIDIA/Model-Optimizer">NVIDIA Model Optimizer</a></b> <code>⭐ 5.7K</code> <code>↗️ +176</code> <code>Apache-2.0</code> Quantization and pruning optimized for TensorRT and vLLM</summary>
+<details><summary>🟢 🥇 <b><a href="https://github.com/NVIDIA/Model-Optimizer">NVIDIA Model Optimizer</a></b> <code>⭐ 5.7K</code> <code>↗️ +177</code> <code>Apache-2.0</code> Quantization and pruning optimized for TensorRT and vLLM</summary>
 
 <br>
 
@@ -4624,7 +4624,7 @@ Library of model optimization techniques including quantization, pruning, distil
 
 ```
   Score     75/100
-  Stars     ⭐ 5,746 (+176 last 28d, +48 last 7d)
+  Stars     ⭐ 5,747 (+177 last 28d, +49 last 7d)
   Activity  🟢 Dec 2026
   Release   📦 Nov 2026
   License   Apache-2.0
@@ -4667,7 +4667,7 @@ Transformers-compatible compression library optimized for efficient vLLM inferen
 
 </details>
 
-<details><summary>🟢 <b>4</b> <b><a href="https://github.com/huggingface/optimum">Optimum</a></b> <code>⭐ 3.5K</code> <code>↗️ +23</code> <code>Apache-2.0</code> Hardware-optimized Transformers inference and quantization</summary>
+<details><summary>🟢 <b>4</b> <b><a href="https://github.com/huggingface/optimum">Optimum</a></b> <code>⭐ 3.5K</code> <code>↗️ +24</code> <code>Apache-2.0</code> Hardware-optimized Transformers inference and quantization</summary>
 
 <br>
 
@@ -4675,7 +4675,7 @@ Toolkit for accelerating Transformers inference with hardware-optimized quantiza
 
 ```
   Score     68/100
-  Stars     ⭐ 3,542 (+23 last 28d, +4 last 7d)
+  Stars     ⭐ 3,543 (+24 last 28d, +5 last 7d)
   Activity  🟢 Dec 2026
   Release   📦 Dec 2026
   License   Apache-2.0
@@ -4813,7 +4813,7 @@ LLM quantization toolkit with support for NVIDIA CUDA, AMD ROCm, Intel, and Appl
 
 ```
   Score     53/100
-  Stars     ⭐ 3,679 (n/a)
+  Stars     ⭐ 3,680 (n/a)
   Activity  🔴 Jul 2025 - historical
   License   MIT
   Tags      inference · quantization · model-compression · awq
@@ -4821,7 +4821,7 @@ LLM quantization toolkit with support for NVIDIA CUDA, AMD ROCm, Intel, and Appl
 
 </details>
 
-<details><summary>🔴 💤 <i><a href="https://github.com/mit-han-lab/tinyengine">TinyEngine</a></i> <code>⭐ 970</code> <code>MIT</code> Inference engine for NAS models on microcontrollers</summary>
+<details><summary>🔴 💤 <i><a href="https://github.com/mit-han-lab/tinyengine">TinyEngine</a></i> <code>⭐ 971</code> <code>MIT</code> Inference engine for NAS models on microcontrollers</summary>
 
 <br>
 
@@ -4829,7 +4829,7 @@ LLM quantization toolkit with support for NVIDIA CUDA, AMD ROCm, Intel, and Appl
 
 ```
   Score     48/100
-  Stars     ⭐ 970 (n/a)
+  Stars     ⭐ 971 (n/a)
   Activity  🔴 Nov 2024 - unmaintained 12+ months
   License   MIT
   Tags      quantization · neural-architecture-search · cpp
@@ -4844,7 +4844,7 @@ LLM quantization toolkit with support for NVIDIA CUDA, AMD ROCm, Intel, and Appl
 
 *Platforms for managing the ML lifecycle - experiment tracking, model registry, pipeline orchestration, and feature stores.*
 
-<details><summary>🟢 🥇 <b><a href="https://github.com/apache/airflow">Apache Airflow</a></b> <code>⭐ 47.9K</code> <code>↗️ +433</code> <code>Apache-2.0</code> Python-defined workflow orchestration for data and ML pipelines</summary>
+<details><summary>🟢 🥇 <b><a href="https://github.com/apache/airflow">Apache Airflow</a></b> <code>⭐ 47.9K</code> <code>↗️ +440</code> <code>Apache-2.0</code> Python-defined workflow orchestration for data and ML pipelines</summary>
 
 <br>
 
@@ -4852,7 +4852,7 @@ Platform to programmatically author, schedule, and monitor workflows as Python D
 
 ```
   Score     78/100
-  Stars     ⭐ 47,860 (+433 last 28d, +97 last 7d)
+  Stars     ⭐ 47,867 (+440 last 28d, +104 last 7d)
   Activity  🟢 Dec 2026
   Release   📦 Nov 2026
   License   Apache-2.0
@@ -4861,7 +4861,7 @@ Platform to programmatically author, schedule, and monitor workflows as Python D
 
 </details>
 
-<details><summary>🟢 🥈 <b><a href="https://github.com/ray-project/ray">Ray</a></b> <code>⭐ 44.5K</code> <code>↗️ +233</code> <code>Apache-2.0</code> Unified distributed AI compute; see Ray Tune for HPO</summary>
+<details><summary>🟢 🥈 <b><a href="https://github.com/ray-project/ray">Ray</a></b> <code>⭐ 44.5K</code> <code>↗️ +238</code> <code>Apache-2.0</code> Unified distributed AI compute; see Ray Tune for HPO</summary>
 
 <br>
 
@@ -4869,7 +4869,7 @@ Unified AI compute engine for distributed training, tuning, and model serving wi
 
 ```
   Score     77/100
-  Stars     ⭐ 44,476 (+233 last 28d, +62 last 7d)
+  Stars     ⭐ 44,481 (+238 last 28d, +67 last 7d)
   Activity  🟢 Dec 2026
   Release   📦 Dec 2026
   License   Apache-2.0
@@ -4878,7 +4878,7 @@ Unified AI compute engine for distributed training, tuning, and model serving wi
 
 </details>
 
-<details><summary>🟢 🥉 <b><a href="https://github.com/mlflow/mlflow">MLflow</a></b> <code>⭐ 29.1K</code> <code>↗️ +387</code> <code>Apache-2.0</code> End-to-end ML lifecycle with experiment tracking and registry</summary>
+<details><summary>🟢 🥉 <b><a href="https://github.com/mlflow/mlflow">MLflow</a></b> <code>⭐ 29.1K</code> <code>↗️ +396</code> <code>Apache-2.0</code> End-to-end ML lifecycle with experiment tracking and registry</summary>
 
 <br>
 
@@ -4886,7 +4886,7 @@ End-to-end ML lifecycle platform with experiment tracking, model registry, and i
 
 ```
   Score     77/100
-  Stars     ⭐ 29,121 (+387 last 28d, +87 last 7d)
+  Stars     ⭐ 29,130 (+396 last 28d, +96 last 7d)
   Activity  🟢 Dec 2026
   Release   📦 Nov 2026
   License   Apache-2.0
@@ -4912,7 +4912,7 @@ Modern data workflow automation with retries, caching, and real-time logging.
 
 </details>
 
-<details><summary>🟢 <b>5</b> <b><a href="https://github.com/dagster-io/dagster">Dagster</a></b> <code>⭐ 16.5K</code> <code>↗️ +135</code> <code>Apache-2.0</code> Asset-centric ML pipeline orchestration with lineage tracking</summary>
+<details><summary>🟢 <b>5</b> <b><a href="https://github.com/dagster-io/dagster">Dagster</a></b> <code>⭐ 16.5K</code> <code>↗️ +136</code> <code>Apache-2.0</code> Asset-centric ML pipeline orchestration with lineage tracking</summary>
 
 <br>
 
@@ -4920,7 +4920,7 @@ Asset-centric orchestration built for ML pipelines with data lineage tracking an
 
 ```
   Score     74/100
-  Stars     ⭐ 16,515 (+135 last 28d, +17 last 7d)
+  Stars     ⭐ 16,516 (+136 last 28d, +18 last 7d)
   Activity  🟢 Dec 2026
   Release   📦 Dec 2026
   License   Apache-2.0
@@ -4929,7 +4929,7 @@ Asset-centric orchestration built for ML pipelines with data lineage tracking an
 
 </details>
 
-<details><summary>🟢 <b>6</b> <b><a href="https://github.com/wandb/wandb">W&amp;B</a></b> <code>⭐ 11.4K</code> <code>↗️ +42</code> <code>MIT</code> Experiment tracking and visualization for ML teams</summary>
+<details><summary>🟢 <b>6</b> <b><a href="https://github.com/wandb/wandb">W&amp;B</a></b> <code>⭐ 11.4K</code> <code>↗️ +51</code> <code>MIT</code> Experiment tracking and visualization for ML teams</summary>
 
 <br>
 
@@ -4937,7 +4937,7 @@ Experiment tracking, visualization, and collaboration platform for ML teams (Wei
 
 ```
   Score     72/100
-  Stars     ⭐ 11,356 (+42 last 28d, +8 last 7d)
+  Stars     ⭐ 11,365 (+51 last 28d, +17 last 7d)
   Activity  🟢 Dec 2026
   Release   📦 Dec 2026
   License   MIT
@@ -4963,7 +4963,7 @@ Human-centric framework for managing real-life data science and ML projects at s
 
 </details>
 
-<details><summary>🟢 <b>8</b> <b><a href="https://github.com/treeverse/dvc">DVC</a></b> <code>⭐ 16.0K</code> <code>↗️ +61</code> <code>Apache-2.0</code> Git-like version control for data and ML models</summary>
+<details><summary>🟢 <b>8</b> <b><a href="https://github.com/treeverse/dvc">DVC</a></b> <code>⭐ 16.0K</code> <code>↗️ +62</code> <code>Apache-2.0</code> Git-like version control for data and ML models</summary>
 
 <br>
 
@@ -4971,7 +4971,7 @@ Version control for data and models with built-in experiment tracking and pipeli
 
 ```
   Score     71/100
-  Stars     ⭐ 16,030 (+61 last 28d, +19 last 7d)
+  Stars     ⭐ 16,031 (+62 last 28d, +20 last 7d)
   Activity  🟢 Nov 2026
   Release   📦 Mar 2026
   License   Apache-2.0
@@ -4997,7 +4997,7 @@ Open-source feature store for managing and serving ML features in real-time and 
 
 </details>
 
-<details><summary>🟢 <b>10</b> <b><a href="https://github.com/clearml/clearml">ClearML</a></b> <code>⭐ 7.0K</code> <code>↗️ +32</code> <code>Apache-2.0</code> Unified experiment manager and pipeline orchestrator</summary>
+<details><summary>🟢 <b>10</b> <b><a href="https://github.com/clearml/clearml">ClearML</a></b> <code>⭐ 7.0K</code> <code>↗️ +34</code> <code>Apache-2.0</code> Unified experiment manager and pipeline orchestrator</summary>
 
 <br>
 
@@ -5005,7 +5005,7 @@ Unified experiment manager, pipeline orchestrator, and data/model management pla
 
 ```
   Score     70/100
-  Stars     ⭐ 6,966 (+32 last 28d, +14 last 7d)
+  Stars     ⭐ 6,968 (+34 last 28d, +16 last 7d)
   Activity  🟢 Dec 2026
   Release   📦 Nov 2026
   License   Apache-2.0
@@ -5030,7 +5030,7 @@ Visualization toolkit for tracking and comparing training metrics, graphs, embed
 
 </details>
 
-<details><summary>🟢 <b>12</b> <b><a href="https://github.com/zenml-io/zenml">ZenML</a></b> <code>⭐ 5.7K</code> <code>↗️ +13</code> <code>Apache-2.0</code> Portable production-ready ML pipelines on any infrastructure</summary>
+<details><summary>🟢 <b>12</b> <b><a href="https://github.com/zenml-io/zenml">ZenML</a></b> <code>⭐ 5.7K</code> <code>↗️ +16</code> <code>Apache-2.0</code> Portable production-ready ML pipelines on any infrastructure</summary>
 
 <br>
 
@@ -5038,7 +5038,7 @@ Framework for building portable, production-ready ML pipelines that run on any i
 
 ```
   Score     69/100
-  Stars     ⭐ 5,652 (+13 last 28d, +8 last 7d)
+  Stars     ⭐ 5,655 (+16 last 28d, +11 last 7d)
   Activity  🟢 Nov 2026
   Release   📦 Nov 2026
   License   Apache-2.0
@@ -5064,7 +5064,7 @@ Type-safe, Kubernetes-native orchestration for ML pipelines, agents, and real-ti
 
 </details>
 
-<details><summary>🟢 <b>14</b> <b><a href="https://github.com/kedro-org/kedro">Kedro</a></b> <code>⭐ 11.1K</code> <code>↗️ +28</code> <code>Other</code> Reproducible, maintainable ML pipelines with clean patterns</summary>
+<details><summary>🟢 <b>14</b> <b><a href="https://github.com/kedro-org/kedro">Kedro</a></b> <code>⭐ 11.1K</code> <code>↗️ +29</code> <code>Other</code> Reproducible, maintainable ML pipelines with clean patterns</summary>
 
 <br>
 
@@ -5072,7 +5072,7 @@ Framework for reproducible, maintainable ML pipelines with clean coding patterns
 
 ```
   Score     68/100
-  Stars     ⭐ 11,076 (+28 last 28d, +8 last 7d)
+  Stars     ⭐ 11,077 (+29 last 28d, +9 last 7d)
   Activity  🟢 Dec 2026
   Release   📦 Dec 2026
   License   Other
@@ -5139,7 +5139,7 @@ Self-hosted experiment tracker with a high-performance UI that handles 10,000+ t
 
 *General-purpose model serving, packaging, and inference infrastructure for ML, DL, and multi-framework deployments.*
 
-<details><summary>🟢 🥇 <b><a href="https://github.com/openvinotoolkit/openvino">OpenVINO</a></b> <code>⭐ 13.8K</code> <code>↗️ +2682</code> <code>Apache-2.0</code> Intel inference optimization for CPU, GPU, and edge</summary>
+<details><summary>🟢 🥇 <b><a href="https://github.com/openvinotoolkit/openvino">OpenVINO</a></b> <code>⭐ 13.8K</code> <code>↗️ +2684</code> <code>Apache-2.0</code> Intel inference optimization for CPU, GPU, and edge</summary>
 
 <br>
 
@@ -5147,7 +5147,7 @@ Inference optimization and deployment toolkit for CPUs, GPUs, and edge accelerat
 
 ```
   Score     85/100
-  Stars     ⭐ 13,820 (+2682 last 28d, +559 last 7d)
+  Stars     ⭐ 13,822 (+2684 last 28d, +561 last 7d)
   Activity  🟢 Dec 2026
   Release   📦 Nov 2026
   License   Apache-2.0
@@ -5173,7 +5173,7 @@ Multi-framework inference serving for TensorRT, PyTorch, ONNX, and custom backen
 
 </details>
 
-<details><summary>🟢 🥉 <b><a href="https://github.com/kserve/kserve">KServe</a></b> <code>⭐ 6.3K</code> <code>↗️ +91</code> <code>Apache-2.0</code> Kubernetes-native model serving with canary rollouts</summary>
+<details><summary>🟢 🥉 <b><a href="https://github.com/kserve/kserve">KServe</a></b> <code>⭐ 6.3K</code> <code>↗️ +93</code> <code>Apache-2.0</code> Kubernetes-native model serving with canary rollouts</summary>
 
 <br>
 
@@ -5181,7 +5181,7 @@ Kubernetes-native standardized model serving with canary rollouts, autoscaling, 
 
 ```
   Score     72/100
-  Stars     ⭐ 6,300 (+91 last 28d, +20 last 7d)
+  Stars     ⭐ 6,302 (+93 last 28d, +22 last 7d)
   Activity  🟢 Dec 2026
   Release   📦 Sep 2026
   License   Apache-2.0
@@ -5190,7 +5190,7 @@ Kubernetes-native standardized model serving with canary rollouts, autoscaling, 
 
 </details>
 
-<details><summary>🟢 <b>4</b> <b><a href="https://github.com/bentoml/BentoML">BentoML</a></b> <code>⭐ 9.0K</code> <code>↗️ +31</code> <code>Apache-2.0</code> Python framework for production inference APIs and pipelines</summary>
+<details><summary>🟢 <b>4</b> <b><a href="https://github.com/bentoml/BentoML">BentoML</a></b> <code>⭐ 9.0K</code> <code>↗️ +32</code> <code>Apache-2.0</code> Python framework for production inference APIs and pipelines</summary>
 
 <br>
 
@@ -5198,7 +5198,7 @@ Build production-ready inference APIs, batch jobs, and multi-model pipelines wit
 
 ```
   Score     71/100
-  Stars     ⭐ 8,966 (+31 last 28d, +12 last 7d)
+  Stars     ⭐ 8,967 (+32 last 28d, +13 last 7d)
   Activity  🟢 Nov 2026
   Release   📦 Oct 2026
   License   Apache-2.0
@@ -5224,7 +5224,7 @@ Package ML models as standard Docker containers with auto-generated HTTP APIs an
 
 </details>
 
-<details><summary>🟢 <b>6</b> <b><a href="https://github.com/google-ai-edge/LiteRT">LiteRT</a></b> <code>⭐ 3.7K</code> <code>↗️ +72</code> <code>Apache-2.0</code> Google's on-device inference runtime, successor to TensorFlow Lite</summary>
+<details><summary>🟢 <b>6</b> <b><a href="https://github.com/google-ai-edge/LiteRT">LiteRT</a></b> <code>⭐ 3.7K</code> <code>↗️ +74</code> <code>Apache-2.0</code> Google's on-device inference runtime, successor to TensorFlow Lite</summary>
 
 <br>
 
@@ -5232,7 +5232,7 @@ Google's on-device inference framework and successor to TensorFlow Lite, with GP
 
 ```
   Score     71/100
-  Stars     ⭐ 3,651 (+72 last 28d, +19 last 7d)
+  Stars     ⭐ 3,653 (+74 last 28d, +21 last 7d)
   Activity  🟢 Dec 2026
   Release   📦 Nov 2026
   License   Apache-2.0
@@ -5240,7 +5240,7 @@ Google's on-device inference framework and successor to TensorFlow Lite, with GP
 
 </details>
 
-<details><summary>🟢 <b>7</b> <b><a href="https://github.com/Lightning-AI/LitServe">LitServe</a></b> <code>⭐ 4.0K</code> <code>↗️ +38</code> <code>Apache-2.0</code> Minimal high-performance Python AI serving framework</summary>
+<details><summary>🟢 <b>7</b> <b><a href="https://github.com/Lightning-AI/LitServe">LitServe</a></b> <code>⭐ 4.0K</code> <code>↗️ +39</code> <code>Apache-2.0</code> Minimal high-performance Python AI serving framework</summary>
 
 <br>
 
@@ -5248,7 +5248,7 @@ Minimal, high-performance Python framework for AI model serving (Lightning AI).
 
 ```
   Score     69/100
-  Stars     ⭐ 4,031 (+38 last 28d, +3 last 7d)
+  Stars     ⭐ 4,032 (+39 last 28d, +4 last 7d)
   Activity  🟢 Oct 2026
   Release   📦 Sep 2026
   License   Apache-2.0
@@ -5291,15 +5291,15 @@ On-device AI inference for mobile, embedded, and edge platforms with a 50KB base
 
 </details>
 
-<details><summary>🟢 <b>10</b> <b><a href="https://github.com/microsoft/onnxruntime">ONNX Runtime</a></b> <code>⭐ 6</code> <code>MIT</code> Cross-platform inference accelerator via ONNX format</summary>
+<details><summary>🟢 <b>10</b> <b><a href="https://github.com/microsoft/onnxruntime">ONNX Runtime</a></b> <code>⭐ 22</code> <code>MIT</code> Cross-platform inference accelerator via ONNX format</summary>
 
 <br>
 
 Cross-platform inference accelerator supporting PyTorch, TensorFlow, scikit-learn, and XGBoost via the ONNX format (Microsoft). **GitHub dropped its stars when Microsoft briefly made the repository private during a security review, so the star count restarted from zero and says nothing about adoption.**
 
 ```
-  Score     31/100
-  Stars     ⭐ 6 (n/a)
+  Score     50/100
+  Stars     ⭐ 22 (n/a)
   Activity  🟢 Dec 2026
   Release   📦 Nov 2026
   License   MIT
@@ -5315,7 +5315,7 @@ Cross-platform inference accelerator supporting PyTorch, TensorFlow, scikit-lear
 
 *High-performance inference engines optimised specifically for serving large language models.*
 
-<details><summary>🟢 🥇 <b><a href="https://github.com/ggml-org/llama.cpp">llama.cpp</a></b> <code>⭐ 138.0K</code> <code>↗️ +4186</code> <code>MIT</code> C/C++ LLM inference, foundation for local apps</summary>
+<details><summary>🟢 🥇 <b><a href="https://github.com/ggml-org/llama.cpp">llama.cpp</a></b> <code>⭐ 138.1K</code> <code>↗️ +4226</code> <code>MIT</code> C/C++ LLM inference, foundation for local apps</summary>
 
 <br>
 
@@ -5323,7 +5323,7 @@ LLM inference in C/C++ with broad hardware support - the foundation for most loc
 
 ```
   Score     86/100
-  Stars     ⭐ 138,026 (+4186 last 28d, +1276 last 7d)
+  Stars     ⭐ 138,066 (+4226 last 28d, +1316 last 7d)
   Activity  🟢 Dec 2026
   Release   📦 Dec 2026
   License   MIT
@@ -5332,15 +5332,15 @@ LLM inference in C/C++ with broad hardware support - the foundation for most loc
 
 </details>
 
-<details><summary>🟢 🥈 <b><a href="https://github.com/ollama/ollama">Ollama</a></b> <code>⭐ 189.5K</code> <code>↗️ +3038</code> <code>MIT</code> Docker-like local LLM runner for fast prototyping</summary>
+<details><summary>🟢 🥈 <b><a href="https://github.com/ollama/ollama">Ollama</a></b> <code>⭐ 189.5K</code> <code>↗️ +3066</code> <code>MIT</code> Docker-like local LLM runner for fast prototyping</summary>
 
 <br>
 
 Docker-like local LLM runner for getting models up and running quickly for prototyping.
 
 ```
-  Score     84/100
-  Stars     ⭐ 189,479 (+3038 last 28d, +857 last 7d)
+  Score     85/100
+  Stars     ⭐ 189,507 (+3066 last 28d, +885 last 7d)
   Activity  🟢 Dec 2026
   Release   📦 Dec 2026
   License   MIT
@@ -5349,15 +5349,15 @@ Docker-like local LLM runner for getting models up and running quickly for proto
 
 </details>
 
-<details><summary>🟢 🥉 <b><a href="https://github.com/vllm-project/vllm">vLLM</a></b> <code>⭐ 98.4K</code> <code>↗️ +1779</code> <code>Apache-2.0</code> High-throughput PagedAttention engine for production LLMs</summary>
+<details><summary>🟢 🥉 <b><a href="https://github.com/vllm-project/vllm">vLLM</a></b> <code>⭐ 98.4K</code> <code>↗️ +1800</code> <code>Apache-2.0</code> High-throughput PagedAttention engine for production LLMs</summary>
 
 <br>
 
 High-throughput LLM serving engine with PagedAttention, powering most open-source LLM deployments in production.
 
 ```
-  Score     82/100
-  Stars     ⭐ 98,394 (+1779 last 28d, +485 last 7d)
+  Score     83/100
+  Stars     ⭐ 98,415 (+1800 last 28d, +506 last 7d)
   Activity  🟢 Dec 2026
   Release   📦 Nov 2026
   License   Apache-2.0
@@ -5366,7 +5366,7 @@ High-throughput LLM serving engine with PagedAttention, powering most open-sourc
 
 </details>
 
-<details><summary>🟢 <b>4</b> <b><a href="https://github.com/sgl-project/sglang">SGLang</a></b> <code>⭐ 39.5K</code> <code>↗️ +895</code> <code>Apache-2.0</code> High-performance LLM serving with constrained decoding</summary>
+<details><summary>🟢 <b>4</b> <b><a href="https://github.com/sgl-project/sglang">SGLang</a></b> <code>⭐ 39.5K</code> <code>↗️ +916</code> <code>Apache-2.0</code> High-performance LLM serving with constrained decoding</summary>
 
 <br>
 
@@ -5374,7 +5374,7 @@ High-performance LLM serving framework powering 400K+ GPUs with best-in-class st
 
 ```
   Score     80/100
-  Stars     ⭐ 39,513 (+895 last 28d, +294 last 7d)
+  Stars     ⭐ 39,534 (+916 last 28d, +315 last 7d)
   Activity  🟢 Dec 2026
   Release   📦 Dec 2026
   License   Apache-2.0
@@ -5383,7 +5383,7 @@ High-performance LLM serving framework powering 400K+ GPUs with best-in-class st
 
 </details>
 
-<details><summary>🟢 <b>5</b> <b><a href="https://github.com/mudler/LocalAI">LocalAI</a></b> <code>⭐ 50.7K</code> <code>↗️ +457</code> <code>MIT</code> Self-hosted OpenAI-compatible local inference server</summary>
+<details><summary>🟢 <b>5</b> <b><a href="https://github.com/mudler/LocalAI">LocalAI</a></b> <code>⭐ 50.7K</code> <code>↗️ +461</code> <code>MIT</code> Self-hosted OpenAI-compatible local inference server</summary>
 
 <br>
 
@@ -5391,7 +5391,7 @@ Self-hosted, OpenAI-compatible local inference server that runs LLMs, vision, an
 
 ```
   Score     78/100
-  Stars     ⭐ 50,735 (+457 last 28d, +107 last 7d)
+  Stars     ⭐ 50,739 (+461 last 28d, +111 last 7d)
   Activity  🟢 Dec 2026
   Release   📦 Dec 2026
   License   MIT
@@ -5400,7 +5400,7 @@ Self-hosted, OpenAI-compatible local inference server that runs LLMs, vision, an
 
 </details>
 
-<details><summary>🟢 <b>6</b> <b><a href="https://github.com/exo-explore/exo">exo</a></b> <code>⭐ 48.7K</code> <code>↗️ +451</code> <code>Apache-2.0</code> Distributed LLM inference across everyday devices</summary>
+<details><summary>🟢 <b>6</b> <b><a href="https://github.com/exo-explore/exo">exo</a></b> <code>⭐ 48.7K</code> <code>↗️ +455</code> <code>Apache-2.0</code> Distributed LLM inference across everyday devices</summary>
 
 <br>
 
@@ -5408,7 +5408,7 @@ Runs frontier LLMs by pooling everyday devices such as Macs and GPUs into one cl
 
 ```
   Score     78/100
-  Stars     ⭐ 48,719 (+451 last 28d, +65 last 7d)
+  Stars     ⭐ 48,723 (+455 last 28d, +69 last 7d)
   Activity  🟢 Nov 2026
   Release   📦 Apr 2026
   License   Apache-2.0
@@ -5416,7 +5416,24 @@ Runs frontier LLMs by pooling everyday devices such as Macs and GPUs into one cl
 
 </details>
 
-<details><summary>🟢 <b>7</b> <b><a href="https://github.com/llm-d/llm-d">llm-d</a></b> <code>⭐ 5.4K</code> <code>↗️ +224</code> <code>Apache-2.0</code> Kubernetes-native distributed LLM inference</summary>
+<details><summary>🟢 <b>7</b> <b><a href="https://github.com/ml-explore/mlx-lm">MLX LM</a></b> <code>⭐ 7.9K</code> <code>↗️ +277</code> <code>MIT</code> LLM inference and tuning on Apple silicon</summary>
+
+<br>
+
+Runs and fine-tunes language models on Apple silicon via MLX, with quantization and unified-memory execution across the Mac line.
+
+```
+  Score     77/100
+  Stars     ⭐ 7,879 (+277 last 28d, +78 last 7d)
+  Activity  🟢 Dec 2026
+  Release   📦 Oct 2026
+  License   MIT
+  Tags      llms · inference · quantization
+```
+
+</details>
+
+<details><summary>🟢 <b>8</b> <b><a href="https://github.com/llm-d/llm-d">llm-d</a></b> <code>⭐ 5.4K</code> <code>↗️ +224</code> <code>Apache-2.0</code> Kubernetes-native distributed LLM inference</summary>
 
 <br>
 
@@ -5433,24 +5450,23 @@ Kubernetes-native distributed inference stack with prefix-cache-aware routing an
 
 </details>
 
-<details><summary>🟢 <b>8</b> <b><a href="https://github.com/ml-explore/mlx-lm">MLX LM</a></b> <code>⭐ 7.9K</code> <code>↗️ +271</code> <code>MIT</code> LLM inference and tuning on Apple silicon</summary>
+<details><summary>🟢 <b>9</b> <b><a href="https://github.com/mlc-ai/mlc-llm">MLC LLM</a></b> <code>⭐ 23.5K</code> <code>↗️ +200</code> <code>Apache-2.0</code> Universal LLM deployment engine built on ML compilation</summary>
 
 <br>
 
-Runs and fine-tunes language models on Apple silicon via MLX, with quantization and unified-memory execution across the Mac line.
+Machine learning compiler and high-performance deployment engine that runs LLMs natively on NVIDIA, AMD, Apple, and Intel GPUs as well as phones and browsers.
 
 ```
   Score     76/100
-  Stars     ⭐ 7,873 (+271 last 28d, +72 last 7d)
-  Activity  🟢 Dec 2026
-  Release   📦 Oct 2026
-  License   MIT
-  Tags      llms · inference · quantization
+  Stars     ⭐ 23,517 (+200 last 28d, +74 last 7d)
+  Activity  🟢 Nov 2026
+  License   Apache-2.0
+  Tags      language-model
 ```
 
 </details>
 
-<details><summary>🟢 <b>9</b> <b><a href="https://github.com/LMCache/LMCache">LMCache</a></b> <code>⭐ 12.6K</code> <code>↗️ +270</code> <code>Apache-2.0</code> KV cache layer for faster LLM serving</summary>
+<details><summary>🟢 <b>10</b> <b><a href="https://github.com/LMCache/LMCache">LMCache</a></b> <code>⭐ 12.6K</code> <code>↗️ +271</code> <code>Apache-2.0</code> KV cache layer for faster LLM serving</summary>
 
 <br>
 
@@ -5458,7 +5474,7 @@ KV cache layer that shares and offloads attention caches across GPU, CPU, and st
 
 ```
   Score     76/100
-  Stars     ⭐ 12,588 (+270 last 28d, +60 last 7d)
+  Stars     ⭐ 12,589 (+271 last 28d, +61 last 7d)
   Activity  🟢 Dec 2026
   Release   📦 Dec 2026
   License   Apache-2.0
@@ -5467,23 +5483,7 @@ KV cache layer that shares and offloads attention caches across GPU, CPU, and st
 
 </details>
 
-<details><summary>🟢 <b>10</b> <b><a href="https://github.com/mlc-ai/mlc-llm">MLC LLM</a></b> <code>⭐ 23.5K</code> <code>↗️ +192</code> <code>Apache-2.0</code> Universal LLM deployment engine built on ML compilation</summary>
-
-<br>
-
-Machine learning compiler and high-performance deployment engine that runs LLMs natively on NVIDIA, AMD, Apple, and Intel GPUs as well as phones and browsers.
-
-```
-  Score     75/100
-  Stars     ⭐ 23,509 (+192 last 28d, +66 last 7d)
-  Activity  🟢 Nov 2026
-  License   Apache-2.0
-  Tags      language-model
-```
-
-</details>
-
-<details><summary>🟢 <b>11</b> <b><a href="https://github.com/kvcache-ai/ktransformers">KTransformers</a></b> <code>⭐ 19.7K</code> <code>↗️ +79</code> <code>Apache-2.0</code> Heterogeneous GPU/CPU inference for MoE models</summary>
+<details><summary>🟢 <b>11</b> <b><a href="https://github.com/kvcache-ai/ktransformers">KTransformers</a></b> <code>⭐ 19.7K</code> <code>↗️ +81</code> <code>Apache-2.0</code> Heterogeneous GPU/CPU inference for MoE models</summary>
 
 <br>
 
@@ -5491,7 +5491,7 @@ Heterogeneous inference framework that places experts across GPU and CPU, runnin
 
 ```
   Score     74/100
-  Stars     ⭐ 19,738 (+79 last 28d, +26 last 7d)
+  Stars     ⭐ 19,740 (+81 last 28d, +28 last 7d)
   Activity  🟢 Dec 2026
   Release   📦 Oct 2026
   License   Apache-2.0
@@ -5500,7 +5500,7 @@ Heterogeneous inference framework that places experts across GPU and CPU, runnin
 
 </details>
 
-<details><summary>🟢 <b>12</b> <b><a href="https://github.com/mozilla-ai/llamafile">llamafile</a></b> <code>⭐ 26.8K</code> <code>↗️ +211</code> <code>Other</code> Run LLMs from a single portable executable</summary>
+<details><summary>🟢 <b>12</b> <b><a href="https://github.com/mozilla-ai/llamafile">llamafile</a></b> <code>⭐ 26.8K</code> <code>↗️ +213</code> <code>Other</code> Run LLMs from a single portable executable</summary>
 
 <br>
 
@@ -5508,7 +5508,7 @@ Distributes and runs LLMs as a single portable executable by combining llama.cpp
 
 ```
   Score     72/100
-  Stars     ⭐ 26,803 (+211 last 28d, +48 last 7d)
+  Stars     ⭐ 26,805 (+213 last 28d, +50 last 7d)
   Activity  🟢 Dec 2026
   Release   📦 Dec 2026
   License   Other
@@ -5517,7 +5517,7 @@ Distributes and runs LLMs as a single portable executable by combining llama.cpp
 
 </details>
 
-<details><summary>🟢 <b>13</b> <b><a href="https://github.com/InternLM/lmdeploy">LMDeploy</a></b> <code>⭐ 8.2K</code> <code>↗️ +33</code> <code>Apache-2.0</code> Compress, deploy, and serve LLMs and vision models</summary>
+<details><summary>🟢 <b>13</b> <b><a href="https://github.com/InternLM/lmdeploy">LMDeploy</a></b> <code>⭐ 8.2K</code> <code>↗️ +34</code> <code>Apache-2.0</code> Compress, deploy, and serve LLMs and vision models</summary>
 
 <br>
 
@@ -5525,7 +5525,7 @@ Toolkit for compressing, deploying, and serving large language and vision-langua
 
 ```
   Score     71/100
-  Stars     ⭐ 8,169 (+33 last 28d, +6 last 7d)
+  Stars     ⭐ 8,170 (+34 last 28d, +7 last 7d)
   Activity  🟢 Dec 2026
   Release   📦 Sep 2026
   License   Apache-2.0
@@ -5585,7 +5585,7 @@ Lightweight LLM inference and serving framework with continuous batching, tensor
 
 </details>
 
-<details><summary>🟡 <b>17</b> <b><a href="https://github.com/microsoft/BitNet">BitNet</a></b> <code>⭐ 42.7K</code> <code>↗️ +1220</code> <code>MIT</code> Official inference framework for 1-bit LLMs</summary>
+<details><summary>🟡 <b>17</b> <b><a href="https://github.com/microsoft/BitNet">BitNet</a></b> <code>⭐ 42.7K</code> <code>↗️ +1222</code> <code>MIT</code> Official inference framework for 1-bit LLMs</summary>
 
 <br>
 
@@ -5593,7 +5593,7 @@ Official inference framework for 1-bit LLMs (bitnet.cpp) with optimized CPU and 
 
 ```
   Score     66/100
-  Stars     ⭐ 42,734 (+1220 last 28d, +176 last 7d)
+  Stars     ⭐ 42,736 (+1222 last 28d, +178 last 7d)
   Activity  🟡 Jul 2026
   License   MIT
 ```
@@ -6067,7 +6067,7 @@ Nature paper introducing TabPFN v2, a tabular foundation model that matches stro
 
 *Complementary awesome lists covering adjacent ML / AI topics.*
 
-<details><summary>🟢 🥇 <b><a href="https://github.com/josephmisiti/awesome-machine-learning">awesome-machine-learning</a></b> <code>⭐ 75.0K</code> <code>↗️ +192</code> <code>Other</code> ML frameworks and libraries organized by language</summary>
+<details><summary>🟢 🥇 <b><a href="https://github.com/josephmisiti/awesome-machine-learning">awesome-machine-learning</a></b> <code>⭐ 75.0K</code> <code>↗️ +194</code> <code>Other</code> ML frameworks and libraries organized by language</summary>
 
 <br>
 
@@ -6075,7 +6075,7 @@ Curated list of ML frameworks, libraries, and software organized by language.
 
 ```
   Score     75/100
-  Stars     ⭐ 74,978 (+192 last 28d, +36 last 7d)
+  Stars     ⭐ 74,980 (+194 last 28d, +38 last 7d)
   Activity  🟢 Dec 2026
   License   Other
   Tags      awesome · curated-list
@@ -6083,7 +6083,7 @@ Curated list of ML frameworks, libraries, and software organized by language.
 
 </details>
 
-<details><summary>🟢 🥈 <b><a href="https://github.com/EthicalML/awesome-production-machine-learning">awesome-production-machine-learning</a></b> <code>⭐ 21.1K</code> <code>↗️ +56</code> <code>MIT</code> Tools for deploying and scaling ML in production</summary>
+<details><summary>🟢 🥈 <b><a href="https://github.com/EthicalML/awesome-production-machine-learning">awesome-production-machine-learning</a></b> <code>⭐ 21.1K</code> <code>↗️ +59</code> <code>MIT</code> Tools for deploying and scaling ML in production</summary>
 
 <br>
 
@@ -6091,7 +6091,7 @@ Curated list of tools for deploying, monitoring, and scaling ML in production.
 
 ```
   Score     74/100
-  Stars     ⭐ 21,140 (+56 last 28d, +12 last 7d)
+  Stars     ⭐ 21,143 (+59 last 28d, +15 last 7d)
   Activity  🟢 Dec 2026
   Release   📦 Dec 2026
   License   MIT
@@ -6148,7 +6148,7 @@ Curated list of MLOps tools organised by pipeline stage.
 
 </details>
 
-<details><summary>🟡 <b>6</b> <b><a href="https://github.com/lukasmasuch/best-of-ml-python">best-of-ml-python</a></b> <code>⭐ 23.9K</code> <code>↗️ +30</code> <code>CC-BY-SA-4.0</code> Python ML libraries ranked by project quality</summary>
+<details><summary>🟡 <b>6</b> <b><a href="https://github.com/lukasmasuch/best-of-ml-python">best-of-ml-python</a></b> <code>⭐ 23.9K</code> <code>↗️ +32</code> <code>CC-BY-SA-4.0</code> Python ML libraries ranked by project quality</summary>
 
 <br>
 
@@ -6156,7 +6156,7 @@ Ranked list of Python ML libraries scored on project quality across dozens of ca
 
 ```
   Score     60/100
-  Stars     ⭐ 23,889 (+30 last 28d, +4 last 7d)
+  Stars     ⭐ 23,891 (+32 last 28d, +6 last 7d)
   Activity  🟡 Oct 2026
   Release   📦 Nov 2025
   License   CC-BY-SA-4.0
@@ -6175,7 +6175,7 @@ Ranked list of Python ML libraries scored on project quality across dozens of ca
 
 ```
   Score     60/100
-  Stars     ⭐ 27,544 (n/a)
+  Stars     ⭐ 27,543 (n/a)
   Activity  🔴 Jul 2025 - unmaintained 12+ months
   License   CC0-1.0
   Tags      large-language-models · nlp · awesome · curated-list
@@ -6191,7 +6191,7 @@ Ranked list of Python ML libraries scored on project quality across dozens of ca
 
 ```
   Score     52/100
-  Stars     ⭐ 29,266 (n/a)
+  Stars     ⭐ 29,269 (n/a)
   Activity  🔴 May 2025 - unmaintained 12+ months
   License   -
   Tags      neural-network · awesome
