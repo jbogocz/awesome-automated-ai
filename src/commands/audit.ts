@@ -7,7 +7,14 @@ import { fetchRepoMetadataBatch, type RepoMetadata } from "../github/repo-metada
 import { fetchStarHistory, starsGivenBetween } from "../github/star-history.ts";
 import { findLatest, loadLatest } from "../store/latest.ts";
 import { type DataPaths, defaultDataPaths } from "../store/paths.ts";
-import { loadSnapshots, seriesById, starsNDaysAgo } from "../store/snapshots.ts";
+import {
+  lastStarReset,
+  loadSnapshots,
+  rawSeriesById,
+  type StarPoint,
+  seriesById,
+  starsNDaysAgo,
+} from "../store/snapshots.ts";
 import { logger } from "../utils/logger.ts";
 import { yearsCitedIn } from "../validation/projects-yaml.ts";
 
@@ -25,7 +32,15 @@ import { yearsCitedIn } from "../validation/projects-yaml.ts";
  */
 
 export interface AuditFinding {
-  kind: "renamed" | "archived" | "stale-note" | "unreachable" | "unfetchable" | "available-again" | "star-history";
+  kind:
+    | "renamed"
+    | "archived"
+    | "stale-note"
+    | "unreachable"
+    | "unfetchable"
+    | "available-again"
+    | "star-history"
+    | "star-reset";
   entry: string;
   detail: string;
 }
@@ -117,6 +132,28 @@ export function starHistoryFinding(
   };
 }
 
+/**
+ * A repo whose stars GitHub removed (src/store/snapshots.ts, lastStarReset)
+ * shows a count that says nothing about its adoption: ONNX Runtime came back
+ * from private with 6. Until the note tells the reader, the drift issue asks.
+ */
+export function starResetFinding(
+  where: string,
+  repo: string,
+  note: string | undefined,
+  series: StarPoint[],
+): AuditFinding | null {
+  const reset = lastStarReset(series);
+  if (!reset || /\bstars?\b/i.test(note ?? "")) return null;
+  return {
+    kind: "star-reset",
+    entry: where,
+    detail:
+      `${repo} fell from ${reset.before.stars} stars (${reset.before.date}) to ${reset.after.stars} (${reset.after.date}): ` +
+      "GitHub drops a repo's stars when it goes private; say so in the note",
+  };
+}
+
 /** Notes asserting a year, which the unattended regeneration cannot keep true. */
 export function noteCitesYear(note: string | undefined): string | null {
   return yearsCitedIn(note)[0] ?? null;
@@ -202,6 +239,7 @@ export async function runAuditCommand(opts: AuditOptions): Promise<AuditFinding[
   }
 
   const latest = loadLatest(opts.paths.latestPath);
+  const rawSeries = rawSeriesById(loadSnapshots(opts.paths.snapshotsDir));
   for (const { category, entry } of repoEntries) {
     const repo = entry.repo;
     if (!repo) continue;
@@ -223,6 +261,10 @@ export async function runAuditCommand(opts: AuditOptions): Promise<AuditFinding[
 
     const meta = metadata.get(repo);
     if (meta) findings.push(...metadataFindings(where, repo, entry, meta));
+
+    const id = findLatest(latest, repo)?.id;
+    const reset = id === undefined ? null : starResetFinding(where, repo, entry.note, rawSeries.get(id) ?? []);
+    if (reset) findings.push(reset);
 
     // The declaration must not outlive the outage: left in place it would
     // silence the next real one, and its note would go on telling readers
@@ -322,6 +364,7 @@ export function renderAuditReport(findings: AuditFinding[]): string {
     archived: "Archived upstream",
     "stale-note": "Note asserts a hard-coded year",
     "star-history": "Our star counts disagree with GitHub's star history",
+    "star-reset": "Stars restarted from zero upstream",
   };
 
   const lines: string[] = [];

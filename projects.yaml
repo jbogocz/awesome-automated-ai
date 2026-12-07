@@ -666,7 +666,7 @@ categories:
     tagline: Persistent compressed memory across coding-agent sessions
     tags: [agent-memory, claude-code, context, ai-agents, plugin, developer-tools]
   - name: Hindsight
-    repo: vectorize-io/hindsight
+    repo: hindsightai/hindsight
     description: Agent memory engine built for learning rather than plain recall - backed by a published paper and SDKs for Python and TypeScript, positioning itself as the post-RAG approach to agent memory.
     tagline: Agent memory that learns, not just remembers
     tags: [agent-memory, ai-memory, learning, python, typescript, agents]
@@ -1613,8 +1613,7 @@ categories:
     description: Cross-platform inference accelerator supporting PyTorch, TensorFlow, scikit-learn, and XGBoost via the ONNX format (Microsoft).
     tagline: Cross-platform inference accelerator via ONNX format
     tags: [ai-framework, deep-learning, hardware-acceleration, machine-learning, neural-networks, onnx, pytorch, scikit-learn, tensorflow]
-    note: Microsoft made the repository private during a security review; figures are its last public measurement, and the onnxruntime packages on PyPI and NuGet still install.
-    unavailableRecheck: "2026-12-28"
+    note: GitHub dropped its stars when Microsoft briefly made the repository private during a security review, so the star count restarted from zero and says nothing about adoption.
   - name: Triton Inference Server
     repo: triton-inference-server/server
     description: Multi-framework inference serving for TensorRT, PyTorch, ONNX, and custom backends (NVIDIA).

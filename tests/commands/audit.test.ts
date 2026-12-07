@@ -4,6 +4,7 @@ import {
   metadataFindings,
   renderAuditReport,
   starHistoryFinding,
+  starResetFinding,
   UNFETCHABLE_DAYS,
   unfetchableDetail,
 } from "../../src/commands/audit.ts";
@@ -134,6 +135,29 @@ describe("metadataFindings", () => {
   // A note explains the project's state, not its slug, so it never silences a rename.
   it("reports a rename even when the entry carries a note", () => {
     expect(kinds({ note: "Archived." }, meta({ nameWithOwner: "o/new", archived: true }))).toEqual(["renamed"]);
+  });
+});
+
+describe("starResetFinding", () => {
+  const reset = [
+    { date: "2026-11-16", stars: 22324 },
+    { date: "2026-12-07", stars: 6 },
+  ];
+
+  // The card shows 6 stars for one of the most used inference runtimes;
+  // without a note the reader takes that for its adoption.
+  it("asks for a note when the stars restarted and the entry does not say so", () => {
+    expect(starResetFinding("Cat / Tool", "o/r", undefined, reset)?.detail).toBe(
+      "o/r fell from 22324 stars (2026-11-16) to 6 (2026-12-07): GitHub drops a repo's stars when it goes private; say so in the note",
+    );
+  });
+
+  it("asks nothing once the note mentions the stars", () => {
+    expect(starResetFinding("Cat / Tool", "o/r", "GitHub dropped its stars when it went private.", reset)).toBeNull();
+  });
+
+  it("asks nothing of a series without a reset", () => {
+    expect(starResetFinding("Cat / Tool", "o/r", undefined, [{ date: "2026-12-07", stars: 6 }])).toBeNull();
   });
 });
 

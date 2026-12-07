@@ -1703,7 +1703,7 @@ Persistent memory plugin for coding agents - captures what the agent does in a s
 
 </details>
 
-<details><summary>🟢 🥈 <b><a href="https://github.com/vectorize-io/hindsight">Hindsight</a></b> <code>⭐ 65.3K</code> <code>↗️ +5260</code> <code>MIT</code> Agent memory that learns, not just remembers</summary>
+<details><summary>🟢 🥈 <b><a href="https://github.com/hindsightai/hindsight">Hindsight</a></b> <code>⭐ 65.3K</code> <code>↗️ +5260</code> <code>MIT</code> Agent memory that learns, not just remembers</summary>
 
 <br>
 
@@ -2313,7 +2313,7 @@ Microsoft Research prototype for a human-centered web agent with co-planning, ac
 
 </details>
 
-<details><summary>🟢 <b>38</b> <b><a href="https://github.com/microsoft/agent-framework">Microsoft Agent Framework</a></b> <code>⭐ 202</code> <code>↘️ -14404</code> <code>MIT</code> Unified Semantic Kernel plus AutoGen successor</summary>
+<details><summary>🟢 <b>38</b> <b><a href="https://github.com/microsoft/agent-framework">Microsoft Agent Framework</a></b> <code>⭐ 202</code> <code>MIT</code> Unified Semantic Kernel plus AutoGen successor</summary>
 
 <br>
 
@@ -2321,7 +2321,7 @@ Unified 1.0 SDK (April 2026) that merges Semantic Kernel and AutoGen into a sing
 
 ```
   Score     44/100
-  Stars     ⭐ 202 (-14404 last 28d, +199 last 7d)
+  Stars     ⭐ 202 (+199 last 7d)
   Activity  🟢 Dec 2026
   Release   📦 Nov 2026
   License   MIT
@@ -5291,15 +5291,15 @@ On-device AI inference for mobile, embedded, and edge platforms with a 50KB base
 
 </details>
 
-<details><summary>🟢 <b>10</b> <b><a href="https://github.com/microsoft/onnxruntime">ONNX Runtime</a></b> <code>⭐ 6</code> <code>↘️ -22264</code> <code>MIT</code> Cross-platform inference accelerator via ONNX format</summary>
+<details><summary>🟢 <b>10</b> <b><a href="https://github.com/microsoft/onnxruntime">ONNX Runtime</a></b> <code>⭐ 6</code> <code>MIT</code> Cross-platform inference accelerator via ONNX format</summary>
 
 <br>
 
-Cross-platform inference accelerator supporting PyTorch, TensorFlow, scikit-learn, and XGBoost via the ONNX format (Microsoft). **Microsoft made the repository private during a security review; figures are its last public measurement, and the onnxruntime packages on PyPI and NuGet still install.**
+Cross-platform inference accelerator supporting PyTorch, TensorFlow, scikit-learn, and XGBoost via the ONNX format (Microsoft). **GitHub dropped its stars when Microsoft briefly made the repository private during a security review, so the star count restarted from zero and says nothing about adoption.**
 
 ```
   Score     31/100
-  Stars     ⭐ 6 (-22264 last 28d)
+  Stars     ⭐ 6 (n/a)
   Activity  🟢 Dec 2026
   Release   📦 Nov 2026
   License   MIT

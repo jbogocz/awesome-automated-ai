@@ -5,9 +5,11 @@ import { afterAll, describe, expect, it } from "vitest";
 import { appendDecision, loadDecisions } from "../../src/store/decisions.ts";
 import { findLatest, type LatestRepo, lastRunDate } from "../../src/store/latest.ts";
 import {
+  lastStarReset,
   loadSnapshots,
   mergeSnapshots,
   previousStars,
+  rawSeriesById,
   type StarSnapshot,
   seriesById,
   seriesSince,
@@ -60,6 +62,33 @@ describe("seriesById", () => {
       { date: "2026-10-19", stars: 90 },
       { date: "2026-10-26", stars: 100 },
     ]);
+  });
+});
+
+// ONNX Runtime went private in November 2026 and came back with 6 stars
+// where it had 22,324: GitHub drops a repo's stars when it goes private. The
+// 30-day trend then read -22,264, which no one unstarring could produce.
+describe("star resets", () => {
+  const onnx = [row("2026-11-09", 22270), row("2026-11-16", 22324), row("2026-12-07", 6), row("2026-12-14", 25)];
+
+  it("finds the drop GitHub causes when a repo goes private", () => {
+    expect(lastStarReset(rawSeriesById(onnx).get(1) ?? [])).toEqual({
+      before: { date: "2026-11-16", stars: 22324 },
+      after: { date: "2026-12-07", stars: 6 },
+    });
+  });
+
+  it("starts the series at the reset, so no trend window spans it", () => {
+    expect(seriesById(onnx).get(1)).toEqual([
+      { date: "2026-12-07", stars: 6 },
+      { date: "2026-12-14", stars: 25 },
+    ]);
+  });
+
+  it("keeps the whole series when the repo was only losing stars", () => {
+    const series = [row("2026-11-02", 1000), row("2026-11-09", 900), row("2026-11-16", 800), row("2026-11-23", 700)];
+    expect(lastStarReset(rawSeriesById(series).get(1) ?? [])).toBeNull();
+    expect(seriesById(series).get(1)).toHaveLength(4);
   });
 });
 

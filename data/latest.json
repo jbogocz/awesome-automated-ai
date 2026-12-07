@@ -2733,6 +2733,26 @@
     "lastStableTag": "2026-10-10T02:57:55Z",
     "commits90d": 13
   },
+  "hindsightai/hindsight": {
+    "date": "2026-12-07",
+    "id": 1086419061,
+    "stars": 65345,
+    "score": 90,
+    "archived": false,
+    "pushed": "2026-12-07T09:42:23Z",
+    "license": "MIT",
+    "topics": [
+      "agentic-ai",
+      "memory",
+      "agents",
+      "ai-memory"
+    ],
+    "lastRelease": "2026-12-02T14:51:08Z",
+    "lastCommit": "2026-12-06T15:32:21Z",
+    "lastTag": "2026-12-02T15:30:40+01:00",
+    "lastStableTag": "2026-12-02T15:30:40+01:00",
+    "commits90d": 1568
+  },
   "hiyouga/LlamaFactory": {
     "date": "2026-12-07",
     "id": 646410686,
@@ -7429,26 +7449,6 @@
     "lastTag": "2025-09-07T17:19:01Z",
     "lastStableTag": "2025-09-07T17:19:01Z",
     "commits90d": 7
-  },
-  "vectorize-io/hindsight": {
-    "date": "2026-12-07",
-    "id": 1086419061,
-    "stars": 65345,
-    "score": 90,
-    "archived": false,
-    "pushed": "2026-12-07T09:42:23Z",
-    "license": "MIT",
-    "topics": [
-      "agentic-ai",
-      "memory",
-      "agents",
-      "ai-memory"
-    ],
-    "lastRelease": "2026-12-02T14:51:08Z",
-    "lastCommit": "2026-12-06T15:32:21Z",
-    "lastTag": "2026-12-02T15:30:40+01:00",
-    "lastStableTag": "2026-12-02T15:30:40+01:00",
-    "commits90d": 1568
   },
   "vercel/ai": {
     "date": "2026-12-07",

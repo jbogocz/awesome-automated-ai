@@ -60,8 +60,45 @@ export function writeSnapshots(dir: string, rows: StarSnapshot[], years: Iterabl
   }
 }
 
-/** Ascending star series per repository id. Zero counts are dropped: a 0 is a failed read, never a measurement. */
+/**
+ * A drop to under half of the previous measurement, from at least
+ * STAR_RESET_FLOOR stars, is a reset, not people unstarring: GitHub removes a
+ * repo's stars when it goes private, and the repo comes back counting from
+ * zero (Microsoft Agent Framework 14,709 -> 3, ONNX Runtime 22,324 -> 6, both
+ * in November 2026). The steepest real weekly decline on record is 4%.
+ */
+const STAR_RESET_RATIO = 0.5;
+const STAR_RESET_FLOOR = 100;
+
+/** The newest reset in an ascending series: the last point before it and the first after. */
+export function lastStarReset(series: StarPoint[]): { before: StarPoint; after: StarPoint } | null {
+  for (let i = series.length - 1; i > 0; i--) {
+    const before = series[i - 1];
+    const after = series[i];
+    if (before && after && before.stars >= STAR_RESET_FLOOR && after.stars < before.stars * STAR_RESET_RATIO) {
+      return { before, after };
+    }
+  }
+  return null;
+}
+
+/**
+ * Star series per repository id, each starting at its newest reset. Points
+ * before a reset counted stars GitHub has since removed, so a trend window
+ * spanning it would publish the removal as tens of thousands of stars lost.
+ * The sparkline restarts there too, for the same reason.
+ */
 export function seriesById(rows: StarSnapshot[]): Map<number, StarPoint[]> {
+  const out = rawSeriesById(rows);
+  for (const [id, series] of out) {
+    const reset = lastStarReset(series);
+    if (reset) out.set(id, series.slice(series.indexOf(reset.after)));
+  }
+  return out;
+}
+
+/** Ascending star series per repository id, resets included. Zero counts are dropped: a 0 is a failed read, never a measurement. */
+export function rawSeriesById(rows: StarSnapshot[]): Map<number, StarPoint[]> {
   const out = new Map<number, StarPoint[]>();
   for (const r of rows) {
     if (r.stars <= 0) continue;
