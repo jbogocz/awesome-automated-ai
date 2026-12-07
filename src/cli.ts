@@ -3,10 +3,12 @@ import { parseArgs } from "node:util";
 import { defaultAuditOptions, renderAuditReport, runAuditCommand } from "./commands/audit.ts";
 import { defaultCheckLinksOptions, runCheckLinksCommand } from "./commands/check-links.ts";
 import { runDiscoverCommand } from "./commands/discover.ts";
+import { runFollowTransfersCommand } from "./commands/follow-transfers.ts";
 import { runGenerateCommand } from "./commands/generate.ts";
 import { runReclassifyCommand } from "./commands/reclassify.ts";
 import { runRefreshTagsCommand } from "./commands/refresh-tags.ts";
 import { runValidateCommand } from "./commands/validate.ts";
+import { defaultDataPaths } from "./store/paths.ts";
 import { logger } from "./utils/logger.ts";
 import { emitReport } from "./utils/report.ts";
 
@@ -18,7 +20,7 @@ const README_MD = resolve(ROOT, "README.md");
 const RECLASSIFY_REPORT = resolve(ROOT, "data/reclassify-report.md");
 
 const USAGE =
-  "Usage: node src/cli.ts <discover|generate|refresh-tags|reclassify|validate|check-links|audit> [--dry-run] [--limit=N] [--report=FILE] [--outages=FILE] [--no-fetch] [--strict] [--verbose]";
+  "Usage: node src/cli.ts <discover|follow-transfers|generate|refresh-tags|reclassify|validate|check-links|audit> [--dry-run] [--limit=N] [--report=FILE] [--outages=FILE] [--no-fetch] [--strict] [--verbose]";
 
 function usage(): never {
   logger.error(USAGE);
@@ -97,6 +99,10 @@ async function main() {
       }
       case "discover": {
         await runDiscoverCommand({ projectsYamlPath: PROJECTS_YAML, dryRun });
+        break;
+      }
+      case "follow-transfers": {
+        await runFollowTransfersCommand({ projectsYamlPath: PROJECTS_YAML, latestPath: defaultDataPaths().latestPath });
         break;
       }
       case "generate": {

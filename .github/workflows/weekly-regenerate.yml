@@ -47,6 +47,14 @@ jobs:
       # src/github/client.ts reads GH_TOKEN and sends it to api.github.com. A
       # contents:read token reads public repositories just as well as a
       # write token did; the write scope never reached other owners' repos.
+      # Before generate, so the README, the dashboard and the measurement all
+      # carry the canonical slug. It changes only `repo:` lines, the one edit
+      # publish accepts in projects.yaml (see src/commands/follow-transfers.ts).
+      - name: Follow upstream renames and transfers
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: pnpm run follow-transfers
+
       - name: Regenerate README with fresh API data
         env:
           GH_TOKEN: ${{ github.token }}
@@ -70,13 +78,14 @@ jobs:
             data/latest.json
             data/snapshots/
             package.json
+            projects.yaml
           if-no-files-found: error
           # Long enough to recover by hand if the push is refused (see publish).
           retention-days: 14
 
       # Everything below reports; nothing below can block the publish. The
-      # regeneration refreshes metadata but never adds, retires or re-slugs an
-      # entry, so drift accumulated silently until someone went looking.
+      # regeneration refreshes metadata and follows renames, but never adds or
+      # retires an entry, so drift accumulated silently until someone went looking.
       # DRIFT_REPORT makes each reporter append its findings to the file itself.
       # Shell redirection is not usable here: `pnpm run <script>` writes its own
       # lockfile-verification summary to stdout whenever that check is stale, so
@@ -190,6 +199,7 @@ jobs:
       - name: Commit and push changes
         id: commit
         env:
+          GH_TOKEN: ${{ github.token }}
           BOT_EMAIL: 41898282+github-actions[bot]@users.noreply.github.com
           BOT_NAME: github-actions[bot]
           STAGED: ${{ runner.temp }}/regenerated
@@ -229,6 +239,33 @@ jobs:
             exit 1
           fi
           cp "$OUTAGES" data/link-outages.json
+          # projects.yaml is curated content, so it is not copied whole: only
+          # `repo:` lines may differ, line for line, and each move must be one
+          # GitHub itself reports - the old slug redirecting to the new one.
+          # Anything else stops the run instead of reaching the README.
+          SLUG='[A-Za-z0-9_.-]+/[A-Za-z0-9_.-]+'
+          if [ "$(wc -l < "$STAGED/projects.yaml")" != "$(wc -l < projects.yaml)" ]; then
+            echo "::error::regenerated projects.yaml adds or removes lines"
+            exit 1
+          fi
+          while IFS=$'\t' read -r old new; do
+            if ! [[ "$old" =~ ^\ +repo:\ ($SLUG)$ ]]; then
+              echo "::error::regenerated projects.yaml changes a line other than repo:"
+              exit 1
+            fi
+            from="${BASH_REMATCH[1]}"
+            if ! [[ "$new" =~ ^\ +repo:\ ($SLUG)$ ]]; then
+              echo "::error::regenerated projects.yaml changes a line other than repo:"
+              exit 1
+            fi
+            to="${BASH_REMATCH[1]}"
+            if [ "$(gh api "repos/$from" --jq .full_name)" != "$to" ]; then
+              echo "::error::GitHub does not serve $from as $to; refusing the projects.yaml change"
+              exit 1
+            fi
+            echo "following $from -> $to"
+          done < <(paste -d '\t' projects.yaml "$STAGED/projects.yaml" | awk -F'\t' 'NF != 2 || $1 != $2')
+          cp "$STAGED/projects.yaml" projects.yaml
           VERSION=$(jq -r '.version' "$STAGED/package.json")
           # [[ =~ ]] anchors to the whole string; grep would pass a value whose
           # first line matches.
@@ -242,7 +279,7 @@ jobs:
           git config user.name "$BOT_NAME"
           git config user.email "$BOT_EMAIL"
           # shellcheck disable=SC2086 # word splitting over FILES is intended
-          git add -- $FILES data/snapshots data/link-outages.json
+          git add -- $FILES projects.yaml data/snapshots data/link-outages.json
           # Not a "nothing to do" case: a successful run always records a new
           # measurement per listed project, so an empty diff means the
           # regeneration produced nothing and must not be reported as success.
@@ -311,7 +348,7 @@ jobs:
           # audit rendered them itself, the link-rot section landed below a
           # footer that credited `pnpm run audit` with it.
           {
-            printf 'The weekly regeneration refreshes metadata but never adds, retires or re-slugs an entry, and never edits a link.\nThese need a curation decision:\n\n'
+            printf 'The weekly regeneration refreshes metadata and follows renames, but never adds or retires an entry, and never edits a link.\nThese need a curation decision:\n\n'
             cat "$REPORT"
             printf '<sub>Filed by [the weekly run](%s) from `pnpm run audit` and `pnpm run check-links`. Closing this issue is safe; the next run reopens it if the drift remains.</sub>\n' "$RUN_URL"
           } > "$BODY"

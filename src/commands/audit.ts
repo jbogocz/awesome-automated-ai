@@ -21,8 +21,9 @@ import { yearsCitedIn } from "../validation/projects-yaml.ts";
 /**
  * Reports catalog drift the weekly regeneration cannot fix by itself.
  *
- * `generate` refreshes metadata; it never adds, retires or re-slugs an entry.
- * So eighteen consecutive green runs sailed past nine upstream renames, three
+ * The weekly run refreshes metadata and follows renames (follow-transfers),
+ * but never adds or retires an entry. Before this audit, eighteen consecutive
+ * green runs sailed past nine upstream renames, three
  * wound-down projects, twenty-three dead entries with no successor note and a
  * 404 in the footer — none of which any job was looking for. This looks for
  * what still needs a person, and writes a report the workflow turns into one

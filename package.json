@@ -13,6 +13,7 @@
     "test:watch": "vitest",
     "typecheck": "tsc && tsc -p tests",
     "discover": "node src/cli.ts discover",
+    "follow-transfers": "node src/cli.ts follow-transfers",
     "generate": "node src/cli.ts generate",
     "refresh-tags": "node src/cli.ts refresh-tags",
     "reclassify": "node src/cli.ts reclassify",
