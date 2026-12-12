@@ -1103,6 +1103,14 @@ categories:
 - name: Automated Monitoring and Observability
   description: Automated drift detection, performance monitoring, and quality observability for models deployed in production.
   entries:
+  - name: NeoMundi
+    url: https://neomundi.io/
+    vendor: NeoMundi Recherche
+    pricing: pay-as-you-go
+    commercial: true
+    description: Measures AI system behavior during instrumented runs and exports evidence packs with provenance. The published verifier checks the archives offline.
+    tagline: AI runtime measurement with verifiable evidence packs
+    tags: [llm, llmops, observability, ai-governance]
   - name: Evidently
     repo: evidentlyai/evidently
     description: ML and LLM observability with 100+ metrics for evaluating, testing, and monitoring any AI system in production.
