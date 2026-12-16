@@ -1605,6 +1605,11 @@ categories:
     repo: tensorflow/tensorboard
     description: Visualization toolkit for tracking and comparing training metrics, graphs, embeddings, and profiles across TensorFlow, PyTorch, and JAX runs.
     tagline: Visualization toolkit for training metrics and runs
+  - name: ztxexp
+    repo: ztxtech/ztxexp
+    description: Run Python experiment grids, skip configurations that already succeeded, and compare local metrics in pandas with optional MLflow and Weights & Biases tracking.
+    tagline: Python experiment grids with resumable runs
+    tags: [experiment-management, experiment-tracking, mlflow, mlops, parameter-sweep, python, reproducible-research, wandb]
 - name: Model Serving
   description: General-purpose model serving, packaging, and inference infrastructure for ML, DL, and multi-framework deployments.
   entries:
