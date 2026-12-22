@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-22T07:10:21.968Z",
+  "generated": "2026-12-22T08:24:54.314Z",
   "dataAsOf": "2026-12-22",
   "categories": [
     {
@@ -25,8 +25,8 @@
           "status": "active",
           "bucket": "live",
           "tags": [
-            "llama",
             "fine-tuning",
+            "llama",
             "ml",
             "computer-vision",
             "natural-language-processing"
@@ -3691,7 +3691,9 @@
           "status": "active",
           "bucket": "live",
           "tags": [
-            "data",
+            "data-analysis",
+            "data-cleaning",
+            "data-preparation",
             "dataframe"
           ],
           "external": false,
@@ -5130,9 +5132,9 @@
           "tags": [
             "agent",
             "large-language-models",
+            "fine-tuning",
             "transformers",
-            "llama",
-            "fine-tuning"
+            "llama"
           ],
           "external": false,
           "history": [
@@ -5223,8 +5225,8 @@
             "openai",
             "agent",
             "llms",
-            "llama",
-            "fine-tuning"
+            "fine-tuning",
+            "llama"
           ],
           "external": false,
           "history": [
@@ -5312,8 +5314,8 @@
           "status": "active",
           "bucket": "live",
           "tags": [
-            "transformers",
             "fine-tuning",
+            "transformers",
             "lora",
             "peft",
             "diffusion"
@@ -5404,8 +5406,8 @@
           "status": "active",
           "bucket": "live",
           "tags": [
-            "transformers",
             "fine-tuning",
+            "transformers",
             "reinforcement-learning",
             "huggingface",
             "rlhf"
@@ -5944,9 +5946,9 @@
           "status": "active",
           "bucket": "live",
           "tags": [
+            "fine-tuning",
             "generative-ai",
             "llama",
-            "fine-tuning",
             "gpt",
             "chatgpt"
           ],
@@ -6215,8 +6217,8 @@
           "tags": [
             "mlops",
             "fine-tuning",
-            "reinforcement-learning",
-            "optimization"
+            "optimization",
+            "reinforcement-learning"
           ],
           "external": false,
           "history": [
@@ -6490,10 +6492,10 @@
           "bucket": "live",
           "tags": [
             "llms",
+            "fine-tuning",
             "inference",
             "llama",
-            "llm-evaluation",
-            "fine-tuning"
+            "llm-evaluation"
           ],
           "external": false,
           "history": [
@@ -7371,8 +7373,8 @@
           "tags": [
             "agent",
             "generative-ai",
-            "nlp",
             "rag",
+            "nlp",
             "framework"
           ],
           "external": false,
@@ -7420,7 +7422,7 @@
     {
       "name": "Agent Frameworks",
       "section": "Build Agents",
-      "description": "Libraries and SDKs for building multi-agent systems, conversational agents, tool-using agents, and agentic workflows. Also includes agent infrastructure like memory, browser control, and sandboxes.",
+      "description": "Libraries and SDKs for building multi-agent systems, conversational agents, tool-using agents, and agentic workflows. Also includes agent infrastructure like tool protocols, browser control, and sandboxes.",
       "entries": [
         {
           "name": "CrewAI",
@@ -7625,9 +7627,9 @@
           "tags": [
             "agents",
             "openai",
-            "generative-ai",
             "ai-agents",
-            "open-source"
+            "generative-ai",
+            "rag"
           ],
           "external": false,
           "history": [
@@ -7965,98 +7967,6 @@
             [
               "2026-12-22",
               22778
-            ]
-          ]
-        },
-        {
-          "name": "Mem0",
-          "repo": "mem0ai/mem0",
-          "url": "https://github.com/mem0ai/mem0",
-          "description": "Universal memory layer that gives AI agents persistent, personalized long-term memory with extraction, retrieval, and graph-backed storage.",
-          "tagline": "Universal memory layer for agents",
-          "note": "",
-          "stars": 70813,
-          "trend": 1440,
-          "trendDays": 29,
-          "score": 82,
-          "license": "Apache-2.0",
-          "lastCommit": "2026-12-16T11:29:40Z",
-          "lastRelease": "2026-09-25T17:36:35Z",
-          "archived": false,
-          "status": "active",
-          "bucket": "live",
-          "tags": [
-            "agents",
-            "ai-agents",
-            "chatgpt",
-            "rag",
-            "genai"
-          ],
-          "external": false,
-          "history": [
-            [
-              "2026-09-28",
-              66191
-            ],
-            [
-              "2026-10-03",
-              66520
-            ],
-            [
-              "2026-10-05",
-              66590
-            ],
-            [
-              "2026-10-12",
-              67036
-            ],
-            [
-              "2026-10-19",
-              67466
-            ],
-            [
-              "2026-10-26",
-              67838
-            ],
-            [
-              "2026-10-28",
-              67995
-            ],
-            [
-              "2026-11-02",
-              68277
-            ],
-            [
-              "2026-11-09",
-              68701
-            ],
-            [
-              "2026-11-16",
-              69059
-            ],
-            [
-              "2026-11-23",
-              69373
-            ],
-            [
-              "2026-11-30",
-              69717
-            ],
-            [
-              "2026-12-07",
-              70178
-            ],
-            [
-              "2026-12-14",
-              70491
-            ],
-            [
-              "2026-12-21",
-              70780
-            ],
-            [
-              "2026-12-22",
-              70813
             ]
           ]
         },
@@ -8491,8 +8401,8 @@
           "bucket": "live",
           "tags": [
             "agent",
-            "multi-agent",
             "typescript",
+            "multi-agent",
             "agents-sdk",
             "aws"
           ],
@@ -8672,10 +8582,10 @@
           "status": "active",
           "bucket": "live",
           "tags": [
+            "skills",
             "agent-memory",
             "ai-agent",
-            "assistant",
-            "skills"
+            "assistant"
           ],
           "external": false,
           "history": [
@@ -8855,8 +8765,8 @@
           "tags": [
             "llmops",
             "rag",
-            "orchestration",
             "self-hosted",
+            "orchestration",
             "workflow"
           ],
           "external": false,
@@ -9037,11 +8947,11 @@
           "status": "active",
           "bucket": "live",
           "tags": [
-            "multi-agent",
+            "skills",
             "agent-memory",
+            "multi-agent",
             "deep-research",
-            "sandbox",
-            "skills"
+            "agent-harness"
           ],
           "external": false,
           "history": [
@@ -9131,8 +9041,8 @@
           "tags": [
             "ai-agents",
             "rag",
-            "multimodal",
             "self-hosted",
+            "multimodal",
             "local-ai"
           ],
           "external": false,
@@ -9570,277 +9480,6 @@
           ]
         },
         {
-          "name": "Letta",
-          "repo": "letta-ai/letta",
-          "url": "https://github.com/letta-ai/letta",
-          "description": "Stateful agents framework from the team behind MemGPT - agents get editable long-term memory that persists across sessions, served via REST APIs with a visual development environment.",
-          "tagline": "Stateful agents with editable long-term memory",
-          "note": "Quiet - minimal recent development.",
-          "stars": 25798,
-          "trend": 278,
-          "trendDays": 29,
-          "score": 68,
-          "license": "Apache-2.0",
-          "lastCommit": "2026-10-18T22:28:01Z",
-          "lastRelease": "2026-05-14T17:14:24Z",
-          "archived": false,
-          "status": "quiet",
-          "bucket": "live",
-          "tags": [
-            "framework",
-            "agent-memory",
-            "rest-api"
-          ],
-          "external": false,
-          "history": [
-            [
-              "2026-09-28",
-              24941
-            ],
-            [
-              "2026-10-03",
-              25017
-            ],
-            [
-              "2026-10-05",
-              25024
-            ],
-            [
-              "2026-10-12",
-              25112
-            ],
-            [
-              "2026-10-19",
-              25194
-            ],
-            [
-              "2026-10-26",
-              25260
-            ],
-            [
-              "2026-10-28",
-              25273
-            ],
-            [
-              "2026-11-02",
-              25320
-            ],
-            [
-              "2026-11-09",
-              25395
-            ],
-            [
-              "2026-11-16",
-              25463
-            ],
-            [
-              "2026-11-23",
-              25520
-            ],
-            [
-              "2026-11-30",
-              25598
-            ],
-            [
-              "2026-12-07",
-              25678
-            ],
-            [
-              "2026-12-14",
-              25740
-            ],
-            [
-              "2026-12-21",
-              25792
-            ],
-            [
-              "2026-12-22",
-              25798
-            ]
-          ]
-        },
-        {
-          "name": "claude-mem",
-          "repo": "thedotmack/claude-mem",
-          "url": "https://github.com/thedotmack/claude-mem",
-          "description": "Persistent memory plugin for coding agents - captures what the agent does in a session, compresses it with AI, and injects relevant context into future sessions across Claude Code, Codex, Gemini CLI, OpenCode and others.",
-          "tagline": "Persistent compressed memory across coding-agent sessions",
-          "note": "",
-          "stars": 123773,
-          "trend": 4534,
-          "trendDays": 29,
-          "score": 87,
-          "license": "Apache-2.0",
-          "lastCommit": "2026-12-22T03:33:13Z",
-          "lastRelease": "2026-12-21T22:29:05Z",
-          "archived": false,
-          "status": "active",
-          "bucket": "live",
-          "tags": [
-            "ai-agents",
-            "developer-tools",
-            "agent-memory"
-          ],
-          "external": false,
-          "history": [
-            [
-              "2026-09-28",
-              94820
-            ],
-            [
-              "2026-10-03",
-              95295
-            ],
-            [
-              "2026-10-05",
-              96389
-            ],
-            [
-              "2026-10-12",
-              99956
-            ],
-            [
-              "2026-10-19",
-              101795
-            ],
-            [
-              "2026-10-26",
-              103260
-            ],
-            [
-              "2026-10-28",
-              103938
-            ],
-            [
-              "2026-11-02",
-              110316
-            ],
-            [
-              "2026-11-09",
-              115339
-            ],
-            [
-              "2026-11-16",
-              117538
-            ],
-            [
-              "2026-11-23",
-              119239
-            ],
-            [
-              "2026-11-30",
-              120822
-            ],
-            [
-              "2026-12-07",
-              122143
-            ],
-            [
-              "2026-12-14",
-              122915
-            ],
-            [
-              "2026-12-21",
-              123674
-            ],
-            [
-              "2026-12-22",
-              123773
-            ]
-          ]
-        },
-        {
-          "name": "Hindsight",
-          "repo": "hindsightai/hindsight",
-          "url": "https://github.com/hindsightai/hindsight",
-          "description": "Agent memory engine built for learning rather than plain recall - backed by a published paper and SDKs for Python and TypeScript, positioning itself as the post-RAG approach to agent memory.",
-          "tagline": "Agent memory that learns, not just remembers",
-          "note": "",
-          "stars": 75764,
-          "trend": 12915,
-          "trendDays": 29,
-          "score": 91,
-          "license": "MIT",
-          "lastCommit": "2026-12-21T21:38:47Z",
-          "lastRelease": "2026-12-21T15:46:39Z",
-          "archived": false,
-          "status": "active",
-          "bucket": "live",
-          "tags": [
-            "agents",
-            "typescript",
-            "agent-memory",
-            "learning"
-          ],
-          "external": false,
-          "history": [
-            [
-              "2026-09-28",
-              39563
-            ],
-            [
-              "2026-10-03",
-              44920
-            ],
-            [
-              "2026-10-05",
-              45734
-            ],
-            [
-              "2026-10-12",
-              48694
-            ],
-            [
-              "2026-10-19",
-              51632
-            ],
-            [
-              "2026-10-26",
-              53973
-            ],
-            [
-              "2026-10-28",
-              54939
-            ],
-            [
-              "2026-11-02",
-              57958
-            ],
-            [
-              "2026-11-09",
-              60085
-            ],
-            [
-              "2026-11-16",
-              61337
-            ],
-            [
-              "2026-11-23",
-              62849
-            ],
-            [
-              "2026-11-30",
-              64256
-            ],
-            [
-              "2026-12-07",
-              65373
-            ],
-            [
-              "2026-12-14",
-              73224
-            ],
-            [
-              "2026-12-21",
-              75559
-            ],
-            [
-              "2026-12-22",
-              75764
-            ]
-          ]
-        },
-        {
           "name": "Agno",
           "repo": "agno-agi/agno",
           "url": "https://github.com/agno-agi/agno",
@@ -9860,9 +9499,9 @@
           "tags": [
             "agents",
             "developer-tools",
+            "agent-memory",
             "multi-agent",
-            "framework",
-            "agent-memory"
+            "framework"
           ],
           "external": false,
           "history": [
@@ -10043,8 +9682,8 @@
           "bucket": "live",
           "tags": [
             "agents",
-            "mcp",
             "rag",
+            "mcp",
             "agentic-ai",
             "framework"
           ],
@@ -10412,8 +10051,8 @@
           "status": "active",
           "bucket": "live",
           "tags": [
-            "langchain",
             "typescript",
+            "langchain",
             "deepagents",
             "langgraph"
           ],
@@ -10518,68 +10157,6 @@
             [
               "2026-12-22",
               26386
-            ]
-          ]
-        },
-        {
-          "name": "Graphiti",
-          "repo": "getzep/graphiti",
-          "url": "https://github.com/getzep/graphiti",
-          "description": "Framework for building real-time, temporally aware knowledge graphs that give AI agents evolving memory, developed by Zep.",
-          "tagline": "Temporal knowledge-graph memory for agents",
-          "note": "",
-          "stars": 33741,
-          "trend": 715,
-          "trendDays": 29,
-          "score": 79,
-          "license": "Apache-2.0",
-          "lastCommit": "2026-12-21T10:05:44Z",
-          "lastRelease": "2026-12-17T15:35:50Z",
-          "archived": false,
-          "status": "active",
-          "bucket": "live",
-          "tags": [
-            "agents",
-            "llms",
-            "rag"
-          ],
-          "external": false,
-          "history": [
-            [
-              "2026-11-03",
-              32455
-            ],
-            [
-              "2026-11-09",
-              32683
-            ],
-            [
-              "2026-11-16",
-              32846
-            ],
-            [
-              "2026-11-23",
-              33026
-            ],
-            [
-              "2026-11-30",
-              33200
-            ],
-            [
-              "2026-12-07",
-              33377
-            ],
-            [
-              "2026-12-14",
-              33548
-            ],
-            [
-              "2026-12-21",
-              33724
-            ],
-            [
-              "2026-12-22",
-              33741
             ]
           ]
         },
@@ -10772,6 +10349,996 @@
               18062
             ]
           ]
+        },
+        {
+          "name": "DeepSeek Harness",
+          "repo": "deepseek-ai/deepseek-harness",
+          "url": "https://github.com/deepseek-ai/deepseek-harness",
+          "description": "Open-source agent harness from DeepSeek in which every part, down to the agent loop, is a replaceable plugin. Runs from a local web UI, a desktop app, the command line, or an SDK. In developer preview, with breaking changes announced.",
+          "tagline": "DeepSeek's agent harness, built entirely from plugins",
+          "note": "",
+          "stars": 298540,
+          "trend": null,
+          "trendDays": null,
+          "score": 84,
+          "license": "MIT",
+          "lastCommit": "2026-12-17T11:31:37Z",
+          "lastRelease": null,
+          "archived": false,
+          "status": "active",
+          "bucket": "live",
+          "tags": [
+            "ai-agents",
+            "typescript",
+            "deepseek",
+            "agent-harness"
+          ],
+          "external": false,
+          "history": [
+            [
+              "2026-12-22",
+              298540
+            ]
+          ]
+        },
+        {
+          "name": "FastMCP",
+          "repo": "PrefectHQ/fastmcp",
+          "url": "https://github.com/PrefectHQ/fastmcp",
+          "description": "Python framework for Model Context Protocol servers, clients, and interactive apps: declare a tool as a function, and its schema, validation, and documentation are generated. FastMCP 1.0 became part of the official MCP Python SDK.",
+          "tagline": "The Pythonic way to give agents tools",
+          "note": "",
+          "stars": 29081,
+          "trend": null,
+          "trendDays": null,
+          "score": 76,
+          "license": "Apache-2.0",
+          "lastCommit": "2026-12-22T07:26:10Z",
+          "lastRelease": "2026-12-22T05:09:57Z",
+          "archived": false,
+          "status": "active",
+          "bucket": "live",
+          "tags": [
+            "agents",
+            "mcp",
+            "model-context-protocol"
+          ],
+          "external": false,
+          "history": [
+            [
+              "2026-12-22",
+              29081
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Agent Memory and Context",
+      "section": "Build Agents",
+      "description": "Memory and context layers that let agents remember across sessions, retrieve from private knowledge, and keep a long context affordable.",
+      "entries": [
+        {
+          "name": "Mem0",
+          "repo": "mem0ai/mem0",
+          "url": "https://github.com/mem0ai/mem0",
+          "description": "Universal memory layer that gives AI agents persistent, personalized long-term memory with extraction, retrieval, and graph-backed storage.",
+          "tagline": "Universal memory layer for agents",
+          "note": "",
+          "stars": 70813,
+          "trend": 1440,
+          "trendDays": 29,
+          "score": 82,
+          "license": "Apache-2.0",
+          "lastCommit": "2026-12-16T11:29:40Z",
+          "lastRelease": "2026-09-25T17:36:35Z",
+          "archived": false,
+          "status": "active",
+          "bucket": "live",
+          "tags": [
+            "agents",
+            "ai-agents",
+            "rag",
+            "chatgpt",
+            "genai"
+          ],
+          "external": false,
+          "history": [
+            [
+              "2026-09-28",
+              66191
+            ],
+            [
+              "2026-10-03",
+              66520
+            ],
+            [
+              "2026-10-05",
+              66590
+            ],
+            [
+              "2026-10-12",
+              67036
+            ],
+            [
+              "2026-10-19",
+              67466
+            ],
+            [
+              "2026-10-26",
+              67838
+            ],
+            [
+              "2026-10-28",
+              67995
+            ],
+            [
+              "2026-11-02",
+              68277
+            ],
+            [
+              "2026-11-09",
+              68701
+            ],
+            [
+              "2026-11-16",
+              69059
+            ],
+            [
+              "2026-11-23",
+              69373
+            ],
+            [
+              "2026-11-30",
+              69717
+            ],
+            [
+              "2026-12-07",
+              70178
+            ],
+            [
+              "2026-12-14",
+              70491
+            ],
+            [
+              "2026-12-21",
+              70780
+            ],
+            [
+              "2026-12-22",
+              70813
+            ]
+          ]
+        },
+        {
+          "name": "Letta",
+          "repo": "letta-ai/letta",
+          "url": "https://github.com/letta-ai/letta",
+          "description": "Stateful agents framework from the team behind MemGPT - agents get editable long-term memory that persists across sessions, served via REST APIs with a visual development environment.",
+          "tagline": "Stateful agents with editable long-term memory",
+          "note": "Quiet - minimal recent development.",
+          "stars": 25798,
+          "trend": 278,
+          "trendDays": 29,
+          "score": 68,
+          "license": "Apache-2.0",
+          "lastCommit": "2026-10-18T22:28:01Z",
+          "lastRelease": "2026-05-14T17:14:24Z",
+          "archived": false,
+          "status": "quiet",
+          "bucket": "live",
+          "tags": [
+            "agent-memory",
+            "framework",
+            "rest-api"
+          ],
+          "external": false,
+          "history": [
+            [
+              "2026-09-28",
+              24941
+            ],
+            [
+              "2026-10-03",
+              25017
+            ],
+            [
+              "2026-10-05",
+              25024
+            ],
+            [
+              "2026-10-12",
+              25112
+            ],
+            [
+              "2026-10-19",
+              25194
+            ],
+            [
+              "2026-10-26",
+              25260
+            ],
+            [
+              "2026-10-28",
+              25273
+            ],
+            [
+              "2026-11-02",
+              25320
+            ],
+            [
+              "2026-11-09",
+              25395
+            ],
+            [
+              "2026-11-16",
+              25463
+            ],
+            [
+              "2026-11-23",
+              25520
+            ],
+            [
+              "2026-11-30",
+              25598
+            ],
+            [
+              "2026-12-07",
+              25678
+            ],
+            [
+              "2026-12-14",
+              25740
+            ],
+            [
+              "2026-12-21",
+              25792
+            ],
+            [
+              "2026-12-22",
+              25798
+            ]
+          ]
+        },
+        {
+          "name": "claude-mem",
+          "repo": "thedotmack/claude-mem",
+          "url": "https://github.com/thedotmack/claude-mem",
+          "description": "Persistent memory plugin for coding agents - captures what the agent does in a session, compresses it with AI, and injects relevant context into future sessions across Claude Code, Codex, Gemini CLI, OpenCode and others.",
+          "tagline": "Persistent compressed memory across coding-agent sessions",
+          "note": "",
+          "stars": 123773,
+          "trend": 4534,
+          "trendDays": 29,
+          "score": 87,
+          "license": "Apache-2.0",
+          "lastCommit": "2026-12-22T03:33:13Z",
+          "lastRelease": "2026-12-21T22:29:05Z",
+          "archived": false,
+          "status": "active",
+          "bucket": "live",
+          "tags": [
+            "ai-agents",
+            "developer-tools",
+            "agent-memory",
+            "context"
+          ],
+          "external": false,
+          "history": [
+            [
+              "2026-09-28",
+              94820
+            ],
+            [
+              "2026-10-03",
+              95295
+            ],
+            [
+              "2026-10-05",
+              96389
+            ],
+            [
+              "2026-10-12",
+              99956
+            ],
+            [
+              "2026-10-19",
+              101795
+            ],
+            [
+              "2026-10-26",
+              103260
+            ],
+            [
+              "2026-10-28",
+              103938
+            ],
+            [
+              "2026-11-02",
+              110316
+            ],
+            [
+              "2026-11-09",
+              115339
+            ],
+            [
+              "2026-11-16",
+              117538
+            ],
+            [
+              "2026-11-23",
+              119239
+            ],
+            [
+              "2026-11-30",
+              120822
+            ],
+            [
+              "2026-12-07",
+              122143
+            ],
+            [
+              "2026-12-14",
+              122915
+            ],
+            [
+              "2026-12-21",
+              123674
+            ],
+            [
+              "2026-12-22",
+              123773
+            ]
+          ]
+        },
+        {
+          "name": "Hindsight",
+          "repo": "hindsightai/hindsight",
+          "url": "https://github.com/hindsightai/hindsight",
+          "description": "Agent memory engine built for learning rather than plain recall - backed by a published paper and SDKs for Python and TypeScript, positioning itself as the post-RAG approach to agent memory.",
+          "tagline": "Agent memory that learns, not just remembers",
+          "note": "",
+          "stars": 75764,
+          "trend": 12915,
+          "trendDays": 29,
+          "score": 91,
+          "license": "MIT",
+          "lastCommit": "2026-12-21T21:38:47Z",
+          "lastRelease": "2026-12-21T15:46:39Z",
+          "archived": false,
+          "status": "active",
+          "bucket": "live",
+          "tags": [
+            "agents",
+            "typescript",
+            "agent-memory",
+            "learning"
+          ],
+          "external": false,
+          "history": [
+            [
+              "2026-09-28",
+              39563
+            ],
+            [
+              "2026-10-03",
+              44920
+            ],
+            [
+              "2026-10-05",
+              45734
+            ],
+            [
+              "2026-10-12",
+              48694
+            ],
+            [
+              "2026-10-19",
+              51632
+            ],
+            [
+              "2026-10-26",
+              53973
+            ],
+            [
+              "2026-10-28",
+              54939
+            ],
+            [
+              "2026-11-02",
+              57958
+            ],
+            [
+              "2026-11-09",
+              60085
+            ],
+            [
+              "2026-11-16",
+              61337
+            ],
+            [
+              "2026-11-23",
+              62849
+            ],
+            [
+              "2026-11-30",
+              64256
+            ],
+            [
+              "2026-12-07",
+              65373
+            ],
+            [
+              "2026-12-14",
+              73224
+            ],
+            [
+              "2026-12-21",
+              75559
+            ],
+            [
+              "2026-12-22",
+              75764
+            ]
+          ]
+        },
+        {
+          "name": "Graphiti",
+          "repo": "getzep/graphiti",
+          "url": "https://github.com/getzep/graphiti",
+          "description": "Framework for building real-time, temporally aware knowledge graphs that give AI agents evolving memory, developed by Zep.",
+          "tagline": "Temporal knowledge-graph memory for agents",
+          "note": "",
+          "stars": 33741,
+          "trend": 715,
+          "trendDays": 29,
+          "score": 79,
+          "license": "Apache-2.0",
+          "lastCommit": "2026-12-21T10:05:44Z",
+          "lastRelease": "2026-12-17T15:35:50Z",
+          "archived": false,
+          "status": "active",
+          "bucket": "live",
+          "tags": [
+            "agents",
+            "llms",
+            "rag"
+          ],
+          "external": false,
+          "history": [
+            [
+              "2026-11-03",
+              32455
+            ],
+            [
+              "2026-11-09",
+              32683
+            ],
+            [
+              "2026-11-16",
+              32846
+            ],
+            [
+              "2026-11-23",
+              33026
+            ],
+            [
+              "2026-11-30",
+              33200
+            ],
+            [
+              "2026-12-07",
+              33377
+            ],
+            [
+              "2026-12-14",
+              33548
+            ],
+            [
+              "2026-12-21",
+              33724
+            ],
+            [
+              "2026-12-22",
+              33741
+            ]
+          ]
+        },
+        {
+          "name": "Cognee",
+          "repo": "topoteretes/cognee",
+          "url": "https://github.com/topoteretes/cognee",
+          "description": "Self-hosted memory platform that turns documents, code, and conversations into a knowledge graph agents can search across sessions. Works with an LLM API key or with small local models on a CPU.",
+          "tagline": "Self-hosted knowledge-graph memory for agents",
+          "note": "",
+          "stars": 34128,
+          "trend": null,
+          "trendDays": null,
+          "score": 77,
+          "license": "Apache-2.0",
+          "lastCommit": "2026-12-19T09:13:35Z",
+          "lastRelease": "2026-12-18T17:09:20Z",
+          "archived": false,
+          "status": "active",
+          "bucket": "live",
+          "tags": [
+            "rag",
+            "agent-memory",
+            "self-hosted",
+            "knowledge-graph"
+          ],
+          "external": false,
+          "history": [
+            [
+              "2026-12-22",
+              34128
+            ]
+          ]
+        },
+        {
+          "name": "Supermemory",
+          "repo": "supermemoryai/supermemory",
+          "url": "https://github.com/supermemoryai/supermemory",
+          "description": "Memory and context engine that extracts facts from conversations, keeps user profiles current, resolves contradictions, and forgets expired information. Offered as a hosted API or self-hosted with the same interface.",
+          "tagline": "Memory API that updates and forgets facts",
+          "note": "",
+          "stars": 32287,
+          "trend": null,
+          "trendDays": null,
+          "score": 76,
+          "license": "MIT",
+          "lastCommit": "2026-12-21T22:55:24Z",
+          "lastRelease": "2026-10-12T18:59:36Z",
+          "archived": false,
+          "status": "active",
+          "bucket": "live",
+          "tags": [
+            "rag",
+            "typescript",
+            "agent-memory",
+            "self-hosted",
+            "context"
+          ],
+          "external": false,
+          "history": [
+            [
+              "2026-12-22",
+              32287
+            ]
+          ]
+        },
+        {
+          "name": "OpenViking",
+          "repo": "volcengine/OpenViking",
+          "url": "https://github.com/volcengine/OpenViking",
+          "description": "Context database from ByteDance's Volcano Engine that keeps an agent's knowledge, memory, and skills in one virtual filesystem. Agents browse it with file commands, and people can inspect and edit what is stored.",
+          "tagline": "Context database organized as a filesystem",
+          "note": "",
+          "stars": 43957,
+          "trend": null,
+          "trendDays": null,
+          "score": 76,
+          "license": "AGPL-3.0",
+          "lastCommit": "2026-12-22T07:44:35Z",
+          "lastRelease": "2026-12-21T03:11:48Z",
+          "archived": false,
+          "status": "active",
+          "bucket": "live",
+          "tags": [
+            "rag",
+            "skills",
+            "agent-memory",
+            "context"
+          ],
+          "external": false,
+          "history": [
+            [
+              "2026-12-22",
+              43957
+            ]
+          ]
+        },
+        {
+          "name": "MemOS",
+          "repo": "MemTensor/MemOS",
+          "url": "https://github.com/MemTensor/MemOS",
+          "description": "Memory operating system for LLMs and agents with one API to add, retrieve, edit, and delete graph-structured memory across text, images, and tool traces, in the cloud or on the device.",
+          "tagline": "Unified, inspectable long-term memory for agents",
+          "note": "",
+          "stars": 12680,
+          "trend": null,
+          "trendDays": null,
+          "score": 73,
+          "license": "Apache-2.0",
+          "lastCommit": "2026-12-19T04:09:09Z",
+          "lastRelease": "2026-11-09T12:35:22Z",
+          "archived": false,
+          "status": "active",
+          "bucket": "live",
+          "tags": [
+            "rag",
+            "agent-memory",
+            "knowledge-graph",
+            "long-term-memory"
+          ],
+          "external": false,
+          "history": [
+            [
+              "2026-12-22",
+              12680
+            ]
+          ]
+        },
+        {
+          "name": "Headroom",
+          "repo": "headroomlabs-ai/headroom",
+          "url": "https://github.com/headroomlabs-ai/headroom",
+          "description": "Compresses tool outputs, logs, files, and retrieved chunks on your machine before they reach the model. The project measures 21-57% fewer input tokens on four agent scenarios, and little gain on prose.",
+          "tagline": "Local context compression for LLM agents",
+          "note": "",
+          "stars": 82444,
+          "trend": null,
+          "trendDays": null,
+          "score": 80,
+          "license": "Apache-2.0",
+          "lastCommit": "2026-12-21T16:31:50Z",
+          "lastRelease": "2026-12-09T19:25:57Z",
+          "archived": false,
+          "status": "active",
+          "bucket": "live",
+          "tags": [
+            "ai-agents",
+            "developer-tools",
+            "context"
+          ],
+          "external": false,
+          "history": [
+            [
+              "2026-12-22",
+              82444
+            ]
+          ]
+        },
+        {
+          "name": "RAGFlow",
+          "repo": "infiniflow/ragflow",
+          "url": "https://github.com/infiniflow/ragflow",
+          "description": "Retrieval-augmented generation engine that extracts knowledge from complex documents with template-based chunking, then serves it to agents through a context engine and pre-built agent templates.",
+          "tagline": "RAG engine grown into an agent context layer",
+          "note": "",
+          "stars": 95783,
+          "trend": null,
+          "trendDays": null,
+          "score": 80,
+          "license": "Apache-2.0",
+          "lastCommit": "2026-12-22T08:13:45Z",
+          "lastRelease": "2026-12-07T11:54:31Z",
+          "archived": false,
+          "status": "active",
+          "bucket": "live",
+          "tags": [
+            "agents",
+            "rag",
+            "self-hosted",
+            "context"
+          ],
+          "external": false,
+          "history": [
+            [
+              "2026-12-22",
+              95783
+            ]
+          ]
+        },
+        {
+          "name": "LightRAG",
+          "repo": "HKUDS/LightRAG",
+          "url": "https://github.com/HKUDS/LightRAG",
+          "description": "Lightweight knowledge-graph RAG framework that combines graph and vector retrieval at two levels, for detailed facts and for broader concepts, with incremental updates and deletion (EMNLP 2025).",
+          "tagline": "Knowledge-graph RAG with dual-level retrieval",
+          "note": "",
+          "stars": 41262,
+          "trend": null,
+          "trendDays": null,
+          "score": 77,
+          "license": "MIT",
+          "lastCommit": "2026-12-22T06:02:16Z",
+          "lastRelease": "2026-12-09T14:37:25Z",
+          "archived": false,
+          "status": "active",
+          "bucket": "live",
+          "tags": [
+            "rag",
+            "knowledge-graph"
+          ],
+          "external": false,
+          "history": [
+            [
+              "2026-12-22",
+              41262
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Agent Skills",
+      "section": "Build Agents",
+      "description": "Reusable skills that teach agents how to do a task, the open SKILL.md format behind them, and tools that install and train them.",
+      "entries": [
+        {
+          "name": "Agent Skills Specification",
+          "repo": "agentskills/agentskills",
+          "url": "https://github.com/agentskills/agentskills",
+          "description": "The open format for agent skills: a folder with a SKILL.md file, plus optional scripts and references, that an agent loads when a task needs it. Covers the specification and its documentation.",
+          "tagline": "The open SKILL.md format for agents",
+          "note": "Quiet - minimal recent development.",
+          "stars": 28343,
+          "trend": null,
+          "trendDays": null,
+          "score": 67,
+          "license": "Apache-2.0",
+          "lastCommit": "2026-11-04T19:47:24Z",
+          "lastRelease": null,
+          "archived": false,
+          "status": "quiet",
+          "bucket": "live",
+          "tags": [
+            "ai-agents",
+            "skills"
+          ],
+          "external": false,
+          "history": [
+            [
+              "2026-12-22",
+              28343
+            ]
+          ]
+        },
+        {
+          "name": "Anthropic Skills",
+          "repo": "anthropics/skills",
+          "url": "https://github.com/anthropics/skills",
+          "description": "Anthropic's own skills for Claude, from document creation to web app testing and MCP server generation, published as working examples of the format.",
+          "tagline": "Reference skills published by Anthropic",
+          "note": "",
+          "stars": 210691,
+          "trend": null,
+          "trendDays": null,
+          "score": 74,
+          "license": null,
+          "lastCommit": "2026-12-04T17:28:56Z",
+          "lastRelease": null,
+          "archived": false,
+          "status": "active",
+          "bucket": "live",
+          "tags": [
+            "ai-agents",
+            "mcp",
+            "skills",
+            "claude"
+          ],
+          "external": false,
+          "history": [
+            [
+              "2026-12-22",
+              210691
+            ]
+          ]
+        },
+        {
+          "name": "skills CLI",
+          "repo": "vercel-labs/skills",
+          "url": "https://github.com/vercel-labs/skills",
+          "description": "Command-line installer for agent skills from Git repositories, URLs, or local folders. Supports Claude Code, Codex, OpenCode, Cursor, and dozens of other agents, with a lockfile to restore a project's skills.",
+          "tagline": "One installer for skills across coding agents",
+          "note": "",
+          "stars": 44612,
+          "trend": null,
+          "trendDays": null,
+          "score": 77,
+          "license": "MIT",
+          "lastCommit": "2026-12-22T08:06:02Z",
+          "lastRelease": "2026-12-22T08:06:17Z",
+          "archived": false,
+          "status": "active",
+          "bucket": "live",
+          "tags": [
+            "ai-agents",
+            "skills",
+            "cli",
+            "typescript"
+          ],
+          "external": false,
+          "history": [
+            [
+              "2026-12-22",
+              44612
+            ]
+          ]
+        },
+        {
+          "name": "Superpowers",
+          "repo": "obra/superpowers",
+          "url": "https://github.com/obra/superpowers",
+          "description": "Development methodology for coding agents built from composable skills: the agent refines a spec, gets sign-off, writes a plan, then implements it test-first through reviewed subagents.",
+          "tagline": "Spec-first, test-first skills for coding agents",
+          "note": "",
+          "stars": 342009,
+          "trend": null,
+          "trendDays": null,
+          "score": 85,
+          "license": "MIT",
+          "lastCommit": "2026-12-12T00:00:15Z",
+          "lastRelease": "2026-12-12T00:03:32Z",
+          "archived": false,
+          "status": "active",
+          "bucket": "live",
+          "tags": [
+            "developer-tools",
+            "skills",
+            "coding-agents"
+          ],
+          "external": false,
+          "history": [
+            [
+              "2026-12-22",
+              342009
+            ]
+          ]
+        },
+        {
+          "name": "Agent Skills by Addy Osmani",
+          "repo": "addyosmani/agent-skills",
+          "url": "https://github.com/addyosmani/agent-skills",
+          "description": "Engineering skills that package workflows, quality gates, and best practices for every phase of development, from spec and plan to test, review, and ship.",
+          "tagline": "Senior-engineer workflows as agent skills",
+          "note": "",
+          "stars": 126147,
+          "trend": null,
+          "trendDays": null,
+          "score": 81,
+          "license": "MIT",
+          "lastCommit": "2026-12-19T18:46:24Z",
+          "lastRelease": "2026-12-19T18:46:27Z",
+          "archived": false,
+          "status": "active",
+          "bucket": "live",
+          "tags": [
+            "developer-tools",
+            "skills",
+            "coding-agents"
+          ],
+          "external": false,
+          "history": [
+            [
+              "2026-12-22",
+              126147
+            ]
+          ]
+        },
+        {
+          "name": "Hugging Face Skills",
+          "repo": "huggingface/skills",
+          "url": "https://github.com/huggingface/skills",
+          "description": "Skills for AI and ML tasks such as dataset creation, model training, and evaluation, built around the hf command line and the Hugging Face Hub.",
+          "tagline": "Train, evaluate and publish models from an agent",
+          "note": "",
+          "stars": 11548,
+          "trend": null,
+          "trendDays": null,
+          "score": 73,
+          "license": "Apache-2.0",
+          "lastCommit": "2026-12-17T13:46:03Z",
+          "lastRelease": null,
+          "archived": false,
+          "status": "active",
+          "bucket": "live",
+          "tags": [
+            "evaluation",
+            "fine-tuning",
+            "skills",
+            "huggingface",
+            "datasets"
+          ],
+          "external": false,
+          "history": [
+            [
+              "2026-12-22",
+              11548
+            ]
+          ]
+        },
+        {
+          "name": "AI Research Skills",
+          "repo": "Orchestra-Research/AI-Research-SKILLs",
+          "url": "https://github.com/Orchestra-Research/AI-Research-SKILLs",
+          "description": "Skill library that teaches agents AI research engineering, covering fine-tuning, post-training, distributed training, inference, evaluation, and paper writing.",
+          "tagline": "Research engineering skills, from fine-tuning to papers",
+          "note": "Quiet - no commits for 6+ months.",
+          "stars": 15369,
+          "trend": null,
+          "trendDays": null,
+          "score": 67,
+          "license": "MIT",
+          "lastCommit": "2026-06-16T01:36:40Z",
+          "lastRelease": "2026-06-16T01:37:39Z",
+          "archived": false,
+          "status": "quiet",
+          "bucket": "live",
+          "tags": [
+            "mlops",
+            "fine-tuning",
+            "skills",
+            "distributed-training"
+          ],
+          "external": false,
+          "history": [
+            [
+              "2026-12-22",
+              15369
+            ]
+          ]
+        },
+        {
+          "name": "Scientific Agent Skills",
+          "repo": "K-Dense-AI/scientific-agent-skills",
+          "url": "https://github.com/K-Dense-AI/scientific-agent-skills",
+          "description": "Skill collection for scientific work in biology, chemistry, medicine, physics, and data analysis, each one documenting a specific package, data source, or workflow for the agent.",
+          "tagline": "Skills for scientific packages and databases",
+          "note": "",
+          "stars": 61312,
+          "trend": null,
+          "trendDays": null,
+          "score": 79,
+          "license": "MIT",
+          "lastCommit": "2026-12-21T09:16:33Z",
+          "lastRelease": "2026-10-01T22:42:08Z",
+          "archived": false,
+          "status": "active",
+          "bucket": "live",
+          "tags": [
+            "skills",
+            "data-analysis",
+            "ai-scientist"
+          ],
+          "external": false,
+          "history": [
+            [
+              "2026-12-22",
+              61312
+            ]
+          ]
+        },
+        {
+          "name": "SkillOpt",
+          "repo": "microsoft/SkillOpt",
+          "url": "https://github.com/microsoft/SkillOpt",
+          "description": "Trains a skill document the way a model is trained: an optimizer model turns scored runs into small edits and keeps only those that improve a held-out validation score, without touching model weights (NeurIPS 2026, Microsoft).",
+          "tagline": "Trains agent skills without touching model weights",
+          "note": "",
+          "stars": 20226,
+          "trend": null,
+          "trendDays": null,
+          "score": 75,
+          "license": "MIT",
+          "lastCommit": "2026-12-22T02:11:35Z",
+          "lastRelease": "2026-07-02T14:11:43Z",
+          "archived": false,
+          "status": "active",
+          "bucket": "live",
+          "tags": [
+            "skills",
+            "optimization",
+            "prompt-optimization"
+          ],
+          "external": false,
+          "history": [
+            [
+              "2026-12-22",
+              20226
+            ]
+          ]
         }
       ]
     },
@@ -10800,8 +11367,8 @@
           "tags": [
             "openai",
             "agent",
-            "artificial-intelligence",
             "developer-tools",
+            "artificial-intelligence",
             "gpt"
           ],
           "external": false,
@@ -11527,7 +12094,8 @@
           "bucket": "live",
           "tags": [
             "agent",
-            "mcp"
+            "mcp",
+            "model-context-protocol"
           ],
           "external": false,
           "history": [
@@ -11800,8 +12368,8 @@
           "bucket": "live",
           "tags": [
             "mcp",
-            "agentic-ai",
             "cli",
+            "agentic-ai",
             "coding-agent",
             "terminal"
           ],
@@ -12055,8 +12623,8 @@
             "developer-tools",
             "mcp",
             "cli",
-            "qwen",
-            "coding-agent"
+            "typescript",
+            "qwen"
           ],
           "external": false,
           "history": [
@@ -12953,8 +13521,8 @@
           "status": "active",
           "bucket": "live",
           "tags": [
-            "automated-machine-learning",
             "ai-agents",
+            "automated-machine-learning",
             "autonomous-agents"
           ],
           "external": false,
@@ -13901,9 +14469,9 @@
           "tags": [
             "automl",
             "evaluation",
+            "rag",
             "llm-evaluation",
-            "open-source",
-            "rag"
+            "open-source"
           ],
           "external": false,
           "history": [
@@ -13993,9 +14561,9 @@
           "tags": [
             "llmops",
             "evaluation",
+            "rag",
             "llm-evaluation",
-            "prompt-engineering",
-            "rag"
+            "prompt-engineering"
           ],
           "external": false,
           "history": [
@@ -14446,8 +15014,8 @@
           "tags": [
             "llmops",
             "llms",
-            "llm-evaluation",
             "ai-agents",
+            "llm-evaluation",
             "neural-networks"
           ],
           "external": false,
@@ -15459,7 +16027,7 @@
             "llmops",
             "llms",
             "generative-ai",
-            "hacktoberfest"
+            "mcp"
           ],
           "external": false,
           "history": [
@@ -19330,8 +19898,8 @@
           "bucket": "live",
           "tags": [
             "hacktoberfest",
-            "data-quality",
             "data-analysis",
+            "data-quality",
             "exploratory-data-analysis",
             "jupyter-notebook"
           ],
@@ -20154,7 +20722,7 @@
             "llms",
             "large-language-models",
             "foundation-models",
-            "data",
+            "data-analysis",
             "synthetic-data"
           ],
           "external": false,
@@ -20282,9 +20850,9 @@
           "tags": [
             "data-quality",
             "anomaly-detection",
+            "datasets",
             "exploratory-data-analysis",
-            "annotation",
-            "data-cleaning"
+            "annotation"
           ],
           "external": false,
           "history": [
@@ -20555,8 +21123,8 @@
           "bucket": "deprecated",
           "tags": [
             "mlops",
-            "nlp",
             "developer-tools",
+            "nlp",
             "langchain",
             "natural-language-processing"
           ],
@@ -21076,8 +21644,8 @@
           "status": "active",
           "bucket": "live",
           "tags": [
-            "artificial-intelligence",
             "developer-tools",
+            "artificial-intelligence",
             "computer-vision",
             "data-quality",
             "object-detection"
@@ -21241,8 +21809,8 @@
             "openai",
             "llmops",
             "llms",
-            "transformers",
-            "fine-tuning"
+            "fine-tuning",
+            "transformers"
           ],
           "external": false,
           "history": [
@@ -21605,8 +22173,8 @@
           "tags": [
             "openai",
             "llms",
-            "synthetic-data",
             "huggingface",
+            "synthetic-data",
             "rlhf"
           ],
           "external": false,
@@ -22431,8 +22999,8 @@
           "status": "active",
           "bucket": "live",
           "tags": [
-            "inference",
             "fine-tuning",
+            "inference",
             "quantization",
             "optimization",
             "model-compression"
@@ -22787,8 +23355,8 @@
             "hyperparameter-optimization",
             "large-language-models",
             "tensorflow",
-            "reinforcement-learning",
-            "optimization"
+            "optimization",
+            "reinforcement-learning"
           ],
           "external": false,
           "history": [
@@ -24755,8 +25323,8 @@
           "status": "active",
           "bucket": "live",
           "tags": [
-            "artificial-intelligence",
             "developer-tools",
+            "artificial-intelligence",
             "serving",
             "api",
             "rest-api"
@@ -26067,9 +26635,9 @@
           "stale": "2026-12-07",
           "tags": [
             "llmops",
+            "fine-tuning",
             "transformers",
             "llama",
-            "fine-tuning",
             "gpt"
           ],
           "external": false,
@@ -27211,6 +27779,121 @@
           "authors": "Hollmann, N., Muller, S., Purucker, L. et al.",
           "venue": "Nature",
           "year": 2025
+        },
+        {
+          "name": "GEPA: Reflective Prompt Evolution Can Outperform Reinforcement Learning (2026)",
+          "repo": "",
+          "url": "https://arxiv.org/abs/2507.19457",
+          "description": "Prompt optimizer that reflects on its own runs in natural language. Across six tasks it beats the GRPO reinforcement learning method by 6% on average while using up to 35x fewer rollouts.",
+          "tagline": "Reflective prompt evolution against reinforcement learning",
+          "note": "",
+          "stars": null,
+          "trend": null,
+          "trendDays": null,
+          "score": null,
+          "license": null,
+          "lastCommit": null,
+          "lastRelease": null,
+          "archived": false,
+          "status": null,
+          "bucket": null,
+          "tags": [],
+          "external": true,
+          "authors": "Agrawal, L. A., Tan, S., Soylu, D. et al.",
+          "venue": "ICLR 2026 (Oral)",
+          "year": 2026
+        },
+        {
+          "name": "SkillsBench: Benchmarking How Well Agent Skills Work Across Diverse Tasks (2026)",
+          "repo": "",
+          "url": "https://arxiv.org/abs/2602.12670",
+          "description": "Benchmark of 87 tasks in 8 domains that runs agents with and without curated skills. Skills raise the average pass rate from 33.9% to 50.5%, and small focused skills beat exhaustive bundles.",
+          "tagline": "Measures what curated skills add to an agent",
+          "note": "",
+          "stars": null,
+          "trend": null,
+          "trendDays": null,
+          "score": null,
+          "license": null,
+          "lastCommit": null,
+          "lastRelease": null,
+          "archived": false,
+          "status": null,
+          "bucket": null,
+          "tags": [],
+          "external": true,
+          "authors": "Li, X., Liu, Y., Chen, W. et al.",
+          "venue": "NeurIPS 2026",
+          "year": 2026
+        },
+        {
+          "name": "SkillOpt: Executive Strategy for Self-Evolving Agent Skills (2026)",
+          "repo": "",
+          "url": "https://arxiv.org/abs/2605.23904",
+          "description": "Treats a skill document as the trainable state of a frozen agent, with bounded edits, a textual learning rate, and validation gates. Best or tied in all 52 model, benchmark, and harness combinations tested.",
+          "tagline": "Training agent skills like model weights",
+          "note": "",
+          "stars": null,
+          "trend": null,
+          "trendDays": null,
+          "score": null,
+          "license": null,
+          "lastCommit": null,
+          "lastRelease": null,
+          "archived": false,
+          "status": null,
+          "bucket": null,
+          "tags": [],
+          "external": true,
+          "authors": "Yang, Y., Gong, Z., Huang, W. et al.",
+          "venue": "NeurIPS 2026",
+          "year": 2026
+        },
+        {
+          "name": "Evaluating Memory in LLM Agents via Incremental Multi-Turn Interactions (2026)",
+          "repo": "",
+          "url": "https://arxiv.org/abs/2507.05257",
+          "description": "Introduces MemoryAgentBench, which tests agents with memory on four abilities: accurate retrieval, test-time learning, long-range understanding, and selective forgetting.",
+          "tagline": "MemoryAgentBench, four core abilities of agent memory",
+          "note": "",
+          "stars": null,
+          "trend": null,
+          "trendDays": null,
+          "score": null,
+          "license": null,
+          "lastCommit": null,
+          "lastRelease": null,
+          "archived": false,
+          "status": null,
+          "bucket": null,
+          "tags": [],
+          "external": true,
+          "authors": "Hu, Y., Wang, Y., McAuley, J.",
+          "venue": "ICLR 2026",
+          "year": 2026
+        },
+        {
+          "name": "TabPFN-3: Technical Report (2026)",
+          "repo": "",
+          "url": "https://arxiv.org/abs/2605.13986",
+          "description": "Tabular foundation model pretrained only on synthetic data that scales to a million training rows. On TabArena one forward pass outperforms tuned and ensembled baselines.",
+          "tagline": "Tabular foundation model at a million rows",
+          "note": "",
+          "stars": null,
+          "trend": null,
+          "trendDays": null,
+          "score": null,
+          "license": null,
+          "lastCommit": null,
+          "lastRelease": null,
+          "archived": false,
+          "status": null,
+          "bucket": null,
+          "tags": [],
+          "external": true,
+          "authors": "Grinsztajn, L., Flöge, K., Key, O. et al.",
+          "venue": "arXiv",
+          "year": 2026
         }
       ]
     },

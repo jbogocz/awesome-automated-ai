@@ -123,15 +123,39 @@ categories:
   - id: agent-frameworks
     name: Agent Frameworks
     section: Build Agents
-    description: Libraries and SDKs for building multi-agent systems, conversational agents, tool-using agents, and agentic workflows. Also includes agent infrastructure like memory, browser control, and sandboxes.
+    description: Libraries and SDKs for building multi-agent systems, conversational agents, tool-using agents, and agentic workflows. Also includes agent infrastructure like tool protocols, browser control, and sandboxes.
     scope_in:
       - You install it to build your own agent.
-      - Orchestration primitives (state, tool use, memory, sandboxing, browser control).
+      - Orchestration primitives (state, tool use, sandboxing, browser control).
     scope_out:
       - Ready-to-use coding assistants (see Coding Agents).
       - Ready-to-use ML research agents (see ML and Research Agents).
       - Agent evaluation platforms (see LLM Evaluation and Testing).
+      - Memory and retrieval layers an agent plugs in (see Agent Memory and Context).
     examples: [AG2, CrewAI, LangGraph, Pydantic AI, smolagents]
+
+  - id: agent-memory-and-context
+    name: Agent Memory and Context
+    section: Build Agents
+    description: Memory and context layers that let agents remember across sessions, retrieve from private knowledge, and keep a long context affordable.
+    scope_in:
+      - Long-term memory an agent reads and writes across sessions.
+      - Retrieval engines and context compression that feed an agent.
+    scope_out:
+      - Agent frameworks where memory is one of many features (see Agent Frameworks).
+      - Plain vector databases and embedding libraries.
+    examples: [Mem0, Letta, Graphiti, Cognee]
+
+  - id: agent-skills
+    name: Agent Skills
+    section: Build Agents
+    description: Reusable skills that teach agents how to do a task, the open SKILL.md format behind them, and tools that install and train them.
+    scope_in:
+      - Maintained skill collections, the SKILL.md format, and tools that install, test, or train skills.
+    scope_out:
+      - Lists that only link to skills made elsewhere.
+      - Prompt optimizers not aimed at skills (see Automated Prompt Optimization).
+    examples: [Agent Skills Specification, Anthropic Skills, SkillOpt]
 
   - id: coding-agents
     name: Coding Agents

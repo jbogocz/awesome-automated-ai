@@ -530,7 +530,7 @@ categories:
     tagline: Auto-optimizing library for LM workflows and prompts
     tags: [agent, ai, auto-prompting, bm25, chatbot, faiss, framework, generative-ai, information-retrieval, llm, machine-learning, nlp, optimizer, python, question-answering, rag, reranker, retriever, summarization, trainer]
 - name: Agent Frameworks
-  description: Libraries and SDKs for building multi-agent systems, conversational agents, tool-using agents, and agentic workflows. Also includes agent infrastructure like memory, browser control, and sandboxes.
+  description: Libraries and SDKs for building multi-agent systems, conversational agents, tool-using agents, and agentic workflows. Also includes agent infrastructure like tool protocols, browser control, and sandboxes.
   entries:
   - name: CrewAI
     repo: crewAIInc/crewAI
@@ -562,11 +562,6 @@ categories:
     description: Google's code-first Python toolkit for building, evaluating, and deploying production AI agents with the same stack powering Gemini and Agentspace.
     tagline: Google's production agent development kit
     tags: [agent, agentic, agentic-ai, agents, agents-sdk, ai, ai-agents, aiagentframework, genai, genai-chatbot, llm, llms, multi-agent, multi-agent-systems, multi-agents, multi-agents-collaboration]
-  - name: Mem0
-    repo: mem0ai/mem0
-    description: Universal memory layer that gives AI agents persistent, personalized long-term memory with extraction, retrieval, and graph-backed storage.
-    tagline: Universal memory layer for agents
-    tags: [agents, ai, ai-agents, application, chatbots, chatgpt, genai, llm, long-term-memory, memory, memory-management, python, rag, state-management]
   - name: Browser Use
     repo: browser-use/browser-use
     description: Playwright-powered agent harness that makes websites accessible to LLMs so they can navigate, fill forms, and automate tasks across real browsers.
@@ -655,21 +650,6 @@ categories:
     description: Fully local autonomous agent - a self-hosted Manus alternative that thinks, browses the web, and writes code with no API keys and no monthly bill.
     tagline: Fully local autonomous agent, no API bills
     tags: [local-ai, autonomous-agents, privacy, browser-automation, self-hosted, voice]
-  - name: Letta
-    repo: letta-ai/letta
-    description: Stateful agents framework from the team behind MemGPT - agents get editable long-term memory that persists across sessions, served via REST APIs with a visual development environment.
-    tagline: Stateful agents with editable long-term memory
-    tags: [agent-memory, stateful-agents, memgpt, llm, framework, rest-api, python]
-  - name: claude-mem
-    repo: thedotmack/claude-mem
-    description: Persistent memory plugin for coding agents - captures what the agent does in a session, compresses it with AI, and injects relevant context into future sessions across Claude Code, Codex, Gemini CLI, OpenCode and others.
-    tagline: Persistent compressed memory across coding-agent sessions
-    tags: [agent-memory, claude-code, context, ai-agents, plugin, developer-tools]
-  - name: Hindsight
-    repo: hindsightai/hindsight
-    description: Agent memory engine built for learning rather than plain recall - backed by a published paper and SDKs for Python and TypeScript, positioning itself as the post-RAG approach to agent memory.
-    tagline: Agent memory that learns, not just remembers
-    tags: [agent-memory, ai-memory, learning, python, typescript, agents]
   - name: Agno
     repo: agno-agi/agno
     description: Full-stack framework (formerly Phidata) for building and operating agent platforms with memory, knowledge, and human-in-the-loop control, known for fast agent instantiation and a built-in UI.
@@ -714,11 +694,6 @@ categories:
     description: Browserbase's SDK for AI browser automation that mixes natural-language actions with Playwright code, with extraction, caching, and self-healing steps.
     tagline: AI browser automation SDK mixing code and prompts
     tags: [agents, ai, ai-agents, browser-agent, browser-automation, cdp, cloud-browser, data-extraction, headless-chrome, playwright, python, typescript, web-automation, web-scraping]
-  - name: Graphiti
-    repo: getzep/graphiti
-    description: Framework for building real-time, temporally aware knowledge graphs that give AI agents evolving memory, developed by Zep.
-    tagline: Temporal knowledge-graph memory for agents
-    tags: [agents, graph, llms, rag]
   - name: CAMEL
     repo: camel-ai/camel
     description: Research-driven multi-agent framework from the CAMEL-AI community for studying and scaling role-playing agent societies, with toolkits, memory, and data-generation pipelines.
@@ -734,6 +709,127 @@ categories:
     description: Open-source Python framework for voice agents and realtime multimodal apps, composing transports, STT, LLM, and TTS services into streaming pipelines (maintained by Daily).
     tagline: Python framework for realtime voice agents
     tags: [ai, chatbot-framework, chatbots, real-time, voice, voice-assistant]
+  - name: DeepSeek Harness
+    repo: deepseek-ai/deepseek-harness
+    description: Open-source agent harness from DeepSeek in which every part, down to the agent loop, is a replaceable plugin. Runs from a local web UI, a desktop app, the command line, or an SDK. In developer preview, with breaking changes announced.
+    tagline: DeepSeek's agent harness, built entirely from plugins
+    tags: [agent-harness, plugins, ai-agents, deepseek, typescript]
+  - name: FastMCP
+    repo: PrefectHQ/fastmcp
+    description: "Python framework for Model Context Protocol servers, clients, and interactive apps: declare a tool as a function, and its schema, validation, and documentation are generated. FastMCP 1.0 became part of the official MCP Python SDK."
+    tagline: The Pythonic way to give agents tools
+    tags: [mcp, model-context-protocol, tools, agents, python]
+- name: Agent Memory and Context
+  description: Memory and context layers that let agents remember across sessions, retrieve from private knowledge, and keep a long context affordable.
+  entries:
+  - name: Mem0
+    repo: mem0ai/mem0
+    description: Universal memory layer that gives AI agents persistent, personalized long-term memory with extraction, retrieval, and graph-backed storage.
+    tagline: Universal memory layer for agents
+    tags: [agents, ai, ai-agents, application, chatbots, chatgpt, genai, llm, long-term-memory, memory, memory-management, python, rag, state-management]
+  - name: Letta
+    repo: letta-ai/letta
+    description: Stateful agents framework from the team behind MemGPT - agents get editable long-term memory that persists across sessions, served via REST APIs with a visual development environment.
+    tagline: Stateful agents with editable long-term memory
+    tags: [agent-memory, stateful-agents, memgpt, llm, framework, rest-api, python]
+  - name: claude-mem
+    repo: thedotmack/claude-mem
+    description: Persistent memory plugin for coding agents - captures what the agent does in a session, compresses it with AI, and injects relevant context into future sessions across Claude Code, Codex, Gemini CLI, OpenCode and others.
+    tagline: Persistent compressed memory across coding-agent sessions
+    tags: [agent-memory, claude-code, context, ai-agents, plugin, developer-tools]
+  - name: Hindsight
+    repo: hindsightai/hindsight
+    description: Agent memory engine built for learning rather than plain recall - backed by a published paper and SDKs for Python and TypeScript, positioning itself as the post-RAG approach to agent memory.
+    tagline: Agent memory that learns, not just remembers
+    tags: [agent-memory, ai-memory, learning, python, typescript, agents]
+  - name: Graphiti
+    repo: getzep/graphiti
+    description: Framework for building real-time, temporally aware knowledge graphs that give AI agents evolving memory, developed by Zep.
+    tagline: Temporal knowledge-graph memory for agents
+    tags: [agents, graph, llms, rag]
+  - name: Cognee
+    repo: topoteretes/cognee
+    description: Self-hosted memory platform that turns documents, code, and conversations into a knowledge graph agents can search across sessions. Works with an LLM API key or with small local models on a CPU.
+    tagline: Self-hosted knowledge-graph memory for agents
+    tags: [agent-memory, knowledge-graph, rag, self-hosted, python]
+  - name: Supermemory
+    repo: supermemoryai/supermemory
+    description: Memory and context engine that extracts facts from conversations, keeps user profiles current, resolves contradictions, and forgets expired information. Offered as a hosted API or self-hosted with the same interface.
+    tagline: Memory API that updates and forgets facts
+    tags: [agent-memory, context, rag, self-hosted, typescript]
+  - name: OpenViking
+    repo: volcengine/OpenViking
+    description: Context database from ByteDance's Volcano Engine that keeps an agent's knowledge, memory, and skills in one virtual filesystem. Agents browse it with file commands, and people can inspect and edit what is stored.
+    tagline: Context database organized as a filesystem
+    tags: [agent-memory, context, rag, skills, python]
+  - name: MemOS
+    repo: MemTensor/MemOS
+    description: Memory operating system for LLMs and agents with one API to add, retrieve, edit, and delete graph-structured memory across text, images, and tool traces, in the cloud or on the device.
+    tagline: Unified, inspectable long-term memory for agents
+    tags: [agent-memory, long-term-memory, knowledge-graph, rag, python]
+  - name: Headroom
+    repo: headroomlabs-ai/headroom
+    description: Compresses tool outputs, logs, files, and retrieved chunks on your machine before they reach the model. The project measures 21-57% fewer input tokens on four agent scenarios, and little gain on prose.
+    tagline: Local context compression for LLM agents
+    tags: [context, token-compression, ai-agents, developer-tools, python]
+  - name: RAGFlow
+    repo: infiniflow/ragflow
+    description: Retrieval-augmented generation engine that extracts knowledge from complex documents with template-based chunking, then serves it to agents through a context engine and pre-built agent templates.
+    tagline: RAG engine grown into an agent context layer
+    tags: [rag, document-understanding, context, agents, self-hosted]
+  - name: LightRAG
+    repo: HKUDS/LightRAG
+    description: Lightweight knowledge-graph RAG framework that combines graph and vector retrieval at two levels, for detailed facts and for broader concepts, with incremental updates and deletion (EMNLP 2025).
+    tagline: Knowledge-graph RAG with dual-level retrieval
+    tags: [rag, knowledge-graph, retrieval, llm, python]
+- name: Agent Skills
+  description: Reusable skills that teach agents how to do a task, the open SKILL.md format behind them, and tools that install and train them.
+  entries:
+  - name: Agent Skills Specification
+    repo: agentskills/agentskills
+    description: "The open format for agent skills: a folder with a SKILL.md file, plus optional scripts and references, that an agent loads when a task needs it. Covers the specification and its documentation."
+    tagline: The open SKILL.md format for agents
+    tags: [skills, ai-agents, specification, open-standard]
+  - name: Anthropic Skills
+    repo: anthropics/skills
+    description: Anthropic's own skills for Claude, from document creation to web app testing and MCP server generation, published as working examples of the format.
+    tagline: Reference skills published by Anthropic
+    tags: [skills, claude, ai-agents, mcp]
+  - name: skills CLI
+    repo: vercel-labs/skills
+    description: Command-line installer for agent skills from Git repositories, URLs, or local folders. Supports Claude Code, Codex, OpenCode, Cursor, and dozens of other agents, with a lockfile to restore a project's skills.
+    tagline: One installer for skills across coding agents
+    tags: [skills, cli, package-manager, ai-agents, typescript]
+  - name: Superpowers
+    repo: obra/superpowers
+    description: "Development methodology for coding agents built from composable skills: the agent refines a spec, gets sign-off, writes a plan, then implements it test-first through reviewed subagents."
+    tagline: Spec-first, test-first skills for coding agents
+    tags: [skills, coding-agents, tdd, subagents, developer-tools]
+  - name: Agent Skills by Addy Osmani
+    repo: addyosmani/agent-skills
+    description: Engineering skills that package workflows, quality gates, and best practices for every phase of development, from spec and plan to test, review, and ship.
+    tagline: Senior-engineer workflows as agent skills
+    tags: [skills, coding-agents, code-review, developer-tools]
+  - name: Hugging Face Skills
+    repo: huggingface/skills
+    description: Skills for AI and ML tasks such as dataset creation, model training, and evaluation, built around the hf command line and the Hugging Face Hub.
+    tagline: Train, evaluate and publish models from an agent
+    tags: [skills, huggingface, fine-tuning, datasets, evaluation]
+  - name: AI Research Skills
+    repo: Orchestra-Research/AI-Research-SKILLs
+    description: Skill library that teaches agents AI research engineering, covering fine-tuning, post-training, distributed training, inference, evaluation, and paper writing.
+    tagline: Research engineering skills, from fine-tuning to papers
+    tags: [skills, ai-research, fine-tuning, distributed-training, mlops]
+  - name: Scientific Agent Skills
+    repo: K-Dense-AI/scientific-agent-skills
+    description: Skill collection for scientific work in biology, chemistry, medicine, physics, and data analysis, each one documenting a specific package, data source, or workflow for the agent.
+    tagline: Skills for scientific packages and databases
+    tags: [skills, ai-scientist, bioinformatics, data-analysis, python]
+  - name: SkillOpt
+    repo: microsoft/SkillOpt
+    description: "Trains a skill document the way a model is trained: an optimizer model turns scored runs into small edits and keeps only those that improve a held-out validation score, without touching model weights (NeurIPS 2026, Microsoft)."
+    tagline: Trains agent skills without touching model weights
+    tags: [skills, prompt-optimization, optimization, self-evolving-agents, python]
 - name: Coding Agents
   description: Ready-to-use AI agents that autonomously write, debug, refactor, and review software code.
   entries:
@@ -1971,6 +2067,41 @@ categories:
     authors: Hollmann, N., Muller, S., Purucker, L. et al.
     venue: Nature
     year: 2025
+  - name: "GEPA: Reflective Prompt Evolution Can Outperform Reinforcement Learning (2026)"
+    url: https://arxiv.org/abs/2507.19457
+    description: "Prompt optimizer that reflects on its own runs in natural language. Across six tasks it beats the GRPO reinforcement learning method by 6% on average while using up to 35x fewer rollouts."
+    tagline: Reflective prompt evolution against reinforcement learning
+    authors: Agrawal, L. A., Tan, S., Soylu, D. et al.
+    venue: ICLR 2026 (Oral)
+    year: 2026
+  - name: "SkillsBench: Benchmarking How Well Agent Skills Work Across Diverse Tasks (2026)"
+    url: https://arxiv.org/abs/2602.12670
+    description: "Benchmark of 87 tasks in 8 domains that runs agents with and without curated skills. Skills raise the average pass rate from 33.9% to 50.5%, and small focused skills beat exhaustive bundles."
+    tagline: Measures what curated skills add to an agent
+    authors: Li, X., Liu, Y., Chen, W. et al.
+    venue: NeurIPS 2026
+    year: 2026
+  - name: "SkillOpt: Executive Strategy for Self-Evolving Agent Skills (2026)"
+    url: https://arxiv.org/abs/2605.23904
+    description: "Treats a skill document as the trainable state of a frozen agent, with bounded edits, a textual learning rate, and validation gates. Best or tied in all 52 model, benchmark, and harness combinations tested."
+    tagline: Training agent skills like model weights
+    authors: Yang, Y., Gong, Z., Huang, W. et al.
+    venue: NeurIPS 2026
+    year: 2026
+  - name: "Evaluating Memory in LLM Agents via Incremental Multi-Turn Interactions (2026)"
+    url: https://arxiv.org/abs/2507.05257
+    description: "Introduces MemoryAgentBench, which tests agents with memory on four abilities: accurate retrieval, test-time learning, long-range understanding, and selective forgetting."
+    tagline: MemoryAgentBench, four core abilities of agent memory
+    authors: Hu, Y., Wang, Y., McAuley, J.
+    venue: ICLR 2026
+    year: 2026
+  - name: "TabPFN-3: Technical Report (2026)"
+    url: https://arxiv.org/abs/2605.13986
+    description: "Tabular foundation model pretrained only on synthetic data that scales to a million training rows. On TabArena one forward pass outperforms tuned and ensembled baselines."
+    tagline: Tabular foundation model at a million rows
+    authors: Grinsztajn, L., Flöge, K., Key, O. et al.
+    venue: arXiv
+    year: 2026
 - name: Related Awesome Lists
   description: Complementary awesome lists covering adjacent ML / AI topics.
   entries:

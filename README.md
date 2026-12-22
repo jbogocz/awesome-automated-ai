@@ -21,7 +21,7 @@ A curated list of tools for Automated AI/ML - from hyperparameter optimization t
 
 ### **[> Explore interactively <](https://jbogocz.github.io/awesome-automated-ai)**
 
-357 entries across 25 categories in 7 sections
+380 entries across 27 categories in 7 sections
 
 </div>
 
@@ -30,10 +30,10 @@ A curated list of tools for Automated AI/ML - from hyperparameter optimization t
 >
 > Most curated lists are a snapshot of the day someone wrote them. This one is rebuilt weekly from live GitHub data, which matters because the field moved:
 >
-> - **Foundation models replaced entire ML pipelines** - TabPFN beats tuned baselines on small tabular data in seconds ([Nature, 2025](https://www.nature.com/articles/s41586-024-08328-6)).
-> - **Autonomous AI agents** now run hundreds of ML experiments overnight without human intervention.
-> - **Prompt engineering became prompt optimization** - DSPy outperforms expert-written prompts by up to 46% ([ICLR, 2024](https://arxiv.org/abs/2310.03714)).
-> - **ML engineering itself got automated** - from data labeling to deployment to monitoring.
+> - **Foundation models took over tabular ML** - one forward pass of TabPFN-3 beats tuned, ensembled baselines and scales to a million rows ([report, 2026](https://arxiv.org/abs/2605.13986)).
+> - **Agents run the research loop** - The AI Scientist goes from idea to experiments to a reviewed paper ([Nature, 2026](https://www.nature.com/articles/s41586-026-10265-5)).
+> - **Prompt engineering became prompt optimization** - GEPA beats reinforcement learning with GRPO by 6% on average with up to 35x fewer rollouts ([ICLR, 2026](https://arxiv.org/abs/2507.19457)).
+> - **Know-how became installable** - curated skills lift agents from 33.9% to 50.5% of tasks solved ([NeurIPS, 2026](https://arxiv.org/abs/2602.12670)).
 >
 > This list covers both the classical tools that still power production ML and the new wave that is replacing them.
 
@@ -63,7 +63,9 @@ A curated list of tools for Automated AI/ML - from hyperparameter optimization t
 - [Automated Prompt Optimization](#automated-prompt-optimization) (9)
 
 **Build Agents**
-- [Agent Frameworks](#agent-frameworks) (40)
+- [Agent Frameworks](#agent-frameworks) (37)
+- [Agent Memory and Context](#agent-memory-and-context) (12)
+- [Agent Skills](#agent-skills) (9)
 - [Coding Agents](#coding-agents) (22)
 - [ML and Research Agents](#ml-and-research-agents) (17)
 
@@ -86,7 +88,7 @@ A curated list of tools for Automated AI/ML - from hyperparameter optimization t
 - [LLM Inference Runtimes](#llm-inference-runtimes) (18)
 
 **Research & Reference**
-- [Papers and Surveys](#papers-and-surveys) (31)
+- [Papers and Surveys](#papers-and-surveys) (36)
 - [Related Awesome Lists](#related-awesome-lists) (8)
 
 <!-- toc:end -->
@@ -147,7 +149,7 @@ Declarative deep learning framework supporting custom model building and LLM fin
   Activity  🟢 Dec 2026
   Release   📦 Dec 2026
   License   Apache-2.0
-  Tags      llama · fine-tuning · ml · computer-vision · natural-language-processing
+  Tags      fine-tuning · llama · ml · computer-vision · natural-language-processing
 ```
 
 </details>
@@ -801,7 +803,7 @@ Library that prepares dataframes for scikit-learn, with TableVectorizer and tabu
   Activity  🟢 Dec 2026
   Release   📦 Nov 2026
   License   BSD-3-Clause
-  Tags      data · dataframe
+  Tags      data-analysis · data-cleaning · data-preparation · dataframe
 ```
 
 </details>
@@ -1211,7 +1213,7 @@ Fine-tune LLMs, TTS, and embedding models 2x faster with 70% less VRAM through o
   Activity  🟢 Dec 2026
   Release   📦 Dec 2026
   License   Apache-2.0
-  Tags      openai · agent · llms · llama · fine-tuning
+  Tags      openai · agent · llms · fine-tuning · llama
 ```
 
 </details>
@@ -1228,7 +1230,7 @@ Unified fine-tuning framework for 100+ LLMs and VLMs with Full, LoRA, QLoRA, and
   Activity  🟢 Dec 2026
   Release   📦 May 2026
   License   Apache-2.0
-  Tags      agent · large-language-models · transformers · llama · fine-tuning
+  Tags      agent · large-language-models · fine-tuning · transformers · llama
 ```
 
 </details>
@@ -1262,7 +1264,7 @@ Transformer Reinforcement Learning with SFT, DPO, RLHF, and GRPO trainers for al
   Activity  🟢 Dec 2026
   Release   📦 Dec 2026
   License   Apache-2.0
-  Tags      transformers · fine-tuning · reinforcement-learning · huggingface · rlhf
+  Tags      fine-tuning · transformers · reinforcement-learning · huggingface · rlhf
 ```
 
 </details>
@@ -1295,7 +1297,7 @@ Standard library for parameter-efficient fine-tuning - LoRA, QLoRA, Spectrum, an
   Activity  🟢 Dec 2026
   Release   📦 Nov 2026
   License   Apache-2.0
-  Tags      transformers · fine-tuning · lora · peft · diffusion
+  Tags      fine-tuning · transformers · lora · peft · diffusion
 ```
 
 </details>
@@ -1329,7 +1331,7 @@ Trainer that turns agent execution traces into reinforcement-learning signal, op
   Activity  🟢 Dec 2026
   Release   📦 Dec 2026
   License   MIT
-  Tags      mlops · fine-tuning · reinforcement-learning · optimization
+  Tags      mlops · fine-tuning · optimization · reinforcement-learning
 ```
 
 </details>
@@ -1414,7 +1416,7 @@ Open platform for fine-tuning (SFT and RL), evaluating, and deploying open LLMs 
   Activity  🟢 Dec 2026
   Release   📦 Dec 2026
   License   Apache-2.0
-  Tags      llms · inference · llama · llm-evaluation · fine-tuning
+  Tags      llms · fine-tuning · inference · llama · llm-evaluation
 ```
 
 </details>
@@ -1431,7 +1433,7 @@ No-code GUI for fine-tuning LLMs with SFT, DPO, and RLHF, plus experiment tracki
   Activity  🟢 Dec 2026
   Release   📦 Dec 2026
   License   Apache-2.0
-  Tags      generative-ai · llama · fine-tuning · gpt · chatgpt
+  Tags      fine-tuning · generative-ai · llama · gpt · chatgpt
 ```
 
 </details>
@@ -1573,7 +1575,7 @@ PyTorch-like library for building and auto-optimizing LM workflows, with a unifi
   Activity  🟢 Nov 2026
   Release   📦 Nov 2026
   License   MIT
-  Tags      agent · generative-ai · nlp · rag · framework
+  Tags      agent · generative-ai · rag · nlp · framework
 ```
 
 </details>
@@ -1684,43 +1686,9 @@ DSPy-powered automatic prompt optimization that transforms task descriptions int
 
 ## Agent Frameworks
 
-*Libraries and SDKs for building multi-agent systems, conversational agents, tool-using agents, and agentic workflows. Also includes agent infrastructure like memory, browser control, and sandboxes.*
+*Libraries and SDKs for building multi-agent systems, conversational agents, tool-using agents, and agentic workflows. Also includes agent infrastructure like tool protocols, browser control, and sandboxes.*
 
-<details><summary>🟢 🥇 <b><a href="https://github.com/hindsightai/hindsight">Hindsight</a></b> <code>⭐ 75.8K</code> <code>↗️ +12915</code> <code>MIT</code> Agent memory that learns, not just remembers</summary>
-
-<br>
-
-Agent memory engine built for learning rather than plain recall - backed by a published paper and SDKs for Python and TypeScript, positioning itself as the post-RAG approach to agent memory.
-
-```
-  Score     91/100
-  Stars     ⭐ 75,764 (+12915 last 29d, +2540 last 8d)
-  Activity  🟢 Dec 2026
-  Release   📦 Dec 2026
-  License   MIT
-  Tags      agents · typescript · agent-memory · learning
-```
-
-</details>
-
-<details><summary>🟢 🥈 <b><a href="https://github.com/thedotmack/claude-mem">claude-mem</a></b> <code>⭐ 123.8K</code> <code>↗️ +4534</code> <code>Apache-2.0</code> Persistent compressed memory across coding-agent sessions</summary>
-
-<br>
-
-Persistent memory plugin for coding agents - captures what the agent does in a session, compresses it with AI, and injects relevant context into future sessions across Claude Code, Codex, Gemini CLI, OpenCode and others.
-
-```
-  Score     87/100
-  Stars     ⭐ 123,773 (+4534 last 29d, +858 last 8d)
-  Activity  🟢 Dec 2026
-  Release   📦 Dec 2026
-  License   Apache-2.0
-  Tags      ai-agents · developer-tools · agent-memory
-```
-
-</details>
-
-<details><summary>🟢 🥉 <b><a href="https://github.com/openclaw/openclaw">OpenClaw</a></b> <code>⭐ 396.6K</code> <code>↗️ +1511</code> <code>MIT</code> Self-hosted personal AI assistant on your channels</summary>
+<details><summary>🟢 🥇 <b><a href="https://github.com/openclaw/openclaw">OpenClaw</a></b> <code>⭐ 396.6K</code> <code>↗️ +1511</code> <code>MIT</code> Self-hosted personal AI assistant on your channels</summary>
 
 <br>
 
@@ -1737,7 +1705,7 @@ Self-hosted personal AI assistant that answers on 15+ channels you already use -
 
 </details>
 
-<details><summary>🟢 <b>4</b> <b><a href="https://github.com/NousResearch/hermes-agent">Hermes Agent</a></b> <code>⭐ 275.3K</code> <code>↗️ +9710</code> <code>Other</code> Self-improving agent that learns skills from experience</summary>
+<details><summary>🟢 🥈 <b><a href="https://github.com/NousResearch/hermes-agent">Hermes Agent</a></b> <code>⭐ 275.3K</code> <code>↗️ +9710</code> <code>Other</code> Self-improving agent that learns skills from experience</summary>
 
 <br>
 
@@ -1749,12 +1717,28 @@ Self-improving agent with a built-in learning loop - it creates skills from expe
   Activity  🟢 Dec 2026
   Release   📦 Dec 2026
   License   Other
-  Tags      agent-memory · ai-agent · assistant · skills
+  Tags      skills · agent-memory · ai-agent · assistant
 ```
 
 </details>
 
-<details><summary>🟢 <b>5</b> <b><a href="https://github.com/browser-use/browser-use">Browser Use</a></b> <code>⭐ 124.1K</code> <code>↗️ +2245</code> <code>MIT</code> LLM-driven browser automation framework</summary>
+<details><summary>🟢 🥉 <b><a href="https://github.com/deepseek-ai/deepseek-harness">DeepSeek Harness</a></b> <code>⭐ 298.5K</code> <code>MIT</code> DeepSeek's agent harness, built entirely from plugins</summary>
+
+<br>
+
+Open-source agent harness from DeepSeek in which every part, down to the agent loop, is a replaceable plugin. Runs from a local web UI, a desktop app, the command line, or an SDK. In developer preview, with breaking changes announced.
+
+```
+  Score     84/100
+  Stars     ⭐ 298,540 (n/a)
+  Activity  🟢 Dec 2026
+  License   MIT
+  Tags      ai-agents · typescript · deepseek · agent-harness
+```
+
+</details>
+
+<details><summary>🟢 <b>4</b> <b><a href="https://github.com/browser-use/browser-use">Browser Use</a></b> <code>⭐ 124.1K</code> <code>↗️ +2245</code> <code>MIT</code> LLM-driven browser automation framework</summary>
 
 <br>
 
@@ -1771,7 +1755,7 @@ Playwright-powered agent harness that makes websites accessible to LLMs so they 
 
 </details>
 
-<details><summary>🟢 <b>6</b> <b><a href="https://github.com/langchain-ai/langgraph">LangGraph</a></b> <code>⭐ 46.6K</code> <code>↗️ +1320</code> <code>MIT</code> Stateful graph runtime for agents</summary>
+<details><summary>🟢 <b>5</b> <b><a href="https://github.com/langchain-ai/langgraph">LangGraph</a></b> <code>⭐ 46.6K</code> <code>↗️ +1320</code> <code>MIT</code> Stateful graph runtime for agents</summary>
 
 <br>
 
@@ -1783,29 +1767,12 @@ LangChain's graph-based runtime for building stateful, resilient agents with che
   Activity  🟢 Dec 2026
   Release   📦 Dec 2026
   License   MIT
-  Tags      agents · openai · generative-ai · ai-agents · open-source
+  Tags      agents · openai · ai-agents · generative-ai · rag
 ```
 
 </details>
 
-<details><summary>🟢 <b>7</b> <b><a href="https://github.com/mem0ai/mem0">Mem0</a></b> <code>⭐ 70.8K</code> <code>↗️ +1440</code> <code>Apache-2.0</code> Universal memory layer for agents</summary>
-
-<br>
-
-Universal memory layer that gives AI agents persistent, personalized long-term memory with extraction, retrieval, and graph-backed storage.
-
-```
-  Score     82/100
-  Stars     ⭐ 70,813 (+1440 last 29d, +322 last 8d)
-  Activity  🟢 Dec 2026
-  Release   📦 Sep 2026
-  License   Apache-2.0
-  Tags      agents · ai-agents · chatgpt · rag · genai
-```
-
-</details>
-
-<details><summary>🟢 <b>8</b> <b><a href="https://github.com/langchain-ai/langchain">LangChain</a></b> <code>⭐ 151.1K</code> <code>↗️ +1080</code> <code>MIT</code> The original LLM framework, evolved for agents</summary>
+<details><summary>🟢 <b>6</b> <b><a href="https://github.com/langchain-ai/langchain">LangChain</a></b> <code>⭐ 151.1K</code> <code>↗️ +1080</code> <code>MIT</code> The original LLM framework, evolved for agents</summary>
 
 <br>
 
@@ -1822,7 +1789,7 @@ The framework that defined LLM application development, now an agent engineering
 
 </details>
 
-<details><summary>🟢 <b>9</b> <b><a href="https://github.com/bytedance/deer-flow">DeerFlow</a></b> <code>⭐ 86.7K</code> <code>↗️ +1031</code> <code>MIT</code> Super-agent harness with sub-agents and sandboxes</summary>
+<details><summary>🟢 <b>7</b> <b><a href="https://github.com/bytedance/deer-flow">DeerFlow</a></b> <code>⭐ 86.7K</code> <code>↗️ +1031</code> <code>MIT</code> Super-agent harness with sub-agents and sandboxes</summary>
 
 <br>
 
@@ -1834,12 +1801,12 @@ Open-source super-agent harness that orchestrates sub-agents, memory, and sandbo
   Activity  🟢 Dec 2026
   Release   📦 Nov 2026
   License   MIT
-  Tags      multi-agent · agent-memory · deep-research · sandbox · skills
+  Tags      skills · agent-memory · multi-agent · deep-research · agent-harness
 ```
 
 </details>
 
-<details><summary>🟢 <b>10</b> <b><a href="https://github.com/langflow-ai/langflow">Langflow</a></b> <code>⭐ 157.4K</code> <code>↗️ +544</code> <code>MIT</code> Visual builder for agents and workflows</summary>
+<details><summary>🟢 <b>8</b> <b><a href="https://github.com/langflow-ai/langflow">Langflow</a></b> <code>⭐ 157.4K</code> <code>↗️ +544</code> <code>MIT</code> Visual builder for agents and workflows</summary>
 
 <br>
 
@@ -1856,7 +1823,7 @@ Platform for building and deploying AI agents and workflows with a visual canvas
 
 </details>
 
-<details><summary>🟢 <b>11</b> <b><a href="https://github.com/crewAIInc/crewAI">CrewAI</a></b> <code>⭐ 62.1K</code> <code>↗️ +925</code> <code>MIT</code> Role-playing specialist agents for complex workflows</summary>
+<details><summary>🟢 <b>9</b> <b><a href="https://github.com/crewAIInc/crewAI">CrewAI</a></b> <code>⭐ 62.1K</code> <code>↗️ +925</code> <code>MIT</code> Role-playing specialist agents for complex workflows</summary>
 
 <br>
 
@@ -1873,7 +1840,7 @@ Multi-agent framework orchestrating role-playing specialist agents for complex A
 
 </details>
 
-<details><summary>🟢 <b>12</b> <b><a href="https://github.com/Mintplex-Labs/anything-llm">AnythingLLM</a></b> <code>⭐ 69.5K</code> <code>↗️ +944</code> <code>MIT</code> Local-first all-in-one agent and RAG workspace</summary>
+<details><summary>🟢 <b>10</b> <b><a href="https://github.com/Mintplex-Labs/anything-llm">AnythingLLM</a></b> <code>⭐ 69.5K</code> <code>↗️ +944</code> <code>MIT</code> Local-first all-in-one agent and RAG workspace</summary>
 
 <br>
 
@@ -1885,12 +1852,12 @@ All-in-one local-first AI workspace - chat with documents, run agents, and keep 
   Activity  🟢 Dec 2026
   Release   📦 Dec 2026
   License   MIT
-  Tags      ai-agents · rag · multimodal · self-hosted · local-ai
+  Tags      ai-agents · rag · self-hosted · multimodal · local-ai
 ```
 
 </details>
 
-<details><summary>🟢 <b>13</b> <b><a href="https://github.com/livekit/agents">LiveKit Agents</a></b> <code>⭐ 16.0K</code> <code>↗️ +658</code> <code>Apache-2.0</code> Realtime voice and video agent framework</summary>
+<details><summary>🟢 <b>11</b> <b><a href="https://github.com/livekit/agents">LiveKit Agents</a></b> <code>⭐ 16.0K</code> <code>↗️ +658</code> <code>Apache-2.0</code> Realtime voice and video agent framework</summary>
 
 <br>
 
@@ -1907,7 +1874,7 @@ Framework for building realtime voice, video, and multimodal AI agents on the Li
 
 </details>
 
-<details><summary>🟢 <b>14</b> <b><a href="https://github.com/pipecat-ai/pipecat">Pipecat</a></b> <code>⭐ 18.1K</code> <code>↗️ +665</code> <code>BSD-2-Clause</code> Python framework for realtime voice agents</summary>
+<details><summary>🟢 <b>12</b> <b><a href="https://github.com/pipecat-ai/pipecat">Pipecat</a></b> <code>⭐ 18.1K</code> <code>↗️ +665</code> <code>BSD-2-Clause</code> Python framework for realtime voice agents</summary>
 
 <br>
 
@@ -1924,7 +1891,7 @@ Open-source Python framework for voice agents and realtime multimodal apps, comp
 
 </details>
 
-<details><summary>🟢 <b>15</b> <b><a href="https://github.com/openai/openai-agents-python">OpenAI Agents SDK</a></b> <code>⭐ 31.5K</code> <code>↗️ +634</code> <code>MIT</code> OpenAI's multi-agent and voice-agent SDK</summary>
+<details><summary>🟢 <b>13</b> <b><a href="https://github.com/openai/openai-agents-python">OpenAI Agents SDK</a></b> <code>⭐ 31.5K</code> <code>↗️ +634</code> <code>MIT</code> OpenAI's multi-agent and voice-agent SDK</summary>
 
 <br>
 
@@ -1941,7 +1908,7 @@ Lightweight framework for multi-agent workflows with handoffs, guardrails, traci
 
 </details>
 
-<details><summary>🟢 <b>16</b> <b><a href="https://github.com/langgenius/dify">Dify</a></b> <code>⭐ 163.5K</code> <code>↗️ +1762</code> <code>Other</code> Visual platform for production agentic workflows</summary>
+<details><summary>🟢 <b>14</b> <b><a href="https://github.com/langgenius/dify">Dify</a></b> <code>⭐ 163.5K</code> <code>↗️ +1762</code> <code>Other</code> Visual platform for production agentic workflows</summary>
 
 <br>
 
@@ -1953,12 +1920,12 @@ Production-ready platform for building agentic workflows visually, with built-in
   Activity  🟢 Dec 2026
   Release   📦 Dec 2026
   License   Other
-  Tags      llmops · rag · orchestration · self-hosted · workflow
+  Tags      llmops · rag · self-hosted · orchestration · workflow
 ```
 
 </details>
 
-<details><summary>🟢 <b>17</b> <b><a href="https://github.com/HKUDS/nanobot">nanobot</a></b> <code>⭐ 50.9K</code> <code>↗️ +639</code> <code>MIT</code> Lightweight AI agent for tools and workflows</summary>
+<details><summary>🟢 <b>15</b> <b><a href="https://github.com/HKUDS/nanobot">nanobot</a></b> <code>⭐ 50.9K</code> <code>↗️ +639</code> <code>MIT</code> Lightweight AI agent for tools and workflows</summary>
 
 <br>
 
@@ -1975,7 +1942,7 @@ Lightweight open-source AI agent for your tools, chats, and workflows - pip-inst
 
 </details>
 
-<details><summary>🟢 <b>18</b> <b><a href="https://github.com/langchain-ai/deepagents">Deep Agents</a></b> <code>⭐ 32.1K</code> <code>↗️ +613</code> <code>MIT</code> Batteries-included long-horizon agent harness on LangGraph</summary>
+<details><summary>🟢 <b>16</b> <b><a href="https://github.com/langchain-ai/deepagents">Deep Agents</a></b> <code>⭐ 32.1K</code> <code>↗️ +613</code> <code>MIT</code> Batteries-included long-horizon agent harness on LangGraph</summary>
 
 <br>
 
@@ -1987,29 +1954,12 @@ Batteries-included, model-agnostic agent harness from LangChain, built on LangGr
   Activity  🟢 Dec 2026
   Release   📦 Dec 2026
   License   MIT
-  Tags      langchain · typescript · deepagents · langgraph
+  Tags      typescript · langchain · deepagents · langgraph
 ```
 
 </details>
 
-<details><summary>🟢 <b>19</b> <b><a href="https://github.com/getzep/graphiti">Graphiti</a></b> <code>⭐ 33.7K</code> <code>↗️ +715</code> <code>Apache-2.0</code> Temporal knowledge-graph memory for agents</summary>
-
-<br>
-
-Framework for building real-time, temporally aware knowledge graphs that give AI agents evolving memory, developed by Zep.
-
-```
-  Score     79/100
-  Stars     ⭐ 33,741 (+715 last 29d, +193 last 8d)
-  Activity  🟢 Dec 2026
-  Release   📦 Dec 2026
-  License   Apache-2.0
-  Tags      agents · llms · rag
-```
-
-</details>
-
-<details><summary>🟢 <b>20</b> <b><a href="https://github.com/pydantic/pydantic-ai">Pydantic AI</a></b> <code>⭐ 21.9K</code> <code>↗️ +513</code> <code>MIT</code> Typed agents the Pydantic way</summary>
+<details><summary>🟢 <b>17</b> <b><a href="https://github.com/pydantic/pydantic-ai">Pydantic AI</a></b> <code>⭐ 21.9K</code> <code>↗️ +513</code> <code>MIT</code> Typed agents the Pydantic way</summary>
 
 <br>
 
@@ -2026,7 +1976,7 @@ Agent framework from the Pydantic team that brings typed validation, dependency 
 
 </details>
 
-<details><summary>🟢 <b>21</b> <b><a href="https://github.com/Significant-Gravitas/AutoGPT">AutoGPT</a></b> <code>⭐ 188.7K</code> <code>↗️ +512</code> <code>Other</code> The original autonomous agent, now a platform</summary>
+<details><summary>🟢 <b>18</b> <b><a href="https://github.com/Significant-Gravitas/AutoGPT">AutoGPT</a></b> <code>⭐ 188.7K</code> <code>↗️ +512</code> <code>Other</code> The original autonomous agent, now a platform</summary>
 
 <br>
 
@@ -2043,7 +1993,7 @@ The project that ignited the autonomous-agent wave in 2023, now a full platform 
 
 </details>
 
-<details><summary>🟢 <b>22</b> <b><a href="https://github.com/run-llama/llama_index">LlamaIndex</a></b> <code>⭐ 53.3K</code> <code>↗️ +362</code> <code>MIT</code> Document agents and retrieval over private data</summary>
+<details><summary>🟢 <b>19</b> <b><a href="https://github.com/run-llama/llama_index">LlamaIndex</a></b> <code>⭐ 53.3K</code> <code>↗️ +362</code> <code>MIT</code> Document agents and retrieval over private data</summary>
 
 <br>
 
@@ -2060,7 +2010,7 @@ Framework for building document agents over private data, covering ingestion, pa
 
 </details>
 
-<details><summary>🟢 <b>23</b> <b><a href="https://github.com/huggingface/smolagents">smolagents</a></b> <code>⭐ 30.9K</code> <code>↗️ +440</code> <code>Apache-2.0</code> Barebones code-writing agents library</summary>
+<details><summary>🟢 <b>20</b> <b><a href="https://github.com/huggingface/smolagents">smolagents</a></b> <code>⭐ 30.9K</code> <code>↗️ +440</code> <code>Apache-2.0</code> Barebones code-writing agents library</summary>
 
 <br>
 
@@ -2077,7 +2027,7 @@ Hugging Face's minimalist agent library where agents reason by writing and execu
 
 </details>
 
-<details><summary>🟢 <b>24</b> <b><a href="https://github.com/google/adk-python">Google ADK for Python</a></b> <code>⭐ 22.8K</code> <code>↗️ +454</code> <code>Apache-2.0</code> Google's production agent development kit</summary>
+<details><summary>🟢 <b>21</b> <b><a href="https://github.com/google/adk-python">Google ADK for Python</a></b> <code>⭐ 22.8K</code> <code>↗️ +454</code> <code>Apache-2.0</code> Google's production agent development kit</summary>
 
 <br>
 
@@ -2094,7 +2044,7 @@ Google's code-first Python toolkit for building, evaluating, and deploying produ
 
 </details>
 
-<details><summary>🟢 <b>25</b> <b><a href="https://github.com/agno-agi/agno">Agno</a></b> <code>⭐ 43.6K</code> <code>↗️ +308</code> <code>Apache-2.0</code> Full-stack framework for building agent platforms</summary>
+<details><summary>🟢 <b>22</b> <b><a href="https://github.com/agno-agi/agno">Agno</a></b> <code>⭐ 43.6K</code> <code>↗️ +308</code> <code>Apache-2.0</code> Full-stack framework for building agent platforms</summary>
 
 <br>
 
@@ -2106,12 +2056,12 @@ Full-stack framework (formerly Phidata) for building and operating agent platfor
   Activity  🟢 Dec 2026
   Release   📦 Dec 2026
   License   Apache-2.0
-  Tags      agents · developer-tools · multi-agent · framework · agent-memory
+  Tags      agents · developer-tools · agent-memory · multi-agent · framework
 ```
 
 </details>
 
-<details><summary>🟢 <b>26</b> <b><a href="https://github.com/e2b-dev/E2B">E2B</a></b> <code>⭐ 15.3K</code> <code>↗️ +348</code> <code>Apache-2.0</code> Secure code sandboxes for agents</summary>
+<details><summary>🟢 <b>23</b> <b><a href="https://github.com/e2b-dev/E2B">E2B</a></b> <code>⭐ 15.3K</code> <code>↗️ +348</code> <code>Apache-2.0</code> Secure code sandboxes for agents</summary>
 
 <br>
 
@@ -2128,7 +2078,7 @@ Open-source secure cloud sandboxes that give AI agents isolated Linux VMs to run
 
 </details>
 
-<details><summary>🟢 <b>27</b> <b><a href="https://github.com/strands-agents/harness-sdk">Strands Agents</a></b> <code>⭐ 9.6K</code> <code>↗️ +280</code> <code>Apache-2.0</code> AWS model-driven agents SDK, 14M downloads</summary>
+<details><summary>🟢 <b>24</b> <b><a href="https://github.com/strands-agents/harness-sdk">Strands Agents</a></b> <code>⭐ 9.6K</code> <code>↗️ +280</code> <code>Apache-2.0</code> AWS model-driven agents SDK, 14M downloads</summary>
 
 <br>
 
@@ -2140,12 +2090,12 @@ Model-driven SDK that builds agents in a few lines of code - 14M+ downloads, Pyt
   Activity  🟢 Dec 2026
   Release   📦 Dec 2026
   License   Apache-2.0
-  Tags      agent · multi-agent · typescript · agents-sdk · aws
+  Tags      agent · typescript · multi-agent · agents-sdk · aws
 ```
 
 </details>
 
-<details><summary>🟢 <b>28</b> <b><a href="https://github.com/deepset-ai/haystack">Haystack</a></b> <code>⭐ 27.3K</code> <code>↗️ +215</code> <code>Apache-2.0</code> Modular pipelines for production LLM apps</summary>
+<details><summary>🟢 <b>25</b> <b><a href="https://github.com/deepset-ai/haystack">Haystack</a></b> <code>⭐ 27.3K</code> <code>↗️ +215</code> <code>Apache-2.0</code> Modular pipelines for production LLM apps</summary>
 
 <br>
 
@@ -2157,12 +2107,12 @@ Orchestration framework for production LLM applications, composing retrieval, ro
   Activity  🟢 Dec 2026
   Release   📦 Dec 2026
   License   Apache-2.0
-  Tags      agents · mcp · rag · agentic-ai · framework
+  Tags      agents · rag · mcp · agentic-ai · framework
 ```
 
 </details>
 
-<details><summary>🟢 <b>29</b> <b><a href="https://github.com/browserbase/stagehand">Stagehand</a></b> <code>⭐ 26.4K</code> <code>↗️ +262</code> <code>MIT</code> AI browser automation SDK mixing code and prompts</summary>
+<details><summary>🟢 <b>26</b> <b><a href="https://github.com/browserbase/stagehand">Stagehand</a></b> <code>⭐ 26.4K</code> <code>↗️ +262</code> <code>MIT</code> AI browser automation SDK mixing code and prompts</summary>
 
 <br>
 
@@ -2179,7 +2129,24 @@ Browserbase's SDK for AI browser automation that mixes natural-language actions 
 
 </details>
 
-<details><summary>🟢 <b>30</b> <b><a href="https://github.com/anthropics/claude-agent-sdk-python">Claude Agent SDK</a></b> <code>⭐ 8.8K</code> <code>↗️ +208</code> <code>MIT</code> Claude Code's agent loop as a library</summary>
+<details><summary>🟢 <b>27</b> <b><a href="https://github.com/PrefectHQ/fastmcp">FastMCP</a></b> <code>⭐ 29.1K</code> <code>Apache-2.0</code> The Pythonic way to give agents tools</summary>
+
+<br>
+
+Python framework for Model Context Protocol servers, clients, and interactive apps: declare a tool as a function, and its schema, validation, and documentation are generated. FastMCP 1.0 became part of the official MCP Python SDK.
+
+```
+  Score     76/100
+  Stars     ⭐ 29,081 (n/a)
+  Activity  🟢 Dec 2026
+  Release   📦 Dec 2026
+  License   Apache-2.0
+  Tags      agents · mcp · model-context-protocol
+```
+
+</details>
+
+<details><summary>🟢 <b>28</b> <b><a href="https://github.com/anthropics/claude-agent-sdk-python">Claude Agent SDK</a></b> <code>⭐ 8.8K</code> <code>↗️ +208</code> <code>MIT</code> Claude Code's agent loop as a library</summary>
 
 <br>
 
@@ -2195,7 +2162,7 @@ Anthropic's SDK for Python and TypeScript that exposes the Claude Code agent loo
 
 </details>
 
-<details><summary>🟢 <b>31</b> <b><a href="https://github.com/Fosowl/agenticSeek">AgenticSeek</a></b> <code>⭐ 27.8K</code> <code>↗️ +69</code> <code>GPL-3.0</code> Fully local autonomous agent, no API bills</summary>
+<details><summary>🟢 <b>29</b> <b><a href="https://github.com/Fosowl/agenticSeek">AgenticSeek</a></b> <code>⭐ 27.8K</code> <code>↗️ +69</code> <code>GPL-3.0</code> Fully local autonomous agent, no API bills</summary>
 
 <br>
 
@@ -2211,7 +2178,7 @@ Fully local autonomous agent - a self-hosted Manus alternative that thinks, brow
 
 </details>
 
-<details><summary>🟢 <b>32</b> <b><a href="https://github.com/mastra-ai/mastra">Mastra</a></b> <code>⭐ 30.3K</code> <code>↗️ +567</code> <code>Other</code> TypeScript agent framework with typed workflows</summary>
+<details><summary>🟢 <b>30</b> <b><a href="https://github.com/mastra-ai/mastra">Mastra</a></b> <code>⭐ 30.3K</code> <code>↗️ +567</code> <code>Other</code> TypeScript agent framework with typed workflows</summary>
 
 <br>
 
@@ -2228,7 +2195,7 @@ TypeScript framework for AI agents with typed workflows, tool calling, memory, a
 
 </details>
 
-<details><summary>🟢 <b>33</b> <b><a href="https://github.com/vercel/ai">Vercel AI SDK</a></b> <code>⭐ 28.7K</code> <code>↗️ +542</code> <code>Other</code> TypeScript toolkit for AI apps and agents</summary>
+<details><summary>🟢 <b>31</b> <b><a href="https://github.com/vercel/ai">Vercel AI SDK</a></b> <code>⭐ 28.7K</code> <code>↗️ +542</code> <code>Other</code> TypeScript toolkit for AI apps and agents</summary>
 
 <br>
 
@@ -2245,7 +2212,7 @@ TypeScript toolkit from the creators of Next.js with a unified provider API, too
 
 </details>
 
-<details><summary>🟢 <b>34</b> <b><a href="https://github.com/camel-ai/camel">CAMEL</a></b> <code>⭐ 18.2K</code> <code>↗️ +100</code> <code>Apache-2.0</code> Multi-agent framework for agent societies research</summary>
+<details><summary>🟢 <b>32</b> <b><a href="https://github.com/camel-ai/camel">CAMEL</a></b> <code>⭐ 18.2K</code> <code>↗️ +100</code> <code>Apache-2.0</code> Multi-agent framework for agent societies research</summary>
 
 <br>
 
@@ -2262,7 +2229,7 @@ Research-driven multi-agent framework from the CAMEL-AI community for studying a
 
 </details>
 
-<details><summary>🟢 <b>35</b> <b><a href="https://github.com/microsoft/agent-framework">Microsoft Agent Framework</a></b> <code>⭐ 451</code> <code>↗️ +448</code> <code>MIT</code> Unified Semantic Kernel plus AutoGen successor</summary>
+<details><summary>🟢 <b>33</b> <b><a href="https://github.com/microsoft/agent-framework">Microsoft Agent Framework</a></b> <code>⭐ 451</code> <code>↗️ +448</code> <code>MIT</code> Unified Semantic Kernel plus AutoGen successor</summary>
 
 <br>
 
@@ -2279,7 +2246,7 @@ Unified 1.0 SDK (April 2026) that merges Semantic Kernel and AutoGen into a sing
 
 </details>
 
-<details><summary>🟢 <b>36</b> <b><a href="https://github.com/ag2ai/ag2">AG2</a></b> <code>⭐ 5.1K</code> <code>↗️ +57</code> <code>Apache-2.0</code> Community fork of AutoGen for multi-agent systems</summary>
+<details><summary>🟢 <b>34</b> <b><a href="https://github.com/ag2ai/ag2">AG2</a></b> <code>⭐ 5.1K</code> <code>↗️ +57</code> <code>Apache-2.0</code> Community fork of AutoGen for multi-agent systems</summary>
 
 <br>
 
@@ -2296,24 +2263,7 @@ Community-governed open-source fork of AutoGen, led by its original creators, fo
 
 </details>
 
-<details><summary>🟡 <b>37</b> <b><a href="https://github.com/letta-ai/letta">Letta</a></b> <code>⭐ 25.8K</code> <code>↗️ +278</code> <code>Apache-2.0</code> Stateful agents with editable long-term memory</summary>
-
-<br>
-
-Stateful agents framework from the team behind MemGPT - agents get editable long-term memory that persists across sessions, served via REST APIs with a visual development environment. **Quiet - minimal recent development.**
-
-```
-  Score     68/100
-  Stars     ⭐ 25,798 (+278 last 29d, +58 last 8d)
-  Activity  🟡 Oct 2026
-  Release   📦 May 2026
-  License   Apache-2.0
-  Tags      framework · agent-memory · rest-api
-```
-
-</details>
-
-<details><summary>🟡 <b>38</b> <b><a href="https://github.com/microsoft/magentic-ui">Magentic-UI</a></b> <code>⭐ 10.1K</code> <code>↗️ +24</code> <code>MIT</code> Human-in-the-loop web agent prototype</summary>
+<details><summary>🟡 <b>35</b> <b><a href="https://github.com/microsoft/magentic-ui">Magentic-UI</a></b> <code>⭐ 10.1K</code> <code>↗️ +24</code> <code>MIT</code> Human-in-the-loop web agent prototype</summary>
 
 <br>
 
@@ -2362,6 +2312,374 @@ Microsoft Research prototype for a human-centered web agent with co-planning, ac
   Release   📦 Jun 2026
   License   -
   Tags      developer-tools · self-hosted · ai-runtime · sandbox
+```
+
+</details>
+
+
+**[⬆ Back to Contents](#contents)**
+
+## Agent Memory and Context
+
+*Memory and context layers that let agents remember across sessions, retrieve from private knowledge, and keep a long context affordable.*
+
+<details><summary>🟢 🥇 <b><a href="https://github.com/hindsightai/hindsight">Hindsight</a></b> <code>⭐ 75.8K</code> <code>↗️ +12915</code> <code>MIT</code> Agent memory that learns, not just remembers</summary>
+
+<br>
+
+Agent memory engine built for learning rather than plain recall - backed by a published paper and SDKs for Python and TypeScript, positioning itself as the post-RAG approach to agent memory.
+
+```
+  Score     91/100
+  Stars     ⭐ 75,764 (+12915 last 29d, +2540 last 8d)
+  Activity  🟢 Dec 2026
+  Release   📦 Dec 2026
+  License   MIT
+  Tags      agents · typescript · agent-memory · learning
+```
+
+</details>
+
+<details><summary>🟢 🥈 <b><a href="https://github.com/thedotmack/claude-mem">claude-mem</a></b> <code>⭐ 123.8K</code> <code>↗️ +4534</code> <code>Apache-2.0</code> Persistent compressed memory across coding-agent sessions</summary>
+
+<br>
+
+Persistent memory plugin for coding agents - captures what the agent does in a session, compresses it with AI, and injects relevant context into future sessions across Claude Code, Codex, Gemini CLI, OpenCode and others.
+
+```
+  Score     87/100
+  Stars     ⭐ 123,773 (+4534 last 29d, +858 last 8d)
+  Activity  🟢 Dec 2026
+  Release   📦 Dec 2026
+  License   Apache-2.0
+  Tags      ai-agents · developer-tools · agent-memory · context
+```
+
+</details>
+
+<details><summary>🟢 🥉 <b><a href="https://github.com/mem0ai/mem0">Mem0</a></b> <code>⭐ 70.8K</code> <code>↗️ +1440</code> <code>Apache-2.0</code> Universal memory layer for agents</summary>
+
+<br>
+
+Universal memory layer that gives AI agents persistent, personalized long-term memory with extraction, retrieval, and graph-backed storage.
+
+```
+  Score     82/100
+  Stars     ⭐ 70,813 (+1440 last 29d, +322 last 8d)
+  Activity  🟢 Dec 2026
+  Release   📦 Sep 2026
+  License   Apache-2.0
+  Tags      agents · ai-agents · rag · chatgpt · genai
+```
+
+</details>
+
+<details><summary>🟢 <b>4</b> <b><a href="https://github.com/headroomlabs-ai/headroom">Headroom</a></b> <code>⭐ 82.4K</code> <code>Apache-2.0</code> Local context compression for LLM agents</summary>
+
+<br>
+
+Compresses tool outputs, logs, files, and retrieved chunks on your machine before they reach the model. The project measures 21-57% fewer input tokens on four agent scenarios, and little gain on prose.
+
+```
+  Score     80/100
+  Stars     ⭐ 82,444 (n/a)
+  Activity  🟢 Dec 2026
+  Release   📦 Dec 2026
+  License   Apache-2.0
+  Tags      ai-agents · developer-tools · context
+```
+
+</details>
+
+<details><summary>🟢 <b>5</b> <b><a href="https://github.com/infiniflow/ragflow">RAGFlow</a></b> <code>⭐ 95.8K</code> <code>Apache-2.0</code> RAG engine grown into an agent context layer</summary>
+
+<br>
+
+Retrieval-augmented generation engine that extracts knowledge from complex documents with template-based chunking, then serves it to agents through a context engine and pre-built agent templates.
+
+```
+  Score     80/100
+  Stars     ⭐ 95,783 (n/a)
+  Activity  🟢 Dec 2026
+  Release   📦 Dec 2026
+  License   Apache-2.0
+  Tags      agents · rag · self-hosted · context
+```
+
+</details>
+
+<details><summary>🟢 <b>6</b> <b><a href="https://github.com/getzep/graphiti">Graphiti</a></b> <code>⭐ 33.7K</code> <code>↗️ +715</code> <code>Apache-2.0</code> Temporal knowledge-graph memory for agents</summary>
+
+<br>
+
+Framework for building real-time, temporally aware knowledge graphs that give AI agents evolving memory, developed by Zep.
+
+```
+  Score     79/100
+  Stars     ⭐ 33,741 (+715 last 29d, +193 last 8d)
+  Activity  🟢 Dec 2026
+  Release   📦 Dec 2026
+  License   Apache-2.0
+  Tags      agents · llms · rag
+```
+
+</details>
+
+<details><summary>🟢 <b>7</b> <b><a href="https://github.com/topoteretes/cognee">Cognee</a></b> <code>⭐ 34.1K</code> <code>Apache-2.0</code> Self-hosted knowledge-graph memory for agents</summary>
+
+<br>
+
+Self-hosted memory platform that turns documents, code, and conversations into a knowledge graph agents can search across sessions. Works with an LLM API key or with small local models on a CPU.
+
+```
+  Score     77/100
+  Stars     ⭐ 34,128 (n/a)
+  Activity  🟢 Dec 2026
+  Release   📦 Dec 2026
+  License   Apache-2.0
+  Tags      rag · agent-memory · self-hosted · knowledge-graph
+```
+
+</details>
+
+<details><summary>🟢 <b>8</b> <b><a href="https://github.com/HKUDS/LightRAG">LightRAG</a></b> <code>⭐ 41.3K</code> <code>MIT</code> Knowledge-graph RAG with dual-level retrieval</summary>
+
+<br>
+
+Lightweight knowledge-graph RAG framework that combines graph and vector retrieval at two levels, for detailed facts and for broader concepts, with incremental updates and deletion (EMNLP 2025).
+
+```
+  Score     77/100
+  Stars     ⭐ 41,262 (n/a)
+  Activity  🟢 Dec 2026
+  Release   📦 Dec 2026
+  License   MIT
+  Tags      rag · knowledge-graph
+```
+
+</details>
+
+<details><summary>🟢 <b>9</b> <b><a href="https://github.com/supermemoryai/supermemory">Supermemory</a></b> <code>⭐ 32.3K</code> <code>MIT</code> Memory API that updates and forgets facts</summary>
+
+<br>
+
+Memory and context engine that extracts facts from conversations, keeps user profiles current, resolves contradictions, and forgets expired information. Offered as a hosted API or self-hosted with the same interface.
+
+```
+  Score     76/100
+  Stars     ⭐ 32,287 (n/a)
+  Activity  🟢 Dec 2026
+  Release   📦 Oct 2026
+  License   MIT
+  Tags      rag · typescript · agent-memory · self-hosted · context
+```
+
+</details>
+
+<details><summary>🟢 <b>10</b> <b><a href="https://github.com/volcengine/OpenViking">OpenViking</a></b> <code>⭐ 44.0K</code> <code>AGPL-3.0</code> Context database organized as a filesystem</summary>
+
+<br>
+
+Context database from ByteDance's Volcano Engine that keeps an agent's knowledge, memory, and skills in one virtual filesystem. Agents browse it with file commands, and people can inspect and edit what is stored.
+
+```
+  Score     76/100
+  Stars     ⭐ 43,957 (n/a)
+  Activity  🟢 Dec 2026
+  Release   📦 Dec 2026
+  License   AGPL-3.0
+  Tags      rag · skills · agent-memory · context
+```
+
+</details>
+
+<details><summary>🟢 <b>11</b> <b><a href="https://github.com/MemTensor/MemOS">MemOS</a></b> <code>⭐ 12.7K</code> <code>Apache-2.0</code> Unified, inspectable long-term memory for agents</summary>
+
+<br>
+
+Memory operating system for LLMs and agents with one API to add, retrieve, edit, and delete graph-structured memory across text, images, and tool traces, in the cloud or on the device.
+
+```
+  Score     73/100
+  Stars     ⭐ 12,680 (n/a)
+  Activity  🟢 Dec 2026
+  Release   📦 Nov 2026
+  License   Apache-2.0
+  Tags      rag · agent-memory · knowledge-graph · long-term-memory
+```
+
+</details>
+
+<details><summary>🟡 <b>12</b> <b><a href="https://github.com/letta-ai/letta">Letta</a></b> <code>⭐ 25.8K</code> <code>↗️ +278</code> <code>Apache-2.0</code> Stateful agents with editable long-term memory</summary>
+
+<br>
+
+Stateful agents framework from the team behind MemGPT - agents get editable long-term memory that persists across sessions, served via REST APIs with a visual development environment. **Quiet - minimal recent development.**
+
+```
+  Score     68/100
+  Stars     ⭐ 25,798 (+278 last 29d, +58 last 8d)
+  Activity  🟡 Oct 2026
+  Release   📦 May 2026
+  License   Apache-2.0
+  Tags      agent-memory · framework · rest-api
+```
+
+</details>
+
+
+**[⬆ Back to Contents](#contents)**
+
+## Agent Skills
+
+*Reusable skills that teach agents how to do a task, the open SKILL.md format behind them, and tools that install and train them.*
+
+<details><summary>🟢 🥇 <b><a href="https://github.com/obra/superpowers">Superpowers</a></b> <code>⭐ 342.0K</code> <code>MIT</code> Spec-first, test-first skills for coding agents</summary>
+
+<br>
+
+Development methodology for coding agents built from composable skills: the agent refines a spec, gets sign-off, writes a plan, then implements it test-first through reviewed subagents.
+
+```
+  Score     85/100
+  Stars     ⭐ 342,009 (n/a)
+  Activity  🟢 Dec 2026
+  Release   📦 Dec 2026
+  License   MIT
+  Tags      developer-tools · skills · coding-agents
+```
+
+</details>
+
+<details><summary>🟢 🥈 <b><a href="https://github.com/addyosmani/agent-skills">Agent Skills by Addy Osmani</a></b> <code>⭐ 126.1K</code> <code>MIT</code> Senior-engineer workflows as agent skills</summary>
+
+<br>
+
+Engineering skills that package workflows, quality gates, and best practices for every phase of development, from spec and plan to test, review, and ship.
+
+```
+  Score     81/100
+  Stars     ⭐ 126,147 (n/a)
+  Activity  🟢 Dec 2026
+  Release   📦 Dec 2026
+  License   MIT
+  Tags      developer-tools · skills · coding-agents
+```
+
+</details>
+
+<details><summary>🟢 🥉 <b><a href="https://github.com/K-Dense-AI/scientific-agent-skills">Scientific Agent Skills</a></b> <code>⭐ 61.3K</code> <code>MIT</code> Skills for scientific packages and databases</summary>
+
+<br>
+
+Skill collection for scientific work in biology, chemistry, medicine, physics, and data analysis, each one documenting a specific package, data source, or workflow for the agent.
+
+```
+  Score     79/100
+  Stars     ⭐ 61,312 (n/a)
+  Activity  🟢 Dec 2026
+  Release   📦 Oct 2026
+  License   MIT
+  Tags      skills · data-analysis · ai-scientist
+```
+
+</details>
+
+<details><summary>🟢 <b>4</b> <b><a href="https://github.com/vercel-labs/skills">skills CLI</a></b> <code>⭐ 44.6K</code> <code>MIT</code> One installer for skills across coding agents</summary>
+
+<br>
+
+Command-line installer for agent skills from Git repositories, URLs, or local folders. Supports Claude Code, Codex, OpenCode, Cursor, and dozens of other agents, with a lockfile to restore a project's skills.
+
+```
+  Score     77/100
+  Stars     ⭐ 44,612 (n/a)
+  Activity  🟢 Dec 2026
+  Release   📦 Dec 2026
+  License   MIT
+  Tags      ai-agents · skills · cli · typescript
+```
+
+</details>
+
+<details><summary>🟢 <b>5</b> <b><a href="https://github.com/microsoft/SkillOpt">SkillOpt</a></b> <code>⭐ 20.2K</code> <code>MIT</code> Trains agent skills without touching model weights</summary>
+
+<br>
+
+Trains a skill document the way a model is trained: an optimizer model turns scored runs into small edits and keeps only those that improve a held-out validation score, without touching model weights (NeurIPS 2026, Microsoft).
+
+```
+  Score     75/100
+  Stars     ⭐ 20,226 (n/a)
+  Activity  🟢 Dec 2026
+  Release   📦 Jul 2026
+  License   MIT
+  Tags      skills · optimization · prompt-optimization
+```
+
+</details>
+
+<details><summary>🟢 <b>6</b> <b><a href="https://github.com/anthropics/skills">Anthropic Skills</a></b> <code>⭐ 210.7K</code> Reference skills published by Anthropic</summary>
+
+<br>
+
+Anthropic's own skills for Claude, from document creation to web app testing and MCP server generation, published as working examples of the format.
+
+```
+  Score     74/100
+  Stars     ⭐ 210,691 (n/a)
+  Activity  🟢 Dec 2026
+  License   -
+  Tags      ai-agents · mcp · skills · claude
+```
+
+</details>
+
+<details><summary>🟢 <b>7</b> <b><a href="https://github.com/huggingface/skills">Hugging Face Skills</a></b> <code>⭐ 11.5K</code> <code>Apache-2.0</code> Train, evaluate and publish models from an agent</summary>
+
+<br>
+
+Skills for AI and ML tasks such as dataset creation, model training, and evaluation, built around the hf command line and the Hugging Face Hub.
+
+```
+  Score     73/100
+  Stars     ⭐ 11,548 (n/a)
+  Activity  🟢 Dec 2026
+  License   Apache-2.0
+  Tags      evaluation · fine-tuning · skills · huggingface · datasets
+```
+
+</details>
+
+<details><summary>🟡 <b>8</b> <b><a href="https://github.com/agentskills/agentskills">Agent Skills Specification</a></b> <code>⭐ 28.3K</code> <code>Apache-2.0</code> The open SKILL.md format for agents</summary>
+
+<br>
+
+The open format for agent skills: a folder with a SKILL.md file, plus optional scripts and references, that an agent loads when a task needs it. Covers the specification and its documentation. **Quiet - minimal recent development.**
+
+```
+  Score     67/100
+  Stars     ⭐ 28,343 (n/a)
+  Activity  🟡 Nov 2026
+  License   Apache-2.0
+  Tags      ai-agents · skills
+```
+
+</details>
+
+<details><summary>🟡 <b>9</b> <b><a href="https://github.com/Orchestra-Research/AI-Research-SKILLs">AI Research Skills</a></b> <code>⭐ 15.4K</code> <code>MIT</code> Research engineering skills, from fine-tuning to papers</summary>
+
+<br>
+
+Skill library that teaches agents AI research engineering, covering fine-tuning, post-training, distributed training, inference, evaluation, and paper writing. **Quiet - no commits for 6+ months.**
+
+```
+  Score     67/100
+  Stars     ⭐ 15,369 (n/a)
+  Activity  🟡 Jun 2026
+  Release   📦 Jun 2026
+  License   MIT
+  Tags      mlops · fine-tuning · skills · distributed-training
 ```
 
 </details>
@@ -2452,7 +2770,7 @@ Open-source platform for AI software development agents with a CLI, local GUI, S
   Activity  🟢 Dec 2026
   Release   📦 Dec 2026
   License   MIT
-  Tags      openai · agent · artificial-intelligence · developer-tools · gpt
+  Tags      openai · agent · developer-tools · artificial-intelligence · gpt
 ```
 
 </details>
@@ -2469,7 +2787,7 @@ Local, extensible AI agent that handles complex engineering tasks end-to-end via
   Activity  🟢 Dec 2026
   Release   📦 Dec 2026
   License   Apache-2.0
-  Tags      agent · mcp
+  Tags      agent · mcp · model-context-protocol
 ```
 
 </details>
@@ -2520,7 +2838,7 @@ Terminal coding agent from the Qwen team, adapted for Qwen3-Coder models with pa
   Activity  🟢 Dec 2026
   Release   📦 Dec 2026
   License   Apache-2.0
-  Tags      developer-tools · mcp · cli · qwen · coding-agent
+  Tags      developer-tools · mcp · cli · typescript · qwen
 ```
 
 </details>
@@ -2588,7 +2906,7 @@ Terminal-native coding agent with the signature glamorous TUI - model-agnostic, 
   Activity  🟢 Dec 2026
   Release   📦 Dec 2026
   License   Other
-  Tags      mcp · agentic-ai · cli · coding-agent · terminal
+  Tags      mcp · cli · agentic-ai · coding-agent · terminal
 ```
 
 </details>
@@ -2917,7 +3235,7 @@ ML engineering agent that runs tree search over generated solution scripts; the 
   Activity  🟢 Nov 2026
   Release   📦 Nov 2025
   License   MIT
-  Tags      automated-machine-learning · ai-agents · autonomous-agents
+  Tags      ai-agents · automated-machine-learning · autonomous-agents
 ```
 
 </details>
@@ -3059,7 +3377,7 @@ Test and red-team LLM applications with automated evaluations, CI/CD integration
   Activity  🟢 Dec 2026
   Release   📦 Dec 2026
   License   MIT
-  Tags      llmops · evaluation · llm-evaluation · prompt-engineering · rag
+  Tags      llmops · evaluation · rag · llm-evaluation · prompt-engineering
 ```
 
 </details>
@@ -3161,7 +3479,7 @@ OpenTelemetry-based tracing and evaluation for RAG and agent workflows with buil
   Activity  🟢 Dec 2026
   Release   📦 Dec 2026
   License   MIT
-  Tags      llmops · llms · llm-evaluation · ai-agents · neural-networks
+  Tags      llmops · llms · ai-agents · llm-evaluation · neural-networks
 ```
 
 </details>
@@ -3263,7 +3581,7 @@ AutoML-style framework for RAG optimization that automatically finds the best re
   Activity  🟢 Dec 2026
   Release   📦 Dec 2026
   License   Apache-2.0
-  Tags      automl · evaluation · llm-evaluation · open-source · rag
+  Tags      automl · evaluation · rag · llm-evaluation · open-source
 ```
 
 </details>
@@ -3439,7 +3757,7 @@ AI gateway for intelligent routing, caching, load balancing, and fallbacks acros
   Activity  🟡 May 2026
   Release   📦 Jan 2026
   License   MIT
-  Tags      openai · llmops · llms · generative-ai · hacktoberfest
+  Tags      openai · llmops · llms · generative-ai · mcp
 ```
 
 </details>
@@ -4181,7 +4499,7 @@ Data processing system for foundation models with 200+ operators for filtering, 
   Activity  🟢 Dec 2026
   Release   📦 Dec 2026
   License   Apache-2.0
-  Tags      llms · large-language-models · foundation-models · data · synthetic-data
+  Tags      llms · large-language-models · foundation-models · data-analysis · synthetic-data
 ```
 
 </details>
@@ -4198,7 +4516,7 @@ One-line data quality profiling and exploratory analysis for Pandas and Spark Da
   Activity  🟢 Nov 2026
   Release   📦 Sep 2026
   License   MIT
-  Tags      hacktoberfest · data-quality · data-analysis · exploratory-data-analysis · jupyter-notebook
+  Tags      hacktoberfest · data-analysis · data-quality · exploratory-data-analysis · jupyter-notebook
 ```
 
 </details>
@@ -4391,7 +4709,7 @@ Open-source toolkit for curating and refining visual datasets, with automated la
   Activity  🟢 Dec 2026
   Release   📦 Sep 2026
   License   Apache-2.0
-  Tags      artificial-intelligence · developer-tools · computer-vision · data-quality · object-detection
+  Tags      developer-tools · artificial-intelligence · computer-vision · data-quality · object-detection
 ```
 
 </details>
@@ -4442,7 +4760,7 @@ Data-centric AI toolkit for finding and fixing label errors, outliers, and data 
   Activity  🟡 Jan 2026
   Release   📦 Jan 2026
   License   Apache-2.0
-  Tags      data-quality · anomaly-detection · exploratory-data-analysis · annotation · data-cleaning
+  Tags      data-quality · anomaly-detection · datasets · exploratory-data-analysis · annotation
 ```
 
 </details>
@@ -4495,7 +4813,7 @@ Programmatic labeling via weak supervision - write labeling functions instead of
   Activity  🔴 Aug 2025 - unmaintained 12+ months
   Release   📦 Mar 2025
   License   Apache-2.0
-  Tags      mlops · nlp · developer-tools · langchain · natural-language-processing
+  Tags      mlops · developer-tools · nlp · langchain · natural-language-processing
 ```
 
 </details>
@@ -4572,7 +4890,7 @@ Synthetic Data Vault with multiple generative models (GaussianCopula, CTGAN, TVA
   Activity  🔴 Dec 2025 - unmaintained 12+ months
   Release   📦 Jan 2025
   License   Apache-2.0
-  Tags      openai · llms · synthetic-data · huggingface · rlhf
+  Tags      openai · llms · huggingface · synthetic-data · rlhf
 ```
 
 </details>
@@ -4605,7 +4923,7 @@ Synthetic Data Vault with multiple generative models (GaussianCopula, CTGAN, TVA
   Activity  🔴 Feb 2025 - unmaintained 12+ months
   Release   📦 Feb 2025
   License   MIT
-  Tags      openai · llmops · llms · transformers · fine-tuning
+  Tags      openai · llmops · llms · fine-tuning · transformers
 ```
 
 </details>
@@ -4782,7 +5100,7 @@ End-to-end model optimization automating fine-tuning, conversion, quantization, 
   Activity  🟢 Dec 2026
   Release   📦 Jun 2026
   License   MIT
-  Tags      inference · fine-tuning · quantization · optimization · model-compression
+  Tags      fine-tuning · inference · quantization · optimization · model-compression
 ```
 
 </details>
@@ -4874,7 +5192,7 @@ Unified AI compute engine for distributed training, tuning, and model serving wi
   Activity  🟢 Dec 2026
   Release   📦 Dec 2026
   License   Apache-2.0
-  Tags      hyperparameter-optimization · large-language-models · tensorflow · reinforcement-learning · optimization
+  Tags      hyperparameter-optimization · large-language-models · tensorflow · optimization · reinforcement-learning
 ```
 
 </details>
@@ -5287,7 +5605,7 @@ Minimal, high-performance Python framework for AI model serving (Lightning AI).
   Activity  🟢 Dec 2026
   Release   📦 Sep 2026
   License   Apache-2.0
-  Tags      artificial-intelligence · developer-tools · serving · api · rest-api
+  Tags      developer-tools · artificial-intelligence · serving · api · rest-api
 ```
 
 </details>
@@ -5615,7 +5933,7 @@ Official inference framework for 1-bit LLMs (bitnet.cpp) with optimized CPU and 
   Activity  🔴 May 2026 - archived
   Release   📦 Jan 2025
   License   Apache-2.0
-  Tags      llmops · transformers · llama · fine-tuning · gpt
+  Tags      llmops · fine-tuning · transformers · llama · gpt
 ```
 
 </details>
@@ -6061,6 +6379,76 @@ Nature paper introducing TabPFN v2, a tabular foundation model that matches stro
 
 </details>
 
+<details><summary>📄 <b><a href="https://arxiv.org/abs/2507.19457">GEPA: Reflective Prompt Evolution Can Outperform Reinforcement Learning (2026)</a></b> Reflective prompt evolution against reinforcement learning</summary>
+
+<br>
+
+Prompt optimizer that reflects on its own runs in natural language. Across six tasks it beats the GRPO reinforcement learning method by 6% on average while using up to 35x fewer rollouts.
+
+```
+  Authors   Agrawal, L. A., Tan, S., Soylu, D. et al.
+  Venue     ICLR 2026 (Oral)
+  Year      2026
+```
+
+</details>
+
+<details><summary>📄 <b><a href="https://arxiv.org/abs/2602.12670">SkillsBench: Benchmarking How Well Agent Skills Work Across Diverse Tasks (2026)</a></b> Measures what curated skills add to an agent</summary>
+
+<br>
+
+Benchmark of 87 tasks in 8 domains that runs agents with and without curated skills. Skills raise the average pass rate from 33.9% to 50.5%, and small focused skills beat exhaustive bundles.
+
+```
+  Authors   Li, X., Liu, Y., Chen, W. et al.
+  Venue     NeurIPS 2026
+  Year      2026
+```
+
+</details>
+
+<details><summary>📄 <b><a href="https://arxiv.org/abs/2605.23904">SkillOpt: Executive Strategy for Self-Evolving Agent Skills (2026)</a></b> Training agent skills like model weights</summary>
+
+<br>
+
+Treats a skill document as the trainable state of a frozen agent, with bounded edits, a textual learning rate, and validation gates. Best or tied in all 52 model, benchmark, and harness combinations tested.
+
+```
+  Authors   Yang, Y., Gong, Z., Huang, W. et al.
+  Venue     NeurIPS 2026
+  Year      2026
+```
+
+</details>
+
+<details><summary>📄 <b><a href="https://arxiv.org/abs/2507.05257">Evaluating Memory in LLM Agents via Incremental Multi-Turn Interactions (2026)</a></b> MemoryAgentBench, four core abilities of agent memory</summary>
+
+<br>
+
+Introduces MemoryAgentBench, which tests agents with memory on four abilities: accurate retrieval, test-time learning, long-range understanding, and selective forgetting.
+
+```
+  Authors   Hu, Y., Wang, Y., McAuley, J.
+  Venue     ICLR 2026
+  Year      2026
+```
+
+</details>
+
+<details><summary>📄 <b><a href="https://arxiv.org/abs/2605.13986">TabPFN-3: Technical Report (2026)</a></b> Tabular foundation model at a million rows</summary>
+
+<br>
+
+Tabular foundation model pretrained only on synthetic data that scales to a million training rows. On TabArena one forward pass outperforms tuned and ensembled baselines.
+
+```
+  Authors   Grinsztajn, L., Flöge, K., Key, O. et al.
+  Venue     arXiv
+  Year      2026
+```
+
+</details>
+
 
 **[⬆ Back to Contents](#contents)**
 
@@ -6232,6 +6620,7 @@ Ranked list of Python ML libraries scored on project quality across dozens of ca
 <summary><b>Foundation Models for Data</b></summary>
 
 - [Accurate Predictions on Small Data with a Tabular Foundation Model](https://www.nature.com/articles/s41586-024-08328-6) - TabPFN v2 achieving 100% win rate against default XGBoost on small datasets (2024, Nature).
+- [TabPFN-3: Technical Report](https://arxiv.org/abs/2605.13986) - One forward pass beating tuned and ensembled baselines on TabArena, scaling to a million training rows (2026).
 - [TabPFN-2.5: Advancing the State of the Art](https://arxiv.org/abs/2511.08667) - Scaling to 50K data points with 87% win rate against XGBoost (2025).
 - [TabM: Advancing Tabular Deep Learning with Parameter-Efficient Ensembling](https://proceedings.iclr.cc/paper_files/paper/2025/hash/c1ba41c694834aeef91ae161711d4939-Abstract-Conference.html) - BatchEnsemble-based MLP achieving top tabular deep learning performance (2025, ICLR).
 - [TABULA-8B: Large Scale Transfer Learning for Tabular Data](https://arxiv.org/abs/2406.12031) - Fine-tuned Llama 3-8B on 2.1B table rows surpassing XGBoost and TabPFN in zero/few-shot settings (2024, NeurIPS).
@@ -6244,6 +6633,7 @@ Ranked list of Python ML libraries scored on project quality across dozens of ca
 <details>
 <summary><b>Automated Prompt Optimization</b></summary>
 
+- [GEPA: Reflective Prompt Evolution Can Outperform Reinforcement Learning](https://arxiv.org/abs/2507.19457) - Natural-language reflection beating GRPO by 6% on average with up to 35x fewer rollouts (2026, ICLR Oral).
 - [DSPy: Compiling Declarative Language Model Calls](https://arxiv.org/abs/2310.03714) - Programming framework where GPT-3.5 with DSPy outperforms expert prompts by up to 46% (2024, ICLR).
 - [TextGrad: Automatic Differentiation via Text](https://arxiv.org/abs/2406.07496) - Backpropagating textual feedback to optimize compound AI systems (2024, Nature).
 - [MIPRO: Multi-Stage LM Program Optimization](https://arxiv.org/abs/2406.11695) - Data-aware instruction generation using Bayesian Optimization for multi-stage pipelines (2024).
@@ -6269,8 +6659,19 @@ Ranked list of Python ML libraries scored on project quality across dozens of ca
 </details>
 
 <details>
+<summary><b>Agent Memory and Skills</b></summary>
+
+- [SkillsBench: Benchmarking How Well Agent Skills Work Across Diverse Tasks](https://arxiv.org/abs/2602.12670) - Curated skills raising the average pass rate from 33.9% to 50.5% across 87 tasks (2026, NeurIPS).
+- [SkillOpt: Executive Strategy for Self-Evolving Agent Skills](https://arxiv.org/abs/2605.23904) - Training a skill document with bounded edits and validation gates while the model stays frozen (2026, NeurIPS).
+- [Evaluating Memory in LLM Agents via Incremental Multi-Turn Interactions](https://arxiv.org/abs/2507.05257) - MemoryAgentBench, testing retrieval, test-time learning, long-range understanding, and selective forgetting (2026, ICLR).
+- [SoK: Agentic Skills](https://arxiv.org/abs/2602.20867) - Seven design patterns for how skills are packaged, executed, and distributed (2026).
+
+</details>
+
+<details>
 <summary><b>Automated Data Science Agents</b></summary>
 
+- [Towards End-to-End Automation of AI Research](https://www.nature.com/articles/s41586-026-10265-5) - The AI Scientist in Nature, automating ideas, experiments, writing, and review (2026, Nature).
 - [The AI Scientist: Fully Automated Scientific Discovery](https://arxiv.org/abs/2408.06292) - First system automating the full research lifecycle from ideation to paper writing (2024, Sakana AI).
 - [Data Interpreter: An LLM Agent for Data Science](https://arxiv.org/abs/2402.18679) - Hierarchical graph modeling achieving 0.95 on ML tasks, up from 0.86 baseline (2025, ACL Findings).
 - [AIDE: AI-Driven Exploration in the Space of Code](https://arxiv.org/abs/2502.13138) - Tree-search ML agent outperforming 50% of human Kaggle competitors (2025).

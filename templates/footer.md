@@ -27,6 +27,7 @@
 <summary><b>Foundation Models for Data</b></summary>
 
 - [Accurate Predictions on Small Data with a Tabular Foundation Model](https://www.nature.com/articles/s41586-024-08328-6) - TabPFN v2 achieving 100% win rate against default XGBoost on small datasets (2024, Nature).
+- [TabPFN-3: Technical Report](https://arxiv.org/abs/2605.13986) - One forward pass beating tuned and ensembled baselines on TabArena, scaling to a million training rows (2026).
 - [TabPFN-2.5: Advancing the State of the Art](https://arxiv.org/abs/2511.08667) - Scaling to 50K data points with 87% win rate against XGBoost (2025).
 - [TabM: Advancing Tabular Deep Learning with Parameter-Efficient Ensembling](https://proceedings.iclr.cc/paper_files/paper/2025/hash/c1ba41c694834aeef91ae161711d4939-Abstract-Conference.html) - BatchEnsemble-based MLP achieving top tabular deep learning performance (2025, ICLR).
 - [TABULA-8B: Large Scale Transfer Learning for Tabular Data](https://arxiv.org/abs/2406.12031) - Fine-tuned Llama 3-8B on 2.1B table rows surpassing XGBoost and TabPFN in zero/few-shot settings (2024, NeurIPS).
@@ -39,6 +40,7 @@
 <details>
 <summary><b>Automated Prompt Optimization</b></summary>
 
+- [GEPA: Reflective Prompt Evolution Can Outperform Reinforcement Learning](https://arxiv.org/abs/2507.19457) - Natural-language reflection beating GRPO by 6% on average with up to 35x fewer rollouts (2026, ICLR Oral).
 - [DSPy: Compiling Declarative Language Model Calls](https://arxiv.org/abs/2310.03714) - Programming framework where GPT-3.5 with DSPy outperforms expert prompts by up to 46% (2024, ICLR).
 - [TextGrad: Automatic Differentiation via Text](https://arxiv.org/abs/2406.07496) - Backpropagating textual feedback to optimize compound AI systems (2024, Nature).
 - [MIPRO: Multi-Stage LM Program Optimization](https://arxiv.org/abs/2406.11695) - Data-aware instruction generation using Bayesian Optimization for multi-stage pipelines (2024).
@@ -64,8 +66,19 @@
 </details>
 
 <details>
+<summary><b>Agent Memory and Skills</b></summary>
+
+- [SkillsBench: Benchmarking How Well Agent Skills Work Across Diverse Tasks](https://arxiv.org/abs/2602.12670) - Curated skills raising the average pass rate from 33.9% to 50.5% across 87 tasks (2026, NeurIPS).
+- [SkillOpt: Executive Strategy for Self-Evolving Agent Skills](https://arxiv.org/abs/2605.23904) - Training a skill document with bounded edits and validation gates while the model stays frozen (2026, NeurIPS).
+- [Evaluating Memory in LLM Agents via Incremental Multi-Turn Interactions](https://arxiv.org/abs/2507.05257) - MemoryAgentBench, testing retrieval, test-time learning, long-range understanding, and selective forgetting (2026, ICLR).
+- [SoK: Agentic Skills](https://arxiv.org/abs/2602.20867) - Seven design patterns for how skills are packaged, executed, and distributed (2026).
+
+</details>
+
+<details>
 <summary><b>Automated Data Science Agents</b></summary>
 
+- [Towards End-to-End Automation of AI Research](https://www.nature.com/articles/s41586-026-10265-5) - The AI Scientist in Nature, automating ideas, experiments, writing, and review (2026, Nature).
 - [The AI Scientist: Fully Automated Scientific Discovery](https://arxiv.org/abs/2408.06292) - First system automating the full research lifecycle from ideation to paper writing (2024, Sakana AI).
 - [Data Interpreter: An LLM Agent for Data Science](https://arxiv.org/abs/2402.18679) - Hierarchical graph modeling achieving 0.95 on ML tasks, up from 0.86 baseline (2025, ACL Findings).
 - [AIDE: AI-Driven Exploration in the Space of Code](https://arxiv.org/abs/2502.13138) - Tree-search ML agent outperforming 50% of human Kaggle competitors (2025).
