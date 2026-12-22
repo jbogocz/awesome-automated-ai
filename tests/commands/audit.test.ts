@@ -105,9 +105,10 @@ describe("metadataFindings", () => {
     expect(kinds({}, meta())).toEqual([]);
   });
 
-  // LoRAX on 2026-10-19 was listed under both headings for one missing note.
-  it("files an archived repo once, under archived, not again as dead", () => {
-    expect(kinds({}, meta({ archived: true, ...STALE }))).toEqual(["archived"]);
+  // Archai on 2026-12-21: archived with no note, so its card already said so
+  // and the drift issue was reopened for nothing.
+  it("asks nothing of an archived repo without a note, whose card is written from the data", () => {
+    expect(kinds({}, meta({ archived: true, ...STALE }))).toEqual([]);
   });
 
   // Its card names the maintained alternatives from the data instead, so a

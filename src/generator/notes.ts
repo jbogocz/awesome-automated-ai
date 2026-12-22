@@ -9,8 +9,8 @@ import type { TagCorpus } from "./tags.ts";
  * both say the same thing.
  *
  * A curator's note is kept as written. Without one, the note states what the
- * status dot shows, and an entry that went dead also names the closest
- * maintained options in its own section. That is the resolution every dead
+ * status dot shows, and an entry that went dead or was archived also names the
+ * closest maintained options in its own section. That is the resolution every dead
  * entry got by hand (TPOT, EvoPrompt, AI-Researcher, Synthetic Data Kit, ...),
  * so it is written from the data instead of filing a weekly curation finding
  * for each repo that crosses the twelve-month line.
@@ -75,6 +75,8 @@ export function maintainedAlternatives(
 /** What the status dot shows, in words; one line per rule leg. */
 function statusNote(reason: StatusReason | null): string {
   switch (reason) {
+    case "archived":
+      return "Archived upstream.";
     case "stale":
     case "no-signals":
       return `Unmaintained - no commit on the default branch, release or tag for ${STALE_MONTHS}+ months.`;
@@ -101,11 +103,11 @@ export function entryNote(
   now: number = Date.now(),
 ): string {
   const note = entry.note ?? "";
-  if (rd?.archived && !note.includes("Archived")) return `Archived. ${note}`.trim();
+  if (rd?.archived && note && !note.includes("Archived")) return `Archived. ${note}`;
   if (note || !rd) return note;
   const { reason } = assessRepo(signals(rd), now);
   const base = statusNote(reason);
-  const dead = reason === "stale" || reason === "no-signals";
+  const dead = reason === "archived" || reason === "stale" || reason === "no-signals";
   if (!dead || alternatives.length === 0) return base;
   return `${base} Maintained in this section: ${joinNames(alternatives)}.`;
 }

@@ -99,6 +99,15 @@ describe("entryNote", () => {
     );
   });
 
+  // Archai's card read just "Archived." while every hand-written note for an
+  // archived repo named what to use instead.
+  it("names the maintained alternatives for an archived repo without a note", () => {
+    expect(entryNote(entry("A", "o/a"), api(1, recent, { archived: true }), ["X", "Y"], NOW)).toBe(
+      "Archived upstream. Maintained in this section: X and Y.",
+    );
+    expect(entryNote(entry("A", "o/a"), api(1, recent, { archived: true }), [], NOW)).toBe("Archived upstream.");
+  });
+
   it("writes nothing for an entry without data", () => {
     expect(entryNote(entry("A", "o/a"), undefined, ["X"], NOW)).toBe("");
   });

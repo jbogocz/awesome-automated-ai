@@ -177,17 +177,17 @@ export function metadataFindings(
     });
   }
 
-  // A note or a declared lifecycle silences this only when it tells the
-  // reader: google/automl was archived while its note said only "research
-  // code, not a supported library", and any note at all used to hide that.
-  // A repo that merely went quiet needs no decision: its card names the
-  // maintained alternatives from the data (src/generator/notes.ts).
-  const told = entry.lifecycle !== undefined || /archived/i.test(entry.note ?? "");
+  // Without a note there is nothing to decide, for an archived repo as for one
+  // that merely went quiet: its card says so and names the maintained
+  // alternatives from the data (src/generator/notes.ts). A hand-written note
+  // replaces that text, so it has to tell the reader itself: google/automl was
+  // archived while its note said only "research code, not a supported library".
+  const told = entry.lifecycle !== undefined || !entry.note || /archived/i.test(entry.note);
   if (meta.archived && !told) {
     findings.push({
       kind: "archived",
       entry: where,
-      detail: `${repo} is archived upstream and the entry does not say so`,
+      detail: `${repo} is archived upstream and the entry's note does not say so`,
     });
   }
 
