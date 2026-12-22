@@ -21,6 +21,8 @@ jobs:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           persist-credentials: false
+          # The digest compares with the last release tag.
+          fetch-depth: 0
 
       - uses: pnpm/action-setup@73e46992e05b19abd31f2f3c20e0e7370d762115 # v6.1.1
 
@@ -56,3 +58,9 @@ jobs:
 
       - name: Generate dashboard data from the committed data
         run: pnpm run site-data
+
+      - name: Build the site from it
+        run: pnpm run build-site
+
+      - name: Write the release notes the next weekly run would publish
+        run: pnpm run digest

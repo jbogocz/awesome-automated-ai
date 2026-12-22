@@ -38,15 +38,7 @@
 
 <link rel="stylesheet" href="./styles.css">
 
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "ItemList",
-  "name": "Awesome Automated AI/ML",
-  "description": "A curated catalog of tools for Automated AI/ML.",
-  "url": "https://jbogocz.github.io/awesome-automated-ai/"
-}
-</script>
+<link rel="alternate" type="application/atom+xml" title="Weekly changes" href="https://github.com/jbogocz/awesome-automated-ai/releases.atom">
 
 <script>
   // Theme bootstrap — runs before paint to avoid flash. Always stamps the
@@ -200,8 +192,8 @@
     </details>
 
     <noscript>
-      <p style="padding: 16px;">This interactive catalog requires JavaScript.
-        Browse the full list in the <a href="https://github.com/jbogocz/awesome-automated-ai#readme">README on GitHub</a>.</p>
+      <p style="padding: 16px;">The interactive catalog requires JavaScript.
+        The category pages below and the <a href="https://github.com/jbogocz/awesome-automated-ai#readme">README on GitHub</a> do not.</p>
     </noscript>
 
     <div class="stream" id="stream">
@@ -211,6 +203,9 @@
       <div class="loading-skeleton" style="width: 75%;"></div>
       <div class="loading-skeleton" style="width: 65%;"></div>
     </div>
+
+    <!-- Links to the category pages, filled in by src/commands/build-site.ts. -->
+    <!-- build:browse -->
   </main>
 
 </div>

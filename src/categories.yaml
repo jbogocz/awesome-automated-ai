@@ -170,7 +170,7 @@ categories:
       - Safety research papers (see Papers and Surveys).
     examples: [DeepEval, Promptfoo, lm-evaluation-harness, RAGAS]
 
-  - id: llm-routing-and-selection
+  - id: llm-gateways-and-routers
     name: LLM Gateways and Routers
     section: Evaluate & Monitor AI
     description: Gateways and routers that proxy, load-balance, cache, and intelligently select between LLM providers - unifying model access, controlling cost, and improving reliability.

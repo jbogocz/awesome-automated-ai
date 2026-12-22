@@ -834,6 +834,34 @@
     max-width: 68ch;
   }
 
+  /* Links to the generated category pages, below the list. */
+  .browse {
+    padding: var(--s-5) var(--s-5) var(--s-7);
+    border-top: 1px solid var(--edge);
+    font-size: 13px;
+  }
+  .browse h2 {
+    font-size: 15px;
+  }
+  .browse h3 {
+    margin-bottom: var(--s-1);
+    font-size: 12px;
+    font-weight: 500;
+    color: var(--dust);
+  }
+  .browse__groups {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+    gap: var(--s-5);
+    margin-top: var(--s-4);
+  }
+  .browse ul {
+    list-style: none;
+  }
+  .browse li {
+    padding-block: 2px;
+  }
+
   /* The row — the most-repeated element on the page.
    Single-line on wide, two-line on narrow.
    9 columns: marker | name | tagline | tags | spark | score | stars | trend | age

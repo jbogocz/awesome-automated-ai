@@ -1,0 +1,147 @@
+/* The generated category pages (src/generator/pages.ts). Tokens, reset and
+   focus styles come from styles.css; what is here is only the reading layout.
+   Unlayered, so it wins over the dashboard's layers without extra specificity. */
+
+body.page {
+  overflow: auto;
+  font-size: 15px;
+  line-height: 1.6;
+}
+
+.page__top,
+.page main,
+.page__foot {
+  position: relative;
+  max-width: 760px;
+  margin-inline: auto;
+  padding-inline: var(--s-4);
+}
+
+.page__top {
+  display: flex;
+  justify-content: space-between;
+  padding-block: var(--s-4);
+  border-bottom: 1px solid var(--edge);
+  font-weight: 600;
+}
+
+.page main {
+  padding-block: var(--s-6);
+}
+
+.page a {
+  color: var(--young-star);
+}
+.page__top a {
+  color: var(--starlight);
+}
+.page a:hover {
+  border-bottom-color: currentColor;
+}
+
+.page__section,
+.page__meta {
+  font-size: 13px;
+  color: var(--dust);
+}
+
+.page h1 {
+  margin-block: var(--s-1) var(--s-3);
+  font-size: clamp(26px, 5vw, 36px);
+  line-height: 1.2;
+  letter-spacing: -0.02em;
+  text-wrap: balance;
+}
+
+.page h2 {
+  margin-top: var(--s-7);
+  font-size: 20px;
+  letter-spacing: -0.01em;
+}
+
+.page__desc,
+.page__intro {
+  color: var(--moonlight);
+  text-wrap: pretty;
+}
+.page__meta,
+.page__cta {
+  margin-top: var(--s-2);
+}
+.page__intro {
+  margin-bottom: var(--s-4);
+  font-size: 14px;
+}
+
+.tools {
+  list-style: none;
+}
+ol.tools {
+  counter-reset: rank;
+}
+
+.tool {
+  padding-block: var(--s-4);
+  border-top: 1px solid var(--edge);
+  scroll-margin-top: var(--s-4);
+}
+.tool:target {
+  background: var(--young-star-soft);
+}
+ol.tools > .tool {
+  counter-increment: rank;
+}
+
+.tool__name {
+  font-size: 17px;
+}
+ol.tools .tool__name::before {
+  content: counter(rank) ". ";
+  color: var(--dust);
+  font-variant-numeric: tabular-nums;
+}
+.tool__tagline {
+  font-weight: 500;
+}
+.tool__desc,
+.tool__note {
+  margin-top: var(--s-1);
+  color: var(--moonlight);
+}
+.tool__note {
+  padding-left: var(--s-3);
+  border-left: 2px solid var(--copper);
+}
+
+.tool__facts {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--s-1) var(--s-4);
+  margin-top: var(--s-3);
+  font-size: 13px;
+}
+.tool__facts div {
+  display: flex;
+  gap: var(--s-1);
+}
+.tool__facts dt {
+  color: var(--dust);
+}
+.tool__facts dd {
+  font-variant-numeric: tabular-nums;
+}
+
+.page__more ul {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--s-2) var(--s-4);
+  margin-top: var(--s-3);
+  list-style: none;
+}
+
+.page__foot {
+  padding-block: var(--s-5) var(--s-7);
+  border-top: 1px solid var(--edge);
+  font-size: 13px;
+  color: var(--dust);
+}

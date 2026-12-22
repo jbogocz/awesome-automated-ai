@@ -1,7 +1,9 @@
 import { resolve } from "node:path";
 import { parseArgs } from "node:util";
 import { defaultAuditOptions, renderAuditReport, runAuditCommand } from "./commands/audit.ts";
+import { runBuildSiteCommand } from "./commands/build-site.ts";
 import { defaultCheckLinksOptions, runCheckLinksCommand } from "./commands/check-links.ts";
+import { runDigestCommand } from "./commands/digest.ts";
 import { runFollowTransfersCommand } from "./commands/follow-transfers.ts";
 import { runGenerateCommand } from "./commands/generate.ts";
 import { runValidateCommand } from "./commands/validate.ts";
@@ -16,7 +18,7 @@ const FOOTER_MD = resolve(ROOT, "templates/footer.md");
 const README_MD = resolve(ROOT, "README.md");
 
 const USAGE =
-  "Usage: node src/cli.ts <follow-transfers|generate|validate|check-links|audit> [--report=FILE] [--outages=FILE] [--no-fetch] [--strict] [--verbose]";
+  "Usage: node src/cli.ts <follow-transfers|generate|build-site|digest|validate|check-links|audit> [--out=FILE] [--report=FILE] [--outages=FILE] [--no-fetch] [--strict] [--verbose]";
 
 function usage(): never {
   logger.error(USAGE);
@@ -30,6 +32,7 @@ async function main() {
     options: {
       "no-fetch": { type: "boolean" },
       verbose: { type: "boolean" },
+      out: { type: "string" },
       report: { type: "string" },
       outages: { type: "string" },
       strict: { type: "boolean" },
@@ -64,6 +67,10 @@ async function main() {
         emitReport(report, reportPath);
         break;
       }
+      case "build-site": {
+        runBuildSiteCommand({ docsDir: resolve(ROOT, "docs"), outDir: resolve(ROOT, "dist") });
+        break;
+      }
       case "check-links": {
         // Advisory by default: link rot appears with no code change, so a
         // scheduled run reports it rather than failing the pipeline. --strict
@@ -78,6 +85,10 @@ async function main() {
           outagesPath: values.outages ?? process.env.LINK_OUTAGES,
         });
         if (strict && broken > 0) process.exit(1);
+        break;
+      }
+      case "digest": {
+        runDigestCommand({ root: ROOT, outPath: values.out });
         break;
       }
       case "follow-transfers": {

@@ -387,10 +387,49 @@ jobs:
             echo "No open drift issue"
           fi
 
+  # What changed since the previous release, as Markdown. Its own job: it runs
+  # project code, so it cannot hold the release job's write token, and a bug in
+  # it must not stop the data or the dashboard from going out.
+  digest:
+    needs: publish
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          # The commit publish pushed; github.sha predates it.
+          ref: ${{ needs.publish.outputs.sha }}
+          persist-credentials: false
+          # The comparison reads the catalog as of the last release tag.
+          fetch-depth: 0
+
+      - uses: pnpm/action-setup@73e46992e05b19abd31f2f3c20e0e7370d762115 # v6.1.1
+
+      - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
+        with:
+          node-version: 26
+          cache: pnpm
+
+      - name: Install dependencies
+        run: pnpm install --frozen-lockfile
+
+      # Not through `pnpm run`, which prints lines of its own to stdout.
+      - name: Write the release notes
+        run: node src/cli.ts digest --out=digest.md
+
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: digest
+          path: digest.md
+          if-no-files-found: error
+          retention-days: 14
+
   # Off the deploy's critical path: a failed release must not leave the
   # dashboard stale, and a failed deploy must not suppress the release.
   release:
-    needs: publish
+    needs: [publish, digest]
     runs-on: ubuntu-latest
     timeout-minutes: 5
     permissions:
@@ -404,8 +443,21 @@ jobs:
       # release is cut, which need not be the commit above.
       TARGET_SHA: ${{ needs.publish.outputs.sha }}
     steps:
+      - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
+        with:
+          name: digest
+          path: ${{ runner.temp }}/digest
+
       - name: Publish weekly release
+        env:
+          NOTES: ${{ runner.temp }}/digest/digest.md
         run: |
+          # The notes come out of a job that ran third-party code, and an
+          # @mention in a release notifies that account.
+          if grep -qE '@[A-Za-z0-9]' "$NOTES"; then
+            echo "::error::refusing to publish release notes that mention an account"
+            exit 1
+          fi
           # The version comes out of the job that ran third-party code; only a
           # date version (scripts/bump-version.mjs) may become a tag.
           if ! [[ "$TAG" =~ ^v[0-9]{4}\.[0-9]{1,2}\.[0-9]{1,2}$ ]]; then
@@ -418,7 +470,7 @@ jobs:
           if err=$(gh api "repos/$GH_REPO/releases/tags/$TAG" --silent 2>&1); then
             echo "Release $TAG already exists, skipping"
           elif printf '%s' "$err" | grep -q 'HTTP 404'; then
-            gh release create "$TAG" --target "$TARGET_SHA" --title "$TAG" --generate-notes
+            gh release create "$TAG" --target "$TARGET_SHA" --title "$TAG" --notes-file "$NOTES"
           else
             echo "::error::could not check whether release $TAG exists: $err"
             exit 1
@@ -428,12 +480,44 @@ jobs:
   # trigger, and neither does the push above (GitHub blocks workflow chaining
   # off GITHUB_TOKEN events), so the weekly pipeline deploys Pages itself.
   # pages.yml covers human pushes to docs/ and manual deploys.
-  deploy-pages:
+  #
+  # Two jobs for the reason `regenerate` and `publish` are two: building the
+  # site runs third-party code, so that job cannot also hold the deploy token.
+  build-site:
     needs: publish
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          # The commit publish pushed; github.sha predates it.
+          ref: ${{ needs.publish.outputs.sha }}
+          persist-credentials: false
+
+      - uses: pnpm/action-setup@73e46992e05b19abd31f2f3c20e0e7370d762115 # v6.1.1
+
+      - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
+        with:
+          node-version: 26
+          cache: pnpm
+
+      - name: Install dependencies
+        run: pnpm install --frozen-lockfile
+
+      - name: Build the site
+        run: pnpm run build-site
+
+      - uses: actions/upload-pages-artifact@fc324d3547104276b827a68afc52ff2a11cc49c9 # v5.0.0
+        with:
+          path: ./dist
+
+  deploy-pages:
+    needs: build-site
     runs-on: ubuntu-latest
     timeout-minutes: 15
     permissions:
-      contents: read
       pages: write
       id-token: write
     concurrency:
@@ -443,17 +527,7 @@ jobs:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
     steps:
-      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
-        with:
-          # The commit publish pushed; github.sha predates it.
-          ref: ${{ needs.publish.outputs.sha }}
-          persist-credentials: false
-
       - uses: actions/configure-pages@45bfe0192ca1faeb007ade9deae92b16b8254a0d # v6.0.0
-
-      - uses: actions/upload-pages-artifact@fc324d3547104276b827a68afc52ff2a11cc49c9 # v5.0.0
-        with:
-          path: ./docs
 
       - id: deployment
         uses: actions/deploy-pages@368f82528645a54fb793d4d04e342629a3f51346 # v5.0.1

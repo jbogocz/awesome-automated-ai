@@ -18,6 +18,8 @@
     "check-links": "node src/cli.ts check-links",
     "audit": "node src/cli.ts audit",
     "site-data": "node src/generator/site-data.ts",
+    "build-site": "node src/cli.ts build-site",
+    "digest": "node src/cli.ts digest",
     "bump-version": "node scripts/bump-version.mjs",
     "lint": "biome check .",
     "lint:fix": "biome check --write .",

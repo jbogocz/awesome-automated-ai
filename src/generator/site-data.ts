@@ -195,6 +195,9 @@ export function buildSiteData(input: {
   };
 }
 
+/** The shape of docs/data.json. */
+export type SiteData = ReturnType<typeof buildSiteData>;
+
 // Run only as a script: importing the module (tests) must not read the real
 // data files or write docs/data.json.
 if (resolve(process.argv[1] ?? "") === fileURLToPath(import.meta.url)) main();
