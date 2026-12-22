@@ -29,7 +29,6 @@
 # --- measured data: text, so every weekly change is reviewable in a diff ---
 !/data/
 !/data/latest.json
-!/data/decisions.jsonl
 !/data/link-outages.json
 !/data/snapshots/
 !/data/snapshots/*.jsonl
