@@ -73,8 +73,8 @@ categories:
     tagline: Automated interpretable equation discovery from data
     tags: [symbolic-regression, automl, equation-discovery, genetic-algorithm, interpretable-ml, julia, python, scientific-ml]
   - name: Vertex AI AutoML
-    url: https://docs.cloud.google.com/gemini-enterprise-agent-platform/machine-learning/training-overview
-    description: Google Cloud's managed AutoML service for training tabular classification, regression, and forecasting models and image classification and object detection models with managed endpoint deployment. Now part of the Gemini Enterprise Agent Platform (formerly Vertex AI).
+    url: https://docs.cloud.google.com/gemini/platform/machine-learning/training-overview
+    description: Google Cloud's managed AutoML service for training tabular classification, regression, and forecasting models and image classification and object detection models with managed endpoint deployment. Now part of the Gemini platform (formerly Vertex AI).
     tagline: Managed AutoML across data types on Google Cloud
     vendor: Google
     pricing: pay-as-you-go
@@ -1495,8 +1495,7 @@ categories:
     description: End-to-end model optimization automating fine-tuning, conversion, quantization, and graph optimization for CPUs, GPUs, and NPUs (Microsoft).
     tagline: End-to-end model optimization for CPU, GPU, and NPU
     tags: [deep-learning, fine-tuning, inference, microsoft, model-compression, onnx, optimization, python, quantization]
-    note: Microsoft made the repository private during a security review; figures are its last public measurement, and the olive-ai package on PyPI still installs.
-    unavailableRecheck: "2026-12-28"
+    note: GitHub dropped its stars when Microsoft temporarily made the repository private during a security review, so the star count restarted from zero and says nothing about adoption.
   - name: torchao
     repo: pytorch/ao
     description: PyTorch-native quantization and sparsity library covering int4, int8, float8, and MX formats for both training and inference.
@@ -1718,9 +1717,11 @@ categories:
     tags: [apple-silicon, inference, llms, mlx, quantization]
   - name: LoRAX
     repo: predibase/lorax
+    url: https://loraexchange.ai/
     description: Multi-LoRA inference server that scales to thousands of fine-tuned LLMs on a single GPU (Predibase).
     tagline: Thousands of LoRA adapters on a single GPU
-    note: Archived by Predibase; vLLM and SGLang serve multiple LoRA adapters per base model for new work.
+    note: Archived by Predibase and since taken off GitHub, so the link goes to its documentation and the figures are the last public measurement; vLLM and SGLang serve multiple LoRA adapters per base model for new work.
+    unavailableRecheck: "2027-01-25"
     tags: [fine-tuning, gpt, llama, llm, llm-inference, llm-serving, llmops, lora, model-serving, pytorch, transformers]
   - name: MLC LLM
     repo: mlc-ai/mlc-llm

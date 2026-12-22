@@ -342,11 +342,11 @@ Fast and customizable AutoML framework with Kaggle-winning performance (Sber AI 
 
 ---
 
-<details><summary>🏢 <b><a href="https://docs.cloud.google.com/gemini-enterprise-agent-platform/machine-learning/training-overview">Vertex AI AutoML</a></b> Managed AutoML across data types on Google Cloud</summary>
+<details><summary>🏢 <b><a href="https://docs.cloud.google.com/gemini/platform/machine-learning/training-overview">Vertex AI AutoML</a></b> Managed AutoML across data types on Google Cloud</summary>
 
 <br>
 
-Google Cloud's managed AutoML service for training tabular classification, regression, and forecasting models and image classification and object detection models with managed endpoint deployment. Now part of the Gemini Enterprise Agent Platform (formerly Vertex AI).
+Google Cloud's managed AutoML service for training tabular classification, regression, and forecasting models and image classification and object detection models with managed endpoint deployment. Now part of the Gemini platform (formerly Vertex AI).
 
 ```
   Vendor    Google
@@ -556,7 +556,7 @@ IBM's automated model-building service in watsonx.ai that generates and ranks pi
 
 <br>
 
-*Modular NAS framework for reproducible architecture search research (Microsoft). **Archived.***
+*Modular NAS framework for reproducible architecture search research (Microsoft). **Archived upstream.***
 
 ```
   Score     0/100
@@ -4774,7 +4774,7 @@ Advanced quantization and compression toolkit for PyTorch and ONNX models target
 
 <br>
 
-End-to-end model optimization automating fine-tuning, conversion, quantization, and graph optimization for CPUs, GPUs, and NPUs (Microsoft). **Microsoft made the repository private during a security review; figures are its last public measurement, and the olive-ai package on PyPI still installs.**
+End-to-end model optimization automating fine-tuning, conversion, quantization, and graph optimization for CPUs, GPUs, and NPUs (Microsoft). **GitHub dropped its stars when Microsoft temporarily made the repository private during a security review, so the star count restarted from zero and says nothing about adoption.**
 
 ```
   Score     39/100
@@ -5603,11 +5603,11 @@ Official inference framework for 1-bit LLMs (bitnet.cpp) with optimized CPU and 
 
 ---
 
-<details><summary>🔴 💤 <i><a href="https://github.com/predibase/lorax">LoRAX</a></i> <code>⭐ 3.8K</code> <code>Apache-2.0</code> <code>as of 2026-12-07</code> Thousands of LoRA adapters on a single GPU</summary>
+<details><summary>🔴 💤 <i><a href="https://loraexchange.ai/">LoRAX</a></i> <code>⭐ 3.8K</code> <code>Apache-2.0</code> <code>as of 2026-12-07</code> Thousands of LoRA adapters on a single GPU</summary>
 
 <br>
 
-*Multi-LoRA inference server that scales to thousands of fine-tuned LLMs on a single GPU (Predibase). **Archived by Predibase; vLLM and SGLang serve multiple LoRA adapters per base model for new work.***
+*Multi-LoRA inference server that scales to thousands of fine-tuned LLMs on a single GPU (Predibase). **Archived by Predibase and since taken off GitHub, so the link goes to its documentation and the figures are the last public measurement; vLLM and SGLang serve multiple LoRA adapters per base model for new work.***
 
 ```
   Score     0/100

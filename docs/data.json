@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-21T12:17:37.926Z",
+  "generated": "2026-12-22T07:02:26.989Z",
   "dataAsOf": "2026-12-21",
   "categories": [
     {
@@ -1147,8 +1147,8 @@
         {
           "name": "Vertex AI AutoML",
           "repo": "",
-          "url": "https://docs.cloud.google.com/gemini-enterprise-agent-platform/machine-learning/training-overview",
-          "description": "Google Cloud's managed AutoML service for training tabular classification, regression, and forecasting models and image classification and object detection models with managed endpoint deployment. Now part of the Gemini Enterprise Agent Platform (formerly Vertex AI).",
+          "url": "https://docs.cloud.google.com/gemini/platform/machine-learning/training-overview",
+          "description": "Google Cloud's managed AutoML service for training tabular classification, regression, and forecasting models and image classification and object detection models with managed endpoint deployment. Now part of the Gemini platform (formerly Vertex AI).",
           "tagline": "Managed AutoML across data types on Google Cloud",
           "note": "",
           "stars": null,
@@ -1626,7 +1626,7 @@
           "url": "https://github.com/microsoft/archai",
           "description": "Modular NAS framework for reproducible architecture search research (Microsoft).",
           "tagline": "Modular NAS framework for reproducible research",
-          "note": "Archived.",
+          "note": "Archived upstream.",
           "stars": 489,
           "trend": 1,
           "trendDays": 28,
@@ -21411,7 +21411,7 @@
           "url": "https://github.com/microsoft/Olive",
           "description": "End-to-end model optimization automating fine-tuning, conversion, quantization, and graph optimization for CPUs, GPUs, and NPUs (Microsoft).",
           "tagline": "End-to-end model optimization for CPU, GPU, and NPU",
-          "note": "Microsoft made the repository private during a security review; figures are its last public measurement, and the olive-ai package on PyPI still installs.",
+          "note": "GitHub dropped its stars when Microsoft temporarily made the repository private during a security review, so the star count restarted from zero and says nothing about adoption.",
           "stars": 1,
           "trend": null,
           "trendDays": null,
@@ -24870,10 +24870,10 @@
         {
           "name": "LoRAX",
           "repo": "predibase/lorax",
-          "url": "https://github.com/predibase/lorax",
+          "url": "https://loraexchange.ai/",
           "description": "Multi-LoRA inference server that scales to thousands of fine-tuned LLMs on a single GPU (Predibase).",
           "tagline": "Thousands of LoRA adapters on a single GPU",
-          "note": "Archived by Predibase; vLLM and SGLang serve multiple LoRA adapters per base model for new work.",
+          "note": "Archived by Predibase and since taken off GitHub, so the link goes to its documentation and the figures are the last public measurement; vLLM and SGLang serve multiple LoRA adapters per base model for new work.",
           "stars": 3829,
           "trend": -6,
           "trendDays": 28,
