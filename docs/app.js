@@ -16,7 +16,6 @@ import {
   html,
   httpUrl,
   isAlive,
-  isHot,
   MOD_KEY,
   magnitude,
   RANGE,
@@ -349,7 +348,6 @@ const STATUS_LABEL = { active: "Active", quiet: "Quiet", dead: "Dormant" };
 
 function rowHtml(e) {
   const mag = magnitude(e);
-  const hot = isHot(e) ? "hot" : "";
   const t = fmtTrend(e.trend);
   const tagsToShow = (e.tags || []).slice(0, 3);
   const tagsHtml = tagsToShow.map((tag) => `<span class="tag">${escapeText(tag)}</span>`).join("");
@@ -377,7 +375,7 @@ function rowHtml(e) {
      target="_blank" rel="noopener"
      data-external="${e.external ? "true" : "false"}"
      data-archived="${e.archived ? "true" : "false"}">
-    <span class="row__marker">${avatarHtml(e, mag, hot)}${dotHtml}</span>
+    <span class="row__marker">${avatarHtml(e, mag)}${dotHtml}</span>
     <span class="row__name">${escapeText(e.name)}${statusSr}${vendorHtml}${badges}${staleHtml}</span>
     <span class="row__tagline">${escapeText(e.tagline || e.description || "")}</span>
     <span class="row__tags">${tagsHtml}</span>

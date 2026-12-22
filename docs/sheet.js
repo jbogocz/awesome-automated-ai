@@ -10,7 +10,6 @@ import {
   html,
   httpUrl,
   isAlive,
-  isHot,
   magnitude,
   raw,
   render,
@@ -65,7 +64,6 @@ export function openSheet(e) {
   _opened = e;
   const t = fmtTrend(e.trend);
   const mag = magnitude(e);
-  const hot = isHot(e) ? "hot" : "";
 
   // External entries aren't repos so don't get an active/quiet label: papers
   // are references, the rest are commercial products.
@@ -90,7 +88,7 @@ export function openSheet(e) {
         ? "--life"
         : "--copper";
 
-  render(els.sheetTitle, html`${raw(avatarHtml(e, mag, hot))}<span>${e.name}</span>`);
+  render(els.sheetTitle, html`${raw(avatarHtml(e, mag))}<span>${e.name}</span>`);
 
   const tagsHtml = (e.tags || []).map((tag) => `<span class="tag">${escapeText(tag)}</span>`).join("");
   // Score / stars / age are unscored for externals; for archived repos the

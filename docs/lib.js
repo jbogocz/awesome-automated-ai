@@ -100,32 +100,19 @@ export const magnitude = (e) => {
   return "2";
 };
 
-// Hot = absolute or relative momentum. Top ~25% of alive entries.
-//  - 500+ stars in 30d for established repos, OR
-//  - 5%+ growth in 30d (catches small repos going viral).
-export const isHot = (e) => {
-  if (e.archived) return false;
-  const trend = e.trend ?? 0;
-  if (trend < 1) return false;
-  if (trend >= 500) return true;
-  const stars = e.stars ?? 0;
-  return stars > 0 && trend / stars >= 0.05;
-};
-
 // ── Avatar: GitHub org logo for repos, letter chip for papers ──────
 // Letter is always rendered behind the img; if the image fails, letter shows.
-export function avatarHtml(e, mag, hot) {
-  const trendAttr = hot ? "hot" : "";
+export function avatarHtml(e, mag) {
   const letter = escapeText((e.name || "?").charAt(0));
   if (e.repo && !e.external) {
     const owner = escapeText(e.repo.split("/")[0]);
-    return `<span class="avatar" data-mag="${mag}" data-trend="${trendAttr}" aria-hidden="true">
+    return `<span class="avatar" data-mag="${mag}" aria-hidden="true">
       <span class="avatar__letter">${letter}</span>
       <img class="avatar__img" loading="lazy" decoding="async"
            src="https://github.com/${owner}.png?size=56" alt="">
     </span>`;
   }
-  return `<span class="avatar" data-mag="${mag}" data-trend="${trendAttr}" aria-hidden="true">
+  return `<span class="avatar" data-mag="${mag}" aria-hidden="true">
     <span class="avatar__letter">${letter}</span>
   </span>`;
 }

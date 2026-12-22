@@ -317,6 +317,7 @@
     display: inline-flex;
     align-items: center;
     justify-content: center;
+    flex-shrink: 0;
     width: 36px;
     height: 36px;
     margin-right: 4px;
@@ -1008,27 +1009,6 @@
     filter: grayscale(1) brightness(0.7);
   }
 
-  /* "Hot" cue — a quiet pulse around the brightest-trend rows.
-   Trend is shown loudly by the sparkline; this is just a brand wink. */
-  .avatar[data-trend="hot"]::after {
-    content: "";
-    position: absolute;
-    inset: -3px;
-    border-radius: inherit;
-    border: 1px solid var(--life);
-    animation: hot-pulse 2.8s var(--ease-out) infinite;
-    pointer-events: none;
-  }
-  @keyframes hot-pulse {
-    0% {
-      transform: scale(0.92);
-      opacity: 0.55;
-    }
-    100% {
-      transform: scale(1.25);
-      opacity: 0;
-    }
-  }
   /* ── Row content ──────────────────────────────────────────────────────── */
 
   .row__name {
@@ -1731,7 +1711,6 @@
   /* In this layer so it outranks the components it stills and the mobile
      drawer above; earlier in the cascade the base rules silently won. */
   @media (prefers-reduced-motion: reduce) {
-    .avatar[data-trend="hot"]::after,
     .loading-skeleton {
       animation: none;
     }
