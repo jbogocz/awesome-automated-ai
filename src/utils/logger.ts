@@ -3,7 +3,7 @@
  *
  * Usage:
  *   import { logger } from "./utils/logger.ts";
- *   logger.info("Starting discovery…");
+ *   logger.info("Generated README.md");
  *   logger.warn(`Rate limit low: ${remaining} remaining`);
  *   logger.debug("Parsed response:", data);
  *

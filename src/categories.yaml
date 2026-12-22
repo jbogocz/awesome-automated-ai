@@ -1,11 +1,10 @@
 # Source of truth for awesome-automated-ai categories.
 #
 # Purpose:
-# 1. Agent prompt (src/agents/analysis.ts) uses scope_in / scope_out / examples
-#    to classify new candidates consistently across runs.
-# 2. Renderer (src/generator/readme.ts, site-data.ts) reads `order` and `section`
-#    to group categories in the README and the interactive site.
-# 3. Human contributors look here before filing a PR under a given category.
+# 1. The renderers (src/generator/) read `section`, `id` and the order of this
+#    file to group categories in the README and on the site.
+# 2. Contributors read scope_in / scope_out / examples before filing a PR under
+#    a given category.
 #
 # Each category maps 1:1 by `name` to a block in projects.yaml. Keep names in sync.
 

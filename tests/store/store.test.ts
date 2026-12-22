@@ -2,7 +2,6 @@ import { mkdtempSync, readFileSync, rmSync } from "node:fs";
 import { tmpdir } from "node:os";
 import { join } from "node:path";
 import { afterAll, describe, expect, it } from "vitest";
-import { appendDecision, loadDecisions } from "../../src/store/decisions.ts";
 import { findLatest, type LatestRepo, lastRunDate } from "../../src/store/latest.ts";
 import {
   lastStarReset,
@@ -168,17 +167,5 @@ describe("latest state", () => {
 
   it("has no run date for an empty state", () => {
     expect(lastRunDate({})).toBeNull();
-  });
-});
-
-describe("decisions", () => {
-  it("appends one line per decision and reads them back", () => {
-    const path = join(tmpDir, "decisions", "decisions.jsonl");
-    appendDecision(path, { date: "2026-10-28", repo: "o/a", decision: "add", reasoning: "r", prNumber: 7 });
-    appendDecision(path, { date: "2026-10-28", repo: "o/b", decision: "reject", reasoning: "r" });
-    expect(loadDecisions(path).map((d) => [d.repo, d.prNumber])).toEqual([
-      ["o/a", 7],
-      ["o/b", undefined],
-    ]);
   });
 });

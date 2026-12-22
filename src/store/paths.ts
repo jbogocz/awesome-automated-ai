@@ -11,5 +11,3 @@ export interface DataPaths {
 export function defaultDataPaths(): DataPaths {
   return { snapshotsDir: resolve(DATA, "snapshots"), latestPath: resolve(DATA, "latest.json") };
 }
-
-export const DECISIONS_PATH = resolve(DATA, "decisions.jsonl");
