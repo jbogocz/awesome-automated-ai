@@ -1,11 +1,11 @@
 {
   "4paradigm/OpenMLDB": {
-    "date": "2026-12-22",
+    "date": "2026-12-28",
     "id": 346976717,
     "stars": 1718,
-    "score": 60,
+    "score": 61,
     "archived": false,
-    "pushed": "2026-12-04T02:19:56Z",
+    "pushed": "2026-12-25T01:54:45Z",
     "license": "Apache-2.0",
     "topics": [
       "feature-engineering",
@@ -21,18 +21,18 @@
       "mlops"
     ],
     "lastRelease": "2025-02-21T06:58:05Z",
-    "lastCommit": "2026-12-04T02:19:56Z",
+    "lastCommit": "2026-12-25T01:54:45Z",
     "lastTag": "2025-02-19T07:33:49Z",
     "lastStableTag": "2025-02-19T07:33:49Z",
-    "commits90d": 5
+    "commits90d": 7
   },
   "aaif-goose/goose": {
-    "date": "2026-12-22",
+    "date": "2026-12-28",
     "id": 846698999,
-    "stars": 58024,
+    "stars": 58312,
     "score": 81,
     "archived": false,
-    "pushed": "2026-12-22T00:24:21Z",
+    "pushed": "2026-12-25T17:30:48Z",
     "license": "Apache-2.0",
     "topics": [
       "mcp",
@@ -41,18 +41,18 @@
       "ai-agents"
     ],
     "lastRelease": "2026-12-17T17:58:54Z",
-    "lastCommit": "2026-12-18T12:36:13Z",
+    "lastCommit": "2026-12-24T16:35:10Z",
     "lastTag": "2026-12-15T20:00:32Z",
     "lastStableTag": "2026-12-15T20:00:32Z",
-    "commits90d": 537
+    "commits90d": 517
   },
   "addyosmani/agent-skills": {
-    "date": "2026-12-22",
+    "date": "2026-12-28",
     "id": 1158722119,
-    "stars": 126148,
-    "score": 81,
+    "stars": 127111,
+    "score": 87,
     "archived": false,
-    "pushed": "2026-12-19T18:46:25Z",
+    "pushed": "2026-12-23T22:32:00Z",
     "license": "MIT",
     "topics": [
       "agent-skills",
@@ -62,19 +62,19 @@
       "skills",
       "codex"
     ],
-    "lastRelease": "2026-12-19T18:46:27Z",
-    "lastCommit": "2026-12-19T18:46:24Z",
-    "lastTag": "2026-12-19T10:46:24-08:00",
-    "lastStableTag": "2026-12-19T10:46:24-08:00",
-    "commits90d": 423
+    "lastRelease": "2026-12-22T22:03:10Z",
+    "lastCommit": "2026-12-22T22:03:08Z",
+    "lastTag": "2026-12-22T14:03:08-08:00",
+    "lastStableTag": "2026-12-22T14:03:08-08:00",
+    "commits90d": 415
   },
   "aeon-toolkit/aeon": {
-    "date": "2026-12-22",
+    "date": "2026-12-28",
     "id": 580387696,
-    "stars": 1502,
-    "score": 66,
+    "stars": 1509,
+    "score": 67,
     "archived": false,
-    "pushed": "2026-12-21T18:04:38Z",
+    "pushed": "2026-12-28T00:46:05Z",
     "license": "BSD-3-Clause",
     "topics": [
       "data-mining",
@@ -96,18 +96,18 @@
       "artificial-intelligence"
     ],
     "lastRelease": "2026-12-12T10:39:19Z",
-    "lastCommit": "2026-12-21T18:03:21Z",
+    "lastCommit": "2026-12-26T19:15:55Z",
     "lastTag": "2026-12-12T10:34:34Z",
     "lastStableTag": "2026-12-12T10:34:34Z",
-    "commits90d": 208
+    "commits90d": 209
   },
   "ag2ai/ag2": {
-    "date": "2026-12-22",
+    "date": "2026-12-28",
     "id": 886912514,
-    "stars": 5142,
+    "stars": 5155,
     "score": 71,
     "archived": false,
-    "pushed": "2026-12-22T07:33:48Z",
+    "pushed": "2026-12-28T00:14:06Z",
     "license": "Apache-2.0",
     "topics": [
       "a2a",
@@ -128,18 +128,18 @@
       "ag2"
     ],
     "lastRelease": "2026-12-18T18:56:44Z",
-    "lastCommit": "2026-12-21T20:45:09Z",
+    "lastCommit": "2026-12-27T19:18:32Z",
     "lastTag": "2026-12-18T18:34:16Z",
     "lastStableTag": "2026-12-18T18:34:16Z",
-    "commits90d": 372
+    "commits90d": 362
   },
   "agentgateway/agentgateway": {
-    "date": "2026-12-22",
+    "date": "2026-12-28",
     "id": 950891299,
-    "stars": 6985,
+    "stars": 7090,
     "score": 82,
     "archived": false,
-    "pushed": "2026-12-22T08:24:05Z",
+    "pushed": "2026-12-28T13:10:33Z",
     "license": "Apache-2.0",
     "topics": [
       "agents",
@@ -155,16 +155,16 @@
       "api-gateway"
     ],
     "lastRelease": "2026-12-01T16:30:21Z",
-    "lastCommit": "2026-12-20T14:42:25Z",
+    "lastCommit": "2026-12-24T21:27:52Z",
     "lastTag": "2026-12-19T03:12:31Z",
     "lastStableTag": "2026-12-01T15:39:37Z",
-    "commits90d": 897
+    "commits90d": 864
   },
   "agentskills/agentskills": {
-    "date": "2026-12-22",
+    "date": "2026-12-28",
     "id": 1117639997,
-    "stars": 28344,
-    "score": 67,
+    "stars": 28488,
+    "score": 70,
     "archived": false,
     "pushed": "2026-11-04T19:47:27Z",
     "license": "Apache-2.0",
@@ -178,12 +178,12 @@
     "commits90d": 2
   },
   "agno-agi/agno": {
-    "date": "2026-12-22",
+    "date": "2026-12-28",
     "id": 488641606,
-    "stars": 43577,
+    "stars": 43647,
     "score": 77,
     "archived": false,
-    "pushed": "2026-12-22T07:52:14Z",
+    "pushed": "2026-12-28T13:36:10Z",
     "license": "Apache-2.0",
     "topics": [
       "developer-tools",
@@ -192,19 +192,19 @@
       "ai",
       "ai-agents"
     ],
-    "lastRelease": "2026-12-18T22:00:41Z",
-    "lastCommit": "2026-12-22T07:18:15Z",
-    "lastTag": "2026-12-18T21:59:31Z",
-    "lastStableTag": "2026-12-18T21:59:31Z",
-    "commits90d": 519
+    "lastRelease": "2026-12-23T19:42:54Z",
+    "lastCommit": "2026-12-28T13:36:08Z",
+    "lastTag": "2026-12-23T19:42:14Z",
+    "lastStableTag": "2026-12-23T19:42:14Z",
+    "commits90d": 529
   },
   "ai-dynamo/dynamo": {
-    "date": "2026-12-22",
+    "date": "2026-12-28",
     "id": 942206898,
-    "stars": 8753,
+    "stars": 8781,
     "score": 70,
     "archived": false,
-    "pushed": "2026-12-22T08:29:34Z",
+    "pushed": "2026-12-28T12:49:51Z",
     "license": "NOASSERTION",
     "topics": [
       "diffusion",
@@ -219,30 +219,30 @@
       "vllm"
     ],
     "lastRelease": "2026-12-18T06:50:11Z",
-    "lastCommit": "2026-12-22T07:57:45Z",
+    "lastCommit": "2026-12-28T12:36:32Z",
     "lastTag": "2026-12-18T03:48:01Z",
     "lastStableTag": "2026-12-18T03:48:01Z",
-    "commits90d": 2047
+    "commits90d": 2028
   },
   "aibuildai-inc/AI-Build-AI": {
-    "date": "2026-12-22",
+    "date": "2026-12-28",
     "id": 1182597039,
     "stars": 388,
-    "score": 60,
+    "score": 61,
     "archived": false,
-    "pushed": "2026-12-22T00:21:43Z",
+    "pushed": "2026-12-28T05:55:43Z",
     "license": "MIT",
     "topics": [],
     "lastRelease": "2026-09-03T21:51:09Z",
-    "lastCommit": "2026-12-22T00:21:41Z",
+    "lastCommit": "2026-12-28T05:55:41Z",
     "lastTag": "2026-09-06T15:22:22Z",
     "lastStableTag": "2026-09-06T15:22:22Z",
-    "commits90d": 110
+    "commits90d": 107
   },
   "Aider-AI/aider": {
-    "date": "2026-12-22",
+    "date": "2026-12-28",
     "id": 638629097,
-    "stars": 50561,
+    "stars": 50637,
     "score": 65,
     "archived": false,
     "pushed": "2026-05-22T14:02:20Z",
@@ -269,9 +269,9 @@
     "commits90d": 0
   },
   "aimhubio/aim": {
-    "date": "2026-12-22",
+    "date": "2026-12-28",
     "id": 189640071,
-    "stars": 6310,
+    "stars": 6314,
     "score": 55,
     "archived": false,
     "pushed": "2026-11-07T03:07:01Z",
@@ -301,10 +301,10 @@
     "commits90d": 0
   },
   "aiming-lab/AutoResearchClaw": {
-    "date": "2026-12-22",
+    "date": "2026-12-28",
     "id": 1182108611,
-    "stars": 15107,
-    "score": 67,
+    "stars": 15137,
+    "score": 66,
     "archived": false,
     "pushed": "2026-08-19T03:35:13Z",
     "license": "MIT",
@@ -326,44 +326,45 @@
     "commits90d": 0
   },
   "algorithmicsuperintelligence/openevolve": {
-    "date": "2026-12-22",
+    "date": "2026-12-28",
     "id": 984096689,
-    "stars": 8090,
-    "score": 75,
+    "stars": 8142,
+    "score": 76,
     "archived": false,
-    "pushed": "2026-12-21T13:16:41Z",
+    "pushed": "2026-12-28T00:17:56Z",
     "license": "Apache-2.0",
     "topics": [
-      "alphacode",
       "coding-agent",
       "deepmind",
-      "deepmind-lab",
-      "discovery",
-      "distributed-evolutionary-algorithms",
       "evolutionary-algorithms",
       "evolutionary-computation",
       "genetic-algorithm",
-      "genetic-algorithms",
-      "iterative-methods",
-      "iterative-refinement",
-      "llm-engineering",
       "llm-ensemble",
-      "llm-inference",
-      "optimize",
       "alpha-evolve",
       "alphaevolve",
-      "openevolve"
+      "openevolve",
+      "algorithm-discovery",
+      "automl",
+      "code-optimization",
+      "genetic-programming",
+      "large-language-models",
+      "llm",
+      "map-elites",
+      "optimization",
+      "program-synthesis",
+      "quality-diversity",
+      "scientific-discovery"
     ],
-    "lastRelease": "2026-11-02T06:35:08Z",
-    "lastCommit": "2026-12-21T13:16:40Z",
-    "lastTag": "2026-11-02T06:31:18Z",
-    "lastStableTag": "2026-11-02T06:31:18Z",
-    "commits90d": 148
+    "lastRelease": "2026-12-25T19:43:13Z",
+    "lastCommit": "2026-12-28T00:17:56Z",
+    "lastTag": "2026-12-25T19:40:37Z",
+    "lastStableTag": "2026-12-25T19:40:37Z",
+    "commits90d": 168
   },
   "alteryx/featuretools": {
-    "date": "2026-12-22",
+    "date": "2026-12-28",
     "id": 102908804,
-    "stars": 7699,
+    "stars": 7697,
     "score": 0,
     "archived": true,
     "pushed": "2026-12-08T20:56:15Z",
@@ -385,12 +386,12 @@
     "commits90d": 1
   },
   "amazon-science/chronos-forecasting": {
-    "date": "2026-12-22",
+    "date": "2026-12-28",
     "id": 762224673,
-    "stars": 6607,
-    "score": 76,
+    "stars": 6638,
+    "score": 77,
     "archived": false,
-    "pushed": "2026-12-21T13:21:27Z",
+    "pushed": "2026-12-22T08:52:47Z",
     "license": "Apache-2.0",
     "topics": [
       "forecasting",
@@ -408,80 +409,80 @@
       "transformers"
     ],
     "lastRelease": "2026-12-04T21:03:20Z",
-    "lastCommit": "2026-12-21T13:21:27Z",
+    "lastCommit": "2026-12-22T08:52:46Z",
     "lastTag": "2026-12-04T20:54:18Z",
     "lastStableTag": "2026-12-04T20:54:18Z",
-    "commits90d": 19
+    "commits90d": 20
   },
   "anomalyco/opencode": {
-    "date": "2026-12-22",
+    "date": "2026-12-28",
     "id": 975734319,
-    "stars": 235183,
-    "score": 87,
+    "stars": 237109,
+    "score": 88,
     "archived": false,
-    "pushed": "2026-12-22T08:28:39Z",
+    "pushed": "2026-12-28T13:31:22Z",
     "license": "MIT",
     "topics": [],
-    "lastRelease": "2026-12-20T07:28:46Z",
-    "lastCommit": "2026-12-22T08:28:27Z",
-    "lastTag": "2026-12-21T21:44:40Z",
-    "lastStableTag": "2026-12-20T06:36:25Z",
-    "commits90d": 12448
+    "lastRelease": "2026-12-22T10:06:34Z",
+    "lastCommit": "2026-12-28T13:26:50Z",
+    "lastTag": "2026-12-26T08:12:31Z",
+    "lastStableTag": "2026-12-22T08:36:28Z",
+    "commits90d": 12827
   },
   "anthropics/claude-agent-sdk-python": {
-    "date": "2026-12-22",
+    "date": "2026-12-28",
     "id": 1000486904,
-    "stars": 8839,
+    "stars": 8894,
     "score": 75,
     "archived": false,
-    "pushed": "2026-12-22T06:45:50Z",
+    "pushed": "2026-12-24T04:39:45Z",
     "license": "MIT",
     "topics": [],
-    "lastRelease": "2026-12-22T06:45:51Z",
-    "lastCommit": "2026-12-22T06:45:43Z",
-    "lastTag": "2026-12-22T06:45:47Z",
-    "lastStableTag": "2026-12-22T06:45:47Z",
-    "commits90d": 174
+    "lastRelease": "2026-12-24T04:39:47Z",
+    "lastCommit": "2026-12-24T04:39:37Z",
+    "lastTag": "2026-12-24T04:39:42Z",
+    "lastStableTag": "2026-12-24T04:39:42Z",
+    "commits90d": 170
   },
   "anthropics/claude-code": {
-    "date": "2026-12-22",
+    "date": "2026-12-28",
     "id": 937253475,
-    "stars": 160072,
+    "stars": 160774,
     "score": 77,
     "archived": false,
-    "pushed": "2026-12-22T06:55:26Z",
+    "pushed": "2026-12-28T01:05:32Z",
     "license": null,
     "topics": [],
-    "lastRelease": "2026-12-22T05:55:45Z",
-    "lastCommit": "2026-12-22T06:55:22Z",
-    "lastTag": "2026-12-22T05:55:07Z",
-    "lastStableTag": "2026-12-22T05:55:07Z",
-    "commits90d": 454
+    "lastRelease": "2026-12-24T03:55:01Z",
+    "lastCommit": "2026-12-28T01:05:29Z",
+    "lastTag": "2026-12-24T03:54:22Z",
+    "lastStableTag": "2026-12-24T03:54:22Z",
+    "commits90d": 448
   },
   "anthropics/skills": {
-    "date": "2026-12-22",
+    "date": "2026-12-28",
     "id": 1061953414,
-    "stars": 210692,
-    "score": 74,
+    "stars": 212997,
+    "score": 82,
     "archived": false,
-    "pushed": "2026-12-17T21:38:31Z",
+    "pushed": "2026-12-22T19:50:01Z",
     "license": null,
     "topics": [
       "agent-skills"
     ],
     "lastRelease": null,
-    "lastCommit": "2026-12-04T17:28:56Z",
+    "lastCommit": "2026-12-22T19:49:57Z",
     "lastTag": null,
     "lastStableTag": null,
-    "commits90d": 11
+    "commits90d": 10
   },
   "apache/airflow": {
-    "date": "2026-12-22",
+    "date": "2026-12-28",
     "id": 33884891,
-    "stars": 48029,
+    "stars": 48110,
     "score": 78,
     "archived": false,
-    "pushed": "2026-12-22T06:58:27Z",
+    "pushed": "2026-12-28T12:28:41Z",
     "license": "Apache-2.0",
     "topics": [
       "airflow",
@@ -506,15 +507,15 @@
       "workflow-orchestration"
     ],
     "lastRelease": "2026-12-14T12:49:14Z",
-    "lastCommit": "2026-12-22T06:58:26Z",
-    "lastTag": "2026-12-20T18:17:18+01:00",
-    "lastStableTag": null,
-    "commits90d": 2904
+    "lastCommit": "2026-12-28T12:28:14Z",
+    "lastTag": "2026-12-24T10:46:11+01:00",
+    "lastStableTag": "2026-12-24T10:46:11+01:00",
+    "commits90d": 2893
   },
   "argilla-io/argilla": {
-    "date": "2026-12-22",
+    "date": "2026-12-28",
     "id": 362500938,
-    "stars": 5246,
+    "stars": 5253,
     "score": 55,
     "archived": false,
     "pushed": "2026-12-21T23:38:24Z",
@@ -545,10 +546,10 @@
     "commits90d": 0
   },
   "argilla-io/distilabel": {
-    "date": "2026-12-22",
+    "date": "2026-12-28",
     "id": 705695450,
-    "stars": 3491,
-    "score": 53,
+    "stars": 3503,
+    "score": 54,
     "archived": false,
     "pushed": "2026-12-21T23:38:31Z",
     "license": "Apache-2.0",
@@ -570,12 +571,12 @@
     "commits90d": 0
   },
   "Arize-ai/phoenix": {
-    "date": "2026-12-22",
+    "date": "2026-12-28",
     "id": 564072810,
-    "stars": 12761,
+    "stars": 12843,
     "score": 73,
     "archived": false,
-    "pushed": "2026-12-22T08:26:25Z",
+    "pushed": "2026-12-28T13:23:19Z",
     "license": "NOASSERTION",
     "topics": [
       "llmops",
@@ -595,19 +596,19 @@
       "llamaindex",
       "smolagents"
     ],
-    "lastRelease": "2026-12-19T00:26:40Z",
-    "lastCommit": "2026-12-22T02:11:03Z",
-    "lastTag": "2026-12-19T00:26:18Z",
-    "lastStableTag": "2026-12-19T00:26:18Z",
-    "commits90d": 1055
+    "lastRelease": "2026-12-23T21:40:01Z",
+    "lastCommit": "2026-12-28T13:21:34Z",
+    "lastTag": "2026-12-23T21:39:42Z",
+    "lastStableTag": "2026-12-23T21:39:42Z",
+    "commits90d": 1057
   },
   "assafelovic/gpt-researcher": {
-    "date": "2026-12-22",
+    "date": "2026-12-28",
     "id": 639835356,
-    "stars": 31279,
+    "stars": 31377,
     "score": 77,
     "archived": false,
-    "pushed": "2026-12-19T09:31:54Z",
+    "pushed": "2026-12-27T12:16:04Z",
     "license": "Apache-2.0",
     "topics": [
       "ai",
@@ -622,17 +623,17 @@
       "mcp",
       "mcp-server"
     ],
-    "lastRelease": "2026-12-16T09:03:48Z",
-    "lastCommit": "2026-12-19T09:31:53Z",
-    "lastTag": "2026-12-16T08:26:39Z",
-    "lastStableTag": "2026-12-16T08:26:39Z",
-    "commits90d": 516
+    "lastRelease": "2026-12-27T12:15:41Z",
+    "lastCommit": "2026-12-27T12:15:27Z",
+    "lastTag": "2026-12-27T12:15:27Z",
+    "lastStableTag": "2026-12-27T12:15:27Z",
+    "commits90d": 741
   },
   "astroautomata/PySR": {
-    "date": "2026-12-22",
+    "date": "2026-12-28",
     "id": 295391759,
-    "stars": 4347,
-    "score": 70,
+    "stars": 4395,
+    "score": 71,
     "archived": false,
     "pushed": "2026-12-21T20:52:39Z",
     "license": "Apache-2.0",
@@ -657,12 +658,12 @@
     "lastCommit": "2026-11-23T21:40:47Z",
     "lastTag": "2026-11-23T00:17:14Z",
     "lastStableTag": "2026-11-23T00:17:14Z",
-    "commits90d": 49
+    "commits90d": 35
   },
   "AutoCodeRoverSG/auto-code-rover": {
-    "date": "2026-12-22",
+    "date": "2026-12-28",
     "id": 783546882,
-    "stars": 3106,
+    "stars": 3109,
     "score": 48,
     "archived": false,
     "pushed": "2026-11-01T12:04:27Z",
@@ -675,10 +676,10 @@
     "commits90d": 0
   },
   "autodistill/autodistill": {
-    "date": "2026-12-22",
+    "date": "2026-12-28",
     "id": 650318075,
     "stars": 2817,
-    "score": 58,
+    "score": 52,
     "archived": false,
     "pushed": "2026-09-29T02:01:23Z",
     "license": "Apache-2.0",
@@ -705,15 +706,15 @@
     "lastCommit": "2026-09-29T02:00:59Z",
     "lastTag": "2024-02-13T20:08:49Z",
     "lastStableTag": "2024-02-13T20:08:49Z",
-    "commits90d": 2
+    "commits90d": 0
   },
   "autogluon/autogluon": {
-    "date": "2026-12-22",
+    "date": "2026-12-28",
     "id": 199509705,
-    "stars": 10873,
+    "stars": 10889,
     "score": 72,
     "archived": false,
-    "pushed": "2026-12-21T09:23:52Z",
+    "pushed": "2026-12-28T09:02:57Z",
     "license": "Apache-2.0",
     "topics": [
       "automl",
@@ -738,15 +739,15 @@
       "python"
     ],
     "lastRelease": "2026-12-16T12:30:45Z",
-    "lastCommit": "2026-12-21T09:23:52Z",
+    "lastCommit": "2026-12-27T18:57:06Z",
     "lastTag": "2026-12-16T12:29:59Z",
     "lastStableTag": "2026-12-16T12:29:59Z",
-    "commits90d": 99
+    "commits90d": 86
   },
   "autogluon/autogluon-assistant": {
-    "date": "2026-12-22",
+    "date": "2026-12-28",
     "id": 793416920,
-    "stars": 318,
+    "stars": 319,
     "score": 50,
     "archived": false,
     "pushed": "2026-09-01T19:58:29Z",
@@ -767,24 +768,24 @@
     "commits90d": 0
   },
   "autogluon/tabarena": {
-    "date": "2026-12-22",
+    "date": "2026-12-28",
     "id": 641024512,
-    "stars": 388,
-    "score": 65,
+    "stars": 389,
+    "score": 63,
     "archived": false,
-    "pushed": "2026-12-21T17:41:49Z",
+    "pushed": "2026-12-24T23:45:34Z",
     "license": "Apache-2.0",
     "topics": [],
     "lastRelease": "2026-09-03T15:41:13Z",
-    "lastCommit": "2026-12-21T17:41:18Z",
+    "lastCommit": "2026-12-23T22:09:38Z",
     "lastTag": "2026-12-13T21:18:44Z",
     "lastStableTag": "2026-12-13T21:18:44Z",
-    "commits90d": 168
+    "commits90d": 173
   },
   "automl/Auto-PyTorch": {
-    "date": "2026-12-22",
+    "date": "2026-12-28",
     "id": 159791040,
-    "stars": 2536,
+    "stars": 2535,
     "score": 51,
     "archived": false,
     "pushed": "2024-04-09T06:17:08Z",
@@ -802,9 +803,9 @@
     "commits90d": 0
   },
   "automl/auto-sklearn": {
-    "date": "2026-12-22",
+    "date": "2026-12-28",
     "id": 38441254,
-    "stars": 8154,
+    "stars": 8155,
     "score": 55,
     "archived": false,
     "pushed": "2026-12-15T14:02:04Z",
@@ -828,7 +829,7 @@
     "commits90d": 0
   },
   "automl/autoweka": {
-    "date": "2026-12-22",
+    "date": "2026-12-28",
     "id": 43972447,
     "stars": 334,
     "score": 36,
@@ -843,7 +844,7 @@
     "commits90d": 0
   },
   "automl/NASLib": {
-    "date": "2026-12-22",
+    "date": "2026-12-28",
     "id": 185628775,
     "stars": 597,
     "score": 46,
@@ -862,12 +863,12 @@
     "commits90d": 0
   },
   "automl/SMAC3": {
-    "date": "2026-12-22",
+    "date": "2026-12-28",
     "id": 65900469,
-    "stars": 1277,
+    "stars": 1279,
     "score": 58,
     "archived": false,
-    "pushed": "2026-12-21T10:01:40Z",
+    "pushed": "2026-12-28T02:02:14Z",
     "license": "NOASSERTION",
     "topics": [
       "bayesian-optimization",
@@ -889,9 +890,9 @@
     "commits90d": 0
   },
   "awslabs/gluonts": {
-    "date": "2026-12-22",
+    "date": "2026-12-28",
     "id": 186872119,
-    "stars": 5275,
+    "stars": 5278,
     "score": 66,
     "archived": false,
     "pushed": "2026-12-18T14:52:23Z",
@@ -920,28 +921,28 @@
     "commits90d": 8
   },
   "axolotl-ai-cloud/axolotl": {
-    "date": "2026-12-22",
+    "date": "2026-12-28",
     "id": 627727693,
-    "stars": 12812,
+    "stars": 12828,
     "score": 73,
     "archived": false,
-    "pushed": "2026-12-21T19:37:33Z",
+    "pushed": "2026-12-25T18:23:23Z",
     "license": "Apache-2.0",
     "topics": [
       "fine-tuning",
       "llm"
     ],
     "lastRelease": "2026-12-14T10:43:31Z",
-    "lastCommit": "2026-12-17T19:07:24Z",
+    "lastCommit": "2026-12-23T10:05:36Z",
     "lastTag": "2026-12-14T10:39:16Z",
     "lastStableTag": "2026-12-14T10:39:16Z",
-    "commits90d": 259
+    "commits90d": 236
   },
   "bayesian-optimization/BayesianOptimization": {
-    "date": "2026-12-22",
+    "date": "2026-12-28",
     "id": 20556335,
-    "stars": 8747,
-    "score": 70,
+    "stars": 8751,
+    "score": 69,
     "archived": false,
     "pushed": "2026-12-21T11:53:47Z",
     "license": "MIT",
@@ -959,7 +960,7 @@
     "commits90d": 10
   },
   "beeevita/EvoPrompt": {
-    "date": "2026-12-22",
+    "date": "2026-12-28",
     "id": 703337948,
     "stars": 257,
     "score": 44,
@@ -974,9 +975,9 @@
     "commits90d": 0
   },
   "bentoml/BentoML": {
-    "date": "2026-12-22",
+    "date": "2026-12-28",
     "id": 178976529,
-    "stars": 8991,
+    "stars": 8999,
     "score": 71,
     "archived": false,
     "pushed": "2026-12-10T01:31:09Z",
@@ -1005,12 +1006,12 @@
     "commits90d": 8
   },
   "BerriAI/litellm": {
-    "date": "2026-12-22",
+    "date": "2026-12-28",
     "id": 671269505,
-    "stars": 65499,
-    "score": 78,
+    "stars": 66283,
+    "score": 80,
     "archived": false,
-    "pushed": "2026-12-22T08:29:28Z",
+    "pushed": "2026-12-28T13:29:43Z",
     "license": "NOASSERTION",
     "topics": [
       "anthropic",
@@ -1030,17 +1031,17 @@
       "rust",
       "rust-ai"
     ],
-    "lastRelease": "2026-12-19T02:37:14Z",
-    "lastCommit": "2026-12-22T08:15:33Z",
-    "lastTag": "2026-12-19T00:33:44Z",
-    "lastStableTag": "2026-12-19T00:33:44Z",
-    "commits90d": 7103
+    "lastRelease": "2026-12-25T02:10:08Z",
+    "lastCommit": "2026-12-28T13:29:41Z",
+    "lastTag": "2026-12-24T23:52:03Z",
+    "lastStableTag": "2026-12-24T23:52:03Z",
+    "commits90d": 7590
   },
   "bespokelabsai/curator": {
-    "date": "2026-12-22",
+    "date": "2026-12-28",
     "id": 879473096,
-    "stars": 1771,
-    "score": 65,
+    "stars": 1777,
+    "score": 66,
     "archived": false,
     "pushed": "2026-11-02T15:19:00Z",
     "license": "Apache-2.0",
@@ -1061,12 +1062,12 @@
     "lastCommit": "2026-11-02T15:19:00Z",
     "lastTag": "2026-10-25T11:01:33-07:00",
     "lastStableTag": "2026-10-25T11:01:33-07:00",
-    "commits90d": 25
+    "commits90d": 23
   },
   "bitsandbytes-foundation/bitsandbytes": {
-    "date": "2026-12-22",
+    "date": "2026-12-28",
     "id": 373674258,
-    "stars": 8578,
+    "stars": 8577,
     "score": 71,
     "archived": false,
     "pushed": "2026-12-14T14:34:25Z",
@@ -1085,9 +1086,9 @@
     "commits90d": 37
   },
   "blue-yonder/tsfresh": {
-    "date": "2026-12-22",
+    "date": "2026-12-28",
     "id": 71996613,
-    "stars": 9509,
+    "stars": 9513,
     "score": 71,
     "archived": false,
     "pushed": "2026-12-20T21:26:30Z",
@@ -1104,12 +1105,12 @@
     "commits90d": 25
   },
   "browser-use/browser-use": {
-    "date": "2026-12-22",
+    "date": "2026-12-28",
     "id": 881458615,
-    "stars": 124084,
+    "stars": 124558,
     "score": 83,
     "archived": false,
-    "pushed": "2026-12-21T11:25:57Z",
+    "pushed": "2026-12-28T11:26:04Z",
     "license": "MIT",
     "topics": [
       "llm",
@@ -1132,18 +1133,18 @@
       "browser-infrastructure"
     ],
     "lastRelease": "2026-12-08T21:30:45Z",
-    "lastCommit": "2026-12-16T19:51:23Z",
+    "lastCommit": "2026-12-26T16:58:15Z",
     "lastTag": "2026-12-08T21:30:20Z",
     "lastStableTag": "2026-12-08T21:30:20Z",
-    "commits90d": 875
+    "commits90d": 935
   },
   "browserbase/stagehand": {
-    "date": "2026-12-22",
+    "date": "2026-12-28",
     "id": 776908852,
-    "stars": 26385,
+    "stars": 26433,
     "score": 76,
     "archived": false,
-    "pushed": "2026-12-21T22:38:44Z",
+    "pushed": "2026-12-24T23:56:15Z",
     "license": "MIT",
     "topics": [
       "agents",
@@ -1162,18 +1163,18 @@
       "web-scraping"
     ],
     "lastRelease": "2026-12-16T03:02:23Z",
-    "lastCommit": "2026-12-19T00:11:51Z",
-    "lastTag": "2026-12-19T00:11:51Z",
+    "lastCommit": "2026-12-24T23:49:00Z",
+    "lastTag": "2026-12-24T23:49:00Z",
     "lastStableTag": null,
-    "commits90d": 276
+    "commits90d": 267
   },
   "bytedance/deer-flow": {
-    "date": "2026-12-22",
+    "date": "2026-12-28",
     "id": 979115477,
-    "stars": 86695,
+    "stars": 86951,
     "score": 81,
     "archived": false,
-    "pushed": "2026-12-22T06:56:00Z",
+    "pushed": "2026-12-28T13:35:34Z",
     "license": "MIT",
     "topics": [
       "agent",
@@ -1196,15 +1197,15 @@
       "superagent"
     ],
     "lastRelease": "2026-11-04T12:56:57Z",
-    "lastCommit": "2026-12-22T01:36:41Z",
+    "lastCommit": "2026-12-28T13:35:34Z",
     "lastTag": "2026-11-04T06:46:47Z",
     "lastStableTag": "2026-11-04T06:46:47Z",
-    "commits90d": 2033
+    "commits90d": 2046
   },
   "camel-ai/camel": {
-    "date": "2026-12-22",
+    "date": "2026-12-28",
     "id": 615510678,
-    "stars": 18153,
+    "stars": 18170,
     "score": 74,
     "archived": false,
     "pushed": "2026-12-21T12:47:53Z",
@@ -1227,12 +1228,12 @@
     "commits90d": 17
   },
   "charmbracelet/crush": {
-    "date": "2026-12-22",
+    "date": "2026-12-28",
     "id": 987670088,
-    "stars": 29806,
+    "stars": 29885,
     "score": 75,
     "archived": false,
-    "pushed": "2026-12-22T08:26:10Z",
+    "pushed": "2026-12-28T10:46:57Z",
     "license": "NOASSERTION",
     "topics": [
       "agentic-ai",
@@ -1240,16 +1241,16 @@
       "llms",
       "ravishing"
     ],
-    "lastRelease": "2026-12-17T16:55:50Z",
-    "lastCommit": "2026-12-22T08:19:59Z",
-    "lastTag": "2026-12-21T14:50:13Z",
-    "lastStableTag": "2026-12-17T20:44:15+04:00",
-    "commits90d": 979
+    "lastRelease": "2026-12-24T21:42:20Z",
+    "lastCommit": "2026-12-28T10:46:56Z",
+    "lastTag": "2026-12-26T22:14:40Z",
+    "lastStableTag": "2026-12-24T16:34:34-05:00",
+    "commits90d": 1129
   },
   "ChristosChristofidis/awesome-deep-learning": {
-    "date": "2026-12-22",
+    "date": "2026-12-28",
     "id": 28723659,
-    "stars": 29306,
+    "stars": 29319,
     "score": 52,
     "archived": false,
     "pushed": "2025-05-26T12:28:00Z",
@@ -1272,9 +1273,9 @@
     "commits90d": 0
   },
   "cleanlab/cleanlab": {
-    "date": "2026-12-22",
+    "date": "2026-12-28",
     "id": 132975485,
-    "stars": 11795,
+    "stars": 11799,
     "score": 58,
     "archived": false,
     "pushed": "2026-01-13T17:39:04Z",
@@ -1308,9 +1309,9 @@
     "commits90d": 0
   },
   "clearml/clearml": {
-    "date": "2026-12-22",
+    "date": "2026-12-28",
     "id": 191126383,
-    "stars": 6987,
+    "stars": 6995,
     "score": 71,
     "archived": false,
     "pushed": "2026-12-22T05:34:48Z",
@@ -1336,28 +1337,28 @@
     "lastCommit": "2026-12-15T09:17:42Z",
     "lastTag": "2026-12-13T11:21:24Z",
     "lastStableTag": "2026-12-13T11:21:24Z",
-    "commits90d": 49
+    "commits90d": 47
   },
   "cline/cline": {
-    "date": "2026-12-22",
+    "date": "2026-12-28",
     "id": 824874689,
-    "stars": 72288,
+    "stars": 72411,
     "score": 79,
     "archived": false,
-    "pushed": "2026-12-21T02:21:50Z",
+    "pushed": "2026-12-23T21:24:18Z",
     "license": "Apache-2.0",
     "topics": [],
     "lastRelease": "2026-12-16T20:55:44Z",
     "lastCommit": "2026-12-16T19:26:01Z",
     "lastTag": "2026-12-16T19:26:01Z",
     "lastStableTag": "2026-12-16T19:26:01Z",
-    "commits90d": 420
+    "commits90d": 347
   },
   "cod3licious/autofeat": {
-    "date": "2026-12-22",
+    "date": "2026-12-28",
     "id": 167006843,
     "stars": 546,
-    "score": 46,
+    "score": 45,
     "archived": false,
     "pushed": "2026-01-06T22:56:18Z",
     "license": "MIT",
@@ -1379,12 +1380,12 @@
     "commits90d": 0
   },
   "comet-ml/opik": {
-    "date": "2026-12-22",
+    "date": "2026-12-28",
     "id": 638951438,
-    "stars": 23692,
+    "stars": 23739,
     "score": 76,
     "archived": false,
-    "pushed": "2026-12-22T08:29:00Z",
+    "pushed": "2026-12-28T13:35:30Z",
     "license": "Apache-2.0",
     "topics": [
       "open-source",
@@ -1399,19 +1400,19 @@
       "llmops",
       "evaluation"
     ],
-    "lastRelease": "2026-12-22T08:13:51Z",
-    "lastCommit": "2026-12-22T08:14:36Z",
-    "lastTag": "2026-12-21T10:35:38Z",
-    "lastStableTag": "2026-12-21T10:35:38Z",
-    "commits90d": 1587
+    "lastRelease": "2026-12-28T13:04:36Z",
+    "lastCommit": "2026-12-28T13:35:27Z",
+    "lastTag": "2026-12-28T13:05:17Z",
+    "lastStableTag": "2026-12-28T13:05:17Z",
+    "commits90d": 1603
   },
   "Companion-Inc/feynman": {
-    "date": "2026-12-22",
+    "date": "2026-12-28",
     "id": 1186559664,
-    "stars": 10259,
-    "score": 73,
+    "stars": 10832,
+    "score": 83,
     "archived": false,
-    "pushed": "2026-12-21T14:41:09Z",
+    "pushed": "2026-12-26T14:44:36Z",
     "license": "MIT",
     "topics": [
       "ai-agent",
@@ -1421,19 +1422,19 @@
       "pi-coding-agent",
       "research"
     ],
-    "lastRelease": "2026-12-21T14:41:09Z",
-    "lastCommit": "2026-12-21T14:26:08Z",
-    "lastTag": "2026-12-21T14:26:08Z",
-    "lastStableTag": "2026-12-21T14:26:08Z",
-    "commits90d": 371
+    "lastRelease": "2026-12-26T14:44:36Z",
+    "lastCommit": "2026-12-26T14:31:51Z",
+    "lastTag": "2026-12-26T14:31:51Z",
+    "lastStableTag": "2026-12-26T14:31:51Z",
+    "commits90d": 230
   },
   "confident-ai/deepeval": {
-    "date": "2026-12-22",
+    "date": "2026-12-28",
     "id": 676829188,
-    "stars": 20392,
-    "score": 80,
+    "stars": 20523,
+    "score": 81,
     "archived": false,
-    "pushed": "2026-12-21T08:12:12Z",
+    "pushed": "2026-12-27T05:54:08Z",
     "license": "Apache-2.0",
     "topics": [
       "evaluation-metrics",
@@ -1444,15 +1445,15 @@
       "python"
     ],
     "lastRelease": "2026-09-22T16:36:00Z",
-    "lastCommit": "2026-12-21T08:11:53Z",
+    "lastCommit": "2026-12-27T05:53:49Z",
     "lastTag": "2026-12-01T19:40:45Z",
     "lastStableTag": "2026-12-01T19:40:45Z",
-    "commits90d": 749
+    "commits90d": 737
   },
   "confident-ai/deepteam": {
-    "date": "2026-12-22",
+    "date": "2026-12-28",
     "id": 943088234,
-    "stars": 3174,
+    "stars": 3183,
     "score": 70,
     "archived": false,
     "pushed": "2026-12-10T06:55:11Z",
@@ -1468,15 +1469,15 @@
     "lastCommit": "2026-12-10T06:55:11Z",
     "lastTag": "2026-08-12T19:00:52Z",
     "lastStableTag": "2026-08-12T19:00:52Z",
-    "commits90d": 71
+    "commits90d": 70
   },
   "continuedev/continue": {
-    "date": "2026-12-22",
+    "date": "2026-12-28",
     "id": 644686905,
-    "stars": 36716,
+    "stars": 36752,
     "score": 70,
     "archived": false,
-    "pushed": "2026-12-20T11:00:14Z",
+    "pushed": "2026-12-28T01:41:59Z",
     "license": "Apache-2.0",
     "topics": [
       "open-source",
@@ -1492,9 +1493,9 @@
     "commits90d": 0
   },
   "coze-dev/coze-loop": {
-    "date": "2026-12-22",
+    "date": "2026-12-28",
     "id": 1007406267,
-    "stars": 5830,
+    "stars": 5835,
     "score": 70,
     "archived": false,
     "pushed": "2026-11-17T07:00:17Z",
@@ -1522,15 +1523,15 @@
     "lastCommit": "2026-11-10T08:43:28Z",
     "lastTag": "2026-03-26T10:01:46Z",
     "lastStableTag": "2026-03-26T10:01:46Z",
-    "commits90d": 24
+    "commits90d": 23
   },
   "crewAIInc/crewAI": {
-    "date": "2026-12-22",
+    "date": "2026-12-28",
     "id": 710601088,
-    "stars": 62126,
+    "stars": 62336,
     "score": 80,
     "archived": false,
-    "pushed": "2026-12-22T06:52:16Z",
+    "pushed": "2026-12-28T10:31:17Z",
     "license": "MIT",
     "topics": [
       "agents",
@@ -1539,19 +1540,19 @@
       "llms",
       "aiagentframework"
     ],
-    "lastRelease": "2026-12-19T01:12:48Z",
-    "lastCommit": "2026-12-22T06:49:41Z",
-    "lastTag": "2026-12-18T17:12:44-08:00",
-    "lastStableTag": "2026-12-18T17:12:44-08:00",
-    "commits90d": 555
+    "lastRelease": "2026-12-27T21:56:28Z",
+    "lastCommit": "2026-12-27T21:56:12Z",
+    "lastTag": "2026-12-27T13:56:24-08:00",
+    "lastStableTag": "2026-12-27T13:56:24-08:00",
+    "commits90d": 585
   },
   "cvat-ai/cvat": {
-    "date": "2026-12-22",
+    "date": "2026-12-28",
     "id": 139156354,
-    "stars": 17340,
+    "stars": 17380,
     "score": 74,
     "archived": false,
-    "pushed": "2026-12-22T08:10:17Z",
+    "pushed": "2026-12-28T13:16:04Z",
     "license": "MIT",
     "topics": [
       "video-annotation",
@@ -1575,19 +1576,19 @@
       "audio-transcription",
       "yolo"
     ],
-    "lastRelease": "2026-12-14T18:51:48Z",
-    "lastCommit": "2026-12-21T22:45:53Z",
-    "lastTag": "2026-12-14T18:51:43Z",
-    "lastStableTag": "2026-12-14T18:51:43Z",
-    "commits90d": 312
+    "lastRelease": "2026-12-22T17:08:05Z",
+    "lastCommit": "2026-12-28T13:13:57Z",
+    "lastTag": "2026-12-22T17:08:01Z",
+    "lastStableTag": "2026-12-22T17:08:01Z",
+    "commits90d": 316
   },
   "CVHub520/X-AnyLabeling": {
-    "date": "2026-12-22",
+    "date": "2026-12-28",
     "id": 644293378,
-    "stars": 11198,
+    "stars": 11226,
     "score": 73,
     "archived": false,
-    "pushed": "2026-12-21T16:09:22Z",
+    "pushed": "2026-12-26T03:56:22Z",
     "license": "GPL-3.0",
     "topics": [
       "sam",
@@ -1612,13 +1613,13 @@
       "point-cloud"
     ],
     "lastRelease": "2026-12-19T05:09:08Z",
-    "lastCommit": "2026-12-21T16:09:10Z",
+    "lastCommit": "2026-12-26T03:56:19Z",
     "lastTag": "2026-12-19T04:39:47Z",
     "lastStableTag": "2026-12-19T04:39:47Z",
-    "commits90d": 142
+    "commits90d": 143
   },
   "D-X-Y/NAS-Bench-201": {
-    "date": "2026-12-22",
+    "date": "2026-12-28",
     "id": 89270920,
     "stars": 650,
     "score": 46,
@@ -1639,12 +1640,12 @@
     "commits90d": 0
   },
   "dagster-io/dagster": {
-    "date": "2026-12-22",
+    "date": "2026-12-28",
     "id": 131619646,
-    "stars": 16574,
+    "stars": 16599,
     "score": 74,
     "archived": false,
-    "pushed": "2026-12-21T21:05:00Z",
+    "pushed": "2026-12-23T14:33:41Z",
     "license": "Apache-2.0",
     "topics": [
       "data-pipelines",
@@ -1664,15 +1665,15 @@
       "metadata"
     ],
     "lastRelease": "2026-12-18T23:05:01Z",
-    "lastCommit": "2026-12-21T21:04:53Z",
+    "lastCommit": "2026-12-23T14:33:36Z",
     "lastTag": "2026-12-18T23:04:20Z",
     "lastStableTag": "2026-12-18T23:04:20Z",
-    "commits90d": 396
+    "commits90d": 382
   },
   "Data-Centric-AI-Community/fg-data-profiling": {
-    "date": "2026-12-22",
+    "date": "2026-12-28",
     "id": 49346299,
-    "stars": 13777,
+    "stars": 13778,
     "score": 71,
     "archived": false,
     "pushed": "2026-11-16T20:06:40Z",
@@ -1706,12 +1707,12 @@
     "commits90d": 11
   },
   "data-privacy-stack/presidio": {
-    "date": "2026-12-22",
+    "date": "2026-12-28",
     "id": 132129752,
-    "stars": 12440,
-    "score": 78,
+    "stars": 12873,
+    "score": 83,
     "archived": false,
-    "pushed": "2026-12-22T02:27:06Z",
+    "pushed": "2026-12-27T04:27:47Z",
     "license": "MIT",
     "topics": [
       "python",
@@ -1736,13 +1737,13 @@
       "anonymization"
     ],
     "lastRelease": "2026-10-27T09:26:55Z",
-    "lastCommit": "2026-12-21T12:20:31Z",
+    "lastCommit": "2026-12-27T04:27:43Z",
     "lastTag": "2026-10-27T09:03:13Z",
     "lastStableTag": "2026-10-27T09:03:13Z",
-    "commits90d": 46
+    "commits90d": 45
   },
   "datadreamer-dev/DataDreamer": {
-    "date": "2026-12-22",
+    "date": "2026-12-28",
     "id": 648788010,
     "stars": 1127,
     "score": 48,
@@ -1776,12 +1777,12 @@
     "commits90d": 0
   },
   "datajuicer/data-juicer": {
-    "date": "2026-12-22",
+    "date": "2026-12-28",
     "id": 673277958,
-    "stars": 7350,
+    "stars": 7365,
     "score": 72,
     "archived": false,
-    "pushed": "2026-12-22T07:58:19Z",
+    "pushed": "2026-12-28T13:17:51Z",
     "license": "Apache-2.0",
     "topics": [
       "data-analysis",
@@ -1800,15 +1801,15 @@
       "foundation-models"
     ],
     "lastRelease": "2026-12-10T06:46:40Z",
-    "lastCommit": "2026-12-22T07:22:31Z",
+    "lastCommit": "2026-12-28T13:05:04Z",
     "lastTag": "2026-12-10T06:45:57Z",
     "lastStableTag": "2026-12-10T06:45:57Z",
-    "commits90d": 270
+    "commits90d": 338
   },
   "daytonaio/daytona": {
-    "date": "2026-12-22",
+    "date": "2026-12-28",
     "id": 753490180,
-    "stars": 71084,
+    "stars": 71040,
     "score": 0,
     "archived": true,
     "pushed": "2026-07-24T07:12:07Z",
@@ -1830,9 +1831,9 @@
     "commits90d": 0
   },
   "deepchecks/deepchecks": {
-    "date": "2026-12-22",
+    "date": "2026-12-28",
     "id": 415969774,
-    "stars": 4078,
+    "stars": 4076,
     "score": 49,
     "archived": false,
     "pushed": "2025-12-28T12:07:44Z",
@@ -1860,12 +1861,12 @@
     "commits90d": 0
   },
   "deepseek-ai/deepseek-harness": {
-    "date": "2026-12-22",
+    "date": "2026-12-28",
     "id": 1333065091,
-    "stars": 298544,
-    "score": 84,
+    "stars": 301559,
+    "score": 92,
     "archived": false,
-    "pushed": "2026-12-17T11:51:47Z",
+    "pushed": "2026-12-26T16:13:33Z",
     "license": "MIT",
     "topics": [
       "cordis",
@@ -1874,18 +1875,18 @@
       "ai-agents"
     ],
     "lastRelease": null,
-    "lastCommit": "2026-12-17T11:31:37Z",
-    "lastTag": "2026-12-17T10:45:39Z",
+    "lastCommit": "2026-12-26T15:42:48Z",
+    "lastTag": "2026-12-26T15:42:48Z",
     "lastStableTag": null,
-    "commits90d": 12176
+    "commits90d": 11906
   },
   "deepset-ai/haystack": {
-    "date": "2026-12-22",
+    "date": "2026-12-28",
     "id": 221654678,
-    "stars": 27298,
+    "stars": 27338,
     "score": 76,
     "archived": false,
-    "pushed": "2026-12-22T02:10:39Z",
+    "pushed": "2026-12-28T13:01:06Z",
     "license": "Apache-2.0",
     "topics": [
       "semantic-search",
@@ -1910,18 +1911,18 @@
       "multi-agent"
     ],
     "lastRelease": "2026-12-10T15:04:44Z",
-    "lastCommit": "2026-12-21T21:20:59Z",
+    "lastCommit": "2026-12-28T12:01:43Z",
     "lastTag": "2026-12-10T15:03:44Z",
     "lastStableTag": "2026-12-10T15:03:44Z",
-    "commits90d": 852
+    "commits90d": 788
   },
   "e2b-dev/E2B": {
-    "date": "2026-12-22",
+    "date": "2026-12-28",
     "id": 609539715,
-    "stars": 15329,
-    "score": 77,
+    "stars": 15405,
+    "score": 76,
     "archived": false,
-    "pushed": "2026-12-21T07:16:53Z",
+    "pushed": "2026-12-28T07:25:18Z",
     "license": "Apache-2.0",
     "topics": [
       "ai",
@@ -1943,32 +1944,32 @@
       "code-interpreter",
       "copilot"
     ],
-    "lastRelease": "2026-12-14T15:25:46Z",
-    "lastCommit": "2026-12-16T14:30:48Z",
-    "lastTag": "2026-12-14T15:25:21Z",
+    "lastRelease": "2026-12-23T19:30:54Z",
+    "lastCommit": "2026-12-23T19:30:30Z",
+    "lastTag": "2026-12-23T19:30:45Z",
     "lastStableTag": null,
-    "commits90d": 192
+    "commits90d": 194
   },
   "earendil-works/pi": {
-    "date": "2026-12-22",
+    "date": "2026-12-28",
     "id": 1035029907,
-    "stars": 128208,
-    "score": 87,
+    "stars": 130151,
+    "score": 88,
     "archived": false,
-    "pushed": "2026-12-22T07:43:42Z",
+    "pushed": "2026-12-28T02:37:20Z",
     "license": "MIT",
     "topics": [],
-    "lastRelease": "2026-12-21T22:24:09Z",
-    "lastCommit": "2026-12-22T07:39:21Z",
-    "lastTag": "2026-12-21T21:53:41Z",
-    "lastStableTag": "2026-12-21T21:53:41Z",
-    "commits90d": 9115
+    "lastRelease": "2026-12-25T18:51:28Z",
+    "lastCommit": "2026-12-28T02:37:06Z",
+    "lastTag": "2026-12-25T18:26:38Z",
+    "lastStableTag": "2026-12-25T18:26:38Z",
+    "commits90d": 9671
   },
   "Eladlev/AutoPrompt": {
-    "date": "2026-12-22",
+    "date": "2026-12-28",
     "id": 726570398,
-    "stars": 3020,
-    "score": 51,
+    "stars": 3023,
+    "score": 52,
     "archived": false,
     "pushed": "2025-12-02T17:23:20Z",
     "license": "Apache-2.0",
@@ -1984,9 +1985,9 @@
     "commits90d": 0
   },
   "EleutherAI/lm-evaluation-harness": {
-    "date": "2026-12-22",
+    "date": "2026-12-28",
     "id": 290909192,
-    "stars": 14724,
+    "stars": 14769,
     "score": 75,
     "archived": false,
     "pushed": "2026-12-21T14:44:09Z",
@@ -2003,9 +2004,9 @@
     "commits90d": 60
   },
   "EpistasisLab/tpot": {
-    "date": "2026-12-22",
+    "date": "2026-12-28",
     "id": 45495679,
-    "stars": 10061,
+    "stars": 10059,
     "score": 55,
     "archived": false,
     "pushed": "2025-09-11T21:32:19Z",
@@ -2039,9 +2040,9 @@
     "commits90d": 0
   },
   "EthicalML/awesome-production-machine-learning": {
-    "date": "2026-12-22",
+    "date": "2026-12-28",
     "id": 144863525,
-    "stars": 21174,
+    "stars": 21197,
     "score": 74,
     "archived": false,
     "pushed": "2026-12-19T17:13:46Z",
@@ -2071,12 +2072,12 @@
     "lastCommit": "2026-12-19T17:13:45Z",
     "lastTag": "2026-11-24T07:55:19Z",
     "lastStableTag": "2026-11-24T07:55:19Z",
-    "commits90d": 31
+    "commits90d": 30
   },
   "evidentlyai/evidently": {
-    "date": "2026-12-22",
+    "date": "2026-12-28",
     "id": 315977578,
-    "stars": 8169,
+    "stars": 8176,
     "score": 70,
     "archived": false,
     "pushed": "2026-09-29T08:32:43Z",
@@ -2104,12 +2105,12 @@
     "commits90d": 0
   },
   "EvolvingLMMs-Lab/lmms-eval": {
-    "date": "2026-12-22",
+    "date": "2026-12-28",
     "id": 768612800,
-    "stars": 4534,
+    "stars": 4541,
     "score": 65,
     "archived": false,
-    "pushed": "2026-12-16T11:17:17Z",
+    "pushed": "2026-12-28T13:24:13Z",
     "license": "NOASSERTION",
     "topics": [
       "agi",
@@ -2124,16 +2125,16 @@
       "vlm",
       "multimodal-evaluation"
     ],
-    "lastRelease": "2026-10-30T13:51:49Z",
-    "lastCommit": "2026-12-16T11:17:16Z",
-    "lastTag": "2026-10-30T13:16:36Z",
-    "lastStableTag": "2026-10-30T13:16:36Z",
-    "commits90d": 256
+    "lastRelease": "2026-12-27T11:21:23Z",
+    "lastCommit": "2026-12-28T09:09:27Z",
+    "lastTag": "2026-12-26T22:49:02Z",
+    "lastStableTag": "2026-12-26T22:49:02Z",
+    "commits90d": 321
   },
   "exo-explore/exo": {
-    "date": "2026-12-22",
+    "date": "2026-12-28",
     "id": 819554665,
-    "stars": 48909,
+    "stars": 48989,
     "score": 78,
     "archived": false,
     "pushed": "2026-11-06T22:00:57Z",
@@ -2146,24 +2147,24 @@
     "commits90d": 172
   },
   "facebookresearch/nevergrad": {
-    "date": "2026-12-22",
+    "date": "2026-12-28",
     "id": 158468845,
-    "stars": 4251,
-    "score": 69,
+    "stars": 4250,
+    "score": 68,
     "archived": false,
-    "pushed": "2026-12-20T13:24:25Z",
+    "pushed": "2026-12-24T14:03:34Z",
     "license": "MIT",
     "topics": [],
     "lastRelease": "2025-04-23T15:28:19Z",
-    "lastCommit": "2026-12-20T13:24:25Z",
+    "lastCommit": "2026-12-24T14:03:33Z",
     "lastTag": "2025-04-23T15:27:35Z",
     "lastStableTag": "2025-04-23T15:27:35Z",
-    "commits90d": 21
+    "commits90d": 29
   },
   "fbdesignpro/sweetviz": {
-    "date": "2026-12-22",
+    "date": "2026-12-28",
     "id": 262600128,
-    "stars": 3137,
+    "stars": 3136,
     "score": 57,
     "archived": false,
     "pushed": "2026-04-11T19:21:12Z",
@@ -2190,12 +2191,12 @@
     "commits90d": 0
   },
   "feast-dev/feast": {
-    "date": "2026-12-22",
+    "date": "2026-12-28",
     "id": 161133770,
-    "stars": 7407,
+    "stars": 7415,
     "score": 71,
     "archived": false,
-    "pushed": "2026-12-22T08:04:46Z",
+    "pushed": "2026-12-26T13:44:25Z",
     "license": "Apache-2.0",
     "topics": [
       "machine-learning",
@@ -2210,15 +2211,15 @@
       "data-quality"
     ],
     "lastRelease": "2026-12-04T13:49:16Z",
-    "lastCommit": "2026-12-22T08:04:45Z",
+    "lastCommit": "2026-12-26T13:44:24Z",
     "lastTag": "2026-12-04T13:49:08Z",
     "lastStableTag": "2026-12-04T13:49:08Z",
-    "commits90d": 365
+    "commits90d": 386
   },
   "feature-engine/feature_engine": {
-    "date": "2026-12-22",
+    "date": "2026-12-28",
     "id": 163630824,
-    "stars": 2302,
+    "stars": 2303,
     "score": 61,
     "archived": false,
     "pushed": "2026-12-22T05:40:55Z",
@@ -2239,12 +2240,12 @@
     "commits90d": 1
   },
   "fivetran/great_expectations": {
-    "date": "2026-12-22",
+    "date": "2026-12-28",
     "id": 103071520,
-    "stars": 12004,
+    "stars": 12011,
     "score": 72,
     "archived": false,
-    "pushed": "2026-12-15T22:15:23Z",
+    "pushed": "2026-12-23T20:31:32Z",
     "license": "Apache-2.0",
     "topics": [
       "pipeline-tests",
@@ -2272,12 +2273,12 @@
     "lastCommit": "2026-12-15T17:08:52Z",
     "lastTag": "2026-11-12T20:34:56+01:00",
     "lastStableTag": "2026-11-12T20:34:56+01:00",
-    "commits90d": 85
+    "commits90d": 75
   },
   "FlowiseAI/Flowise": {
-    "date": "2026-12-22",
+    "date": "2026-12-28",
     "id": 621803253,
-    "stars": 55626,
+    "stars": 55631,
     "score": 0,
     "archived": true,
     "pushed": "2026-08-13T12:38:19Z",
@@ -2308,12 +2309,12 @@
     "commits90d": 0
   },
   "flyteorg/flyte": {
-    "date": "2026-12-22",
+    "date": "2026-12-28",
     "id": 216628419,
-    "stars": 7814,
+    "stars": 7815,
     "score": 70,
     "archived": false,
-    "pushed": "2026-12-21T20:44:56Z",
+    "pushed": "2026-12-28T09:43:55Z",
     "license": "Apache-2.0",
     "topics": [
       "machine-learning",
@@ -2333,18 +2334,18 @@
       "sovereign-infrastructure"
     ],
     "lastRelease": "2026-12-18T06:13:18Z",
-    "lastCommit": "2026-12-19T07:16:37Z",
+    "lastCommit": "2026-12-28T08:01:24Z",
     "lastTag": "2026-12-18T05:59:52Z",
     "lastStableTag": "2026-12-18T05:59:52Z",
-    "commits90d": 334
+    "commits90d": 345
   },
   "Fosowl/agenticSeek": {
-    "date": "2026-12-22",
+    "date": "2026-12-28",
     "id": 935604638,
-    "stars": 27761,
+    "stars": 27781,
     "score": 74,
     "archived": false,
-    "pushed": "2026-12-20T11:24:21Z",
+    "pushed": "2026-12-24T13:58:39Z",
     "license": "GPL-3.0",
     "topics": [
       "agentic-ai",
@@ -2357,16 +2358,16 @@
       "autonomous-agents"
     ],
     "lastRelease": null,
-    "lastCommit": "2026-12-20T11:24:20Z",
+    "lastCommit": "2026-12-24T13:58:39Z",
     "lastTag": null,
     "lastStableTag": null,
-    "commits90d": 83
+    "commits90d": 81
   },
   "Future-House/paper-qa": {
-    "date": "2026-12-22",
+    "date": "2026-12-28",
     "id": 597583114,
-    "stars": 9809,
-    "score": 70,
+    "stars": 9837,
+    "score": 69,
     "archived": false,
     "pushed": "2026-12-14T21:44:07Z",
     "license": "Apache-2.0",
@@ -2383,12 +2384,12 @@
     "commits90d": 2
   },
   "gepa-ai/gepa": {
-    "date": "2026-12-22",
+    "date": "2026-12-28",
     "id": 1032419366,
-    "stars": 7929,
+    "stars": 8029,
     "score": 79,
     "archived": false,
-    "pushed": "2026-12-14T12:45:03Z",
+    "pushed": "2026-12-28T12:50:09Z",
     "license": "MIT",
     "topics": [
       "agent-skills",
@@ -2411,18 +2412,18 @@
       "prompt-optimization"
     ],
     "lastRelease": "2026-07-15T14:50:58Z",
-    "lastCommit": "2026-12-09T20:28:11Z",
+    "lastCommit": "2026-12-28T08:55:07Z",
     "lastTag": "2026-07-15T14:44:09Z",
     "lastStableTag": "2026-07-15T14:44:09Z",
-    "commits90d": 80
+    "commits90d": 102
   },
   "getzep/graphiti": {
-    "date": "2026-12-22",
+    "date": "2026-12-28",
     "id": 840056306,
-    "stars": 33745,
-    "score": 79,
+    "stars": 33989,
+    "score": 80,
     "archived": false,
-    "pushed": "2026-12-21T10:05:45Z",
+    "pushed": "2026-12-28T13:37:05Z",
     "license": "Apache-2.0",
     "topics": [
       "agents",
@@ -2430,36 +2431,36 @@
       "llms",
       "rag"
     ],
-    "lastRelease": "2026-12-17T15:35:50Z",
-    "lastCommit": "2026-12-21T10:05:44Z",
-    "lastTag": "2026-12-17T15:32:58Z",
-    "lastStableTag": "2026-12-17T15:32:58Z",
-    "commits90d": 162
+    "lastRelease": "2026-12-27T23:00:00Z",
+    "lastCommit": "2026-12-28T13:37:04Z",
+    "lastTag": "2026-12-27T22:32:47Z",
+    "lastStableTag": "2026-12-27T22:32:47Z",
+    "commits90d": 164
   },
   "ggml-org/llama.cpp": {
-    "date": "2026-12-22",
+    "date": "2026-12-28",
     "id": 612354784,
-    "stars": 140182,
+    "stars": 141044,
     "score": 86,
     "archived": false,
-    "pushed": "2026-12-22T08:23:29Z",
+    "pushed": "2026-12-28T13:30:15Z",
     "license": "MIT",
     "topics": [
       "ggml"
     ],
     "lastRelease": "2026-12-16T10:52:54Z",
-    "lastCommit": "2026-12-22T08:22:46Z",
-    "lastTag": "2026-12-22T08:22:46Z",
-    "lastStableTag": "2026-12-22T08:22:46Z",
-    "commits90d": 2473
+    "lastCommit": "2026-12-28T13:30:14Z",
+    "lastTag": "2026-12-28T13:03:44Z",
+    "lastStableTag": "2026-12-28T13:03:44Z",
+    "commits90d": 2499
   },
   "Giskard-AI/giskard-oss": {
-    "date": "2026-12-22",
+    "date": "2026-12-28",
     "id": 466864356,
-    "stars": 6021,
-    "score": 70,
+    "stars": 6034,
+    "score": 71,
     "archived": false,
-    "pushed": "2026-12-22T08:23:58Z",
+    "pushed": "2026-12-28T13:26:06Z",
     "license": "Apache-2.0",
     "topics": [
       "mlops",
@@ -2481,33 +2482,33 @@
       "agent-evaluation"
     ],
     "lastRelease": "2026-12-21T10:58:25Z",
-    "lastCommit": "2026-12-22T02:51:04Z",
-    "lastTag": "2026-12-21T10:58:15Z",
-    "lastStableTag": "2026-12-21T10:58:15Z",
-    "commits90d": 112
+    "lastCommit": "2026-12-28T03:15:04Z",
+    "lastTag": "2026-12-28T19:21:50+07:00",
+    "lastStableTag": "2026-12-28T19:21:50+07:00",
+    "commits90d": 122
   },
   "google-ai-edge/LiteRT": {
-    "date": "2026-12-22",
+    "date": "2026-12-28",
     "id": 851997597,
-    "stars": 3765,
+    "stars": 3791,
     "score": 75,
     "archived": false,
-    "pushed": "2026-12-22T06:39:38Z",
+    "pushed": "2026-12-28T12:18:30Z",
     "license": "Apache-2.0",
     "topics": [],
     "lastRelease": "2026-12-17T06:25:59Z",
-    "lastCommit": "2026-12-22T06:39:19Z",
+    "lastCommit": "2026-12-26T22:16:52Z",
     "lastTag": "2026-12-17T05:04:40Z",
     "lastStableTag": "2026-12-17T05:04:40Z",
-    "commits90d": 2505
+    "commits90d": 2411
   },
   "google-gemini/gemini-cli": {
-    "date": "2026-12-22",
+    "date": "2026-12-28",
     "id": 968197216,
-    "stars": 110172,
+    "stars": 110342,
     "score": 81,
     "archived": false,
-    "pushed": "2026-12-21T20:12:43Z",
+    "pushed": "2026-12-28T00:42:32Z",
     "license": "Apache-2.0",
     "topics": [
       "gemini",
@@ -2519,15 +2520,15 @@
       "mcp-server"
     ],
     "lastRelease": "2026-12-17T20:49:21Z",
-    "lastCommit": "2026-12-21T20:12:42Z",
+    "lastCommit": "2026-12-24T01:27:36Z",
     "lastTag": "2026-12-18T01:05:26Z",
     "lastStableTag": "2026-12-17T20:42:00Z",
-    "commits90d": 256
+    "commits90d": 244
   },
   "google-research/nasbench": {
-    "date": "2026-12-22",
+    "date": "2026-12-28",
     "id": 162748370,
-    "stars": 721,
+    "stars": 720,
     "score": 0,
     "archived": true,
     "pushed": "2023-05-01T06:38:25Z",
@@ -2540,9 +2541,9 @@
     "commits90d": 0
   },
   "google-research/tabfm": {
-    "date": "2026-12-22",
+    "date": "2026-12-28",
     "id": 1271618207,
-    "stars": 2885,
+    "stars": 2889,
     "score": 68,
     "archived": false,
     "pushed": "2026-12-18T19:46:13Z",
@@ -2555,9 +2556,9 @@
     "commits90d": 63
   },
   "google-research/timesfm": {
-    "date": "2026-12-22",
+    "date": "2026-12-28",
     "id": 793784055,
-    "stars": 36603,
+    "stars": 36736,
     "score": 80,
     "archived": false,
     "pushed": "2026-12-17T23:53:29Z",
@@ -2567,15 +2568,15 @@
     "lastCommit": "2026-12-17T23:53:29Z",
     "lastTag": "2026-09-09T22:06:04Z",
     "lastStableTag": "2026-09-09T22:06:04Z",
-    "commits90d": 71
+    "commits90d": 65
   },
   "google/adk-python": {
-    "date": "2026-12-22",
+    "date": "2026-12-28",
     "id": 958830659,
-    "stars": 22780,
+    "stars": 22863,
     "score": 77,
     "archived": false,
-    "pushed": "2026-12-21T22:59:40Z",
+    "pushed": "2026-12-27T10:24:44Z",
     "license": "Apache-2.0",
     "topics": [
       "agent",
@@ -2596,15 +2597,15 @@
       "multi-agent"
     ],
     "lastRelease": "2026-12-17T23:22:02Z",
-    "lastCommit": "2026-12-21T22:59:29Z",
+    "lastCommit": "2026-12-27T10:24:30Z",
     "lastTag": "2026-12-18T01:44:28Z",
     "lastStableTag": "2026-12-18T01:44:28Z",
-    "commits90d": 1315
+    "commits90d": 1263
   },
   "google/automl": {
-    "date": "2026-12-22",
+    "date": "2026-12-28",
     "id": 246738676,
-    "stars": 6474,
+    "stars": 6472,
     "score": 0,
     "archived": true,
     "pushed": "2025-03-02T07:46:39Z",
@@ -2623,10 +2624,10 @@
     "commits90d": 0
   },
   "google/vizier": {
-    "date": "2026-12-22",
+    "date": "2026-12-28",
     "id": 460172544,
-    "stars": 1686,
-    "score": 65,
+    "stars": 1685,
+    "score": 64,
     "archived": false,
     "pushed": "2026-12-21T21:31:10Z",
     "license": "Apache-2.0",
@@ -2653,15 +2654,15 @@
     "lastCommit": "2026-12-21T21:30:48Z",
     "lastTag": "2025-02-01T16:37:49Z",
     "lastStableTag": "2025-02-01T16:37:49Z",
-    "commits90d": 13
+    "commits90d": 12
   },
   "guardrails-ai/guardrails": {
-    "date": "2026-12-22",
+    "date": "2026-12-28",
     "id": 594609262,
-    "stars": 7705,
+    "stars": 7726,
     "score": 68,
     "archived": false,
-    "pushed": "2026-12-15T17:22:52Z",
+    "pushed": "2026-12-22T17:23:13Z",
     "license": "Apache-2.0",
     "topics": [
       "ai",
@@ -2677,7 +2678,7 @@
     "commits90d": 0
   },
   "h2oai/h2o-3": {
-    "date": "2026-12-22",
+    "date": "2026-12-28",
     "id": 17371412,
     "stars": 7544,
     "score": 70,
@@ -2713,12 +2714,12 @@
     "commits90d": 3
   },
   "h2oai/h2o-llmstudio": {
-    "date": "2026-12-22",
+    "date": "2026-12-28",
     "id": 629142696,
-    "stars": 5197,
+    "stars": 5200,
     "score": 68,
     "archived": false,
-    "pushed": "2026-12-21T08:48:31Z",
+    "pushed": "2026-12-25T22:59:26Z",
     "license": "Apache-2.0",
     "topics": [
       "ai",
@@ -2736,15 +2737,15 @@
       "fedramp"
     ],
     "lastRelease": "2026-12-21T08:48:31Z",
-    "lastCommit": "2026-12-21T08:46:55Z",
+    "lastCommit": "2026-12-25T22:59:26Z",
     "lastTag": "2026-12-21T08:46:55Z",
     "lastStableTag": "2026-12-21T08:46:55Z",
-    "commits90d": 54
+    "commits90d": 57
   },
   "Hannibal046/Awesome-LLM": {
-    "date": "2026-12-22",
+    "date": "2026-12-28",
     "id": 603049672,
-    "stars": 27569,
+    "stars": 27576,
     "score": 60,
     "archived": false,
     "pushed": "2025-07-31T02:38:24Z",
@@ -2757,12 +2758,12 @@
     "commits90d": 0
   },
   "harbor-framework/harbor": {
-    "date": "2026-12-22",
+    "date": "2026-12-28",
     "id": 1032170083,
-    "stars": 8309,
+    "stars": 8481,
     "score": 83,
     "archived": false,
-    "pushed": "2026-12-21T22:57:41Z",
+    "pushed": "2026-12-25T02:24:19Z",
     "license": "Apache-2.0",
     "topics": [
       "evals",
@@ -2770,18 +2771,18 @@
       "terminal-bench"
     ],
     "lastRelease": "2026-12-21T22:50:24Z",
-    "lastCommit": "2026-12-21T22:57:40Z",
+    "lastCommit": "2026-12-23T03:29:34Z",
     "lastTag": "2026-12-21T14:50:13-08:00",
     "lastStableTag": "2026-12-21T14:50:13-08:00",
-    "commits90d": 494
+    "commits90d": 474
   },
   "headroomlabs-ai/headroom": {
-    "date": "2026-12-22",
+    "date": "2026-12-28",
     "id": 1129940957,
-    "stars": 82445,
-    "score": 80,
+    "stars": 82691,
+    "score": 81,
     "archived": false,
-    "pushed": "2026-12-22T06:38:50Z",
+    "pushed": "2026-12-26T22:08:24Z",
     "license": "Apache-2.0",
     "topics": [
       "agent",
@@ -2806,15 +2807,15 @@
       "typescript"
     ],
     "lastRelease": "2026-12-09T19:25:57Z",
-    "lastCommit": "2026-12-21T16:31:50Z",
+    "lastCommit": "2026-12-26T22:06:16Z",
     "lastTag": "2026-12-09T19:25:35Z",
     "lastStableTag": "2026-12-09T19:25:35Z",
-    "commits90d": 1173
+    "commits90d": 1048
   },
   "Helicone/helicone": {
-    "date": "2026-12-22",
+    "date": "2026-12-28",
     "id": 595832198,
-    "stars": 6325,
+    "stars": 6336,
     "score": 69,
     "archived": false,
     "pushed": "2026-12-20T22:20:27Z",
@@ -2847,12 +2848,12 @@
     "commits90d": 10
   },
   "hindsightai/hindsight": {
-    "date": "2026-12-22",
+    "date": "2026-12-28",
     "id": 1086419061,
-    "stars": 75780,
+    "stars": 76850,
     "score": 91,
     "archived": false,
-    "pushed": "2026-12-22T08:25:04Z",
+    "pushed": "2026-12-28T10:17:29Z",
     "license": "MIT",
     "topics": [
       "agentic-ai",
@@ -2860,19 +2861,19 @@
       "agents",
       "ai-memory"
     ],
-    "lastRelease": "2026-12-21T15:46:39Z",
-    "lastCommit": "2026-12-21T21:38:47Z",
-    "lastTag": "2026-12-21T16:24:59+01:00",
-    "lastStableTag": "2026-12-21T16:24:59+01:00",
-    "commits90d": 1597
+    "lastRelease": "2026-12-22T14:01:13Z",
+    "lastCommit": "2026-12-23T21:02:23Z",
+    "lastTag": "2026-12-23T14:36:38-05:00",
+    "lastStableTag": "2026-12-23T14:36:38-05:00",
+    "commits90d": 1465
   },
   "hiyouga/LlamaFactory": {
-    "date": "2026-12-22",
+    "date": "2026-12-28",
     "id": 646410686,
-    "stars": 76668,
+    "stars": 76737,
     "score": 79,
     "archived": false,
-    "pushed": "2026-12-18T12:07:41Z",
+    "pushed": "2026-12-28T12:35:11Z",
     "license": "Apache-2.0",
     "topics": [
       "fine-tuning",
@@ -2900,32 +2901,32 @@
     "lastCommit": "2026-12-11T10:27:04Z",
     "lastTag": "2026-05-30T15:57:09Z",
     "lastStableTag": "2026-05-30T15:57:09Z",
-    "commits90d": 43
+    "commits90d": 39
   },
   "HKUDS/AI-Researcher": {
-    "date": "2026-12-22",
+    "date": "2026-12-28",
     "id": 946632749,
-    "stars": 5964,
+    "stars": 5981,
     "score": 71,
     "archived": false,
-    "pushed": "2026-12-22T04:33:07Z",
+    "pushed": "2026-12-28T02:33:00Z",
     "license": "MIT",
     "topics": [
       "ai-researcher"
     ],
-    "lastRelease": "2026-12-19T04:33:46Z",
-    "lastCommit": "2026-12-22T04:33:05Z",
-    "lastTag": "2026-12-19T04:32:41Z",
-    "lastStableTag": "2026-12-19T04:32:41Z",
-    "commits90d": 9
+    "lastRelease": "2026-12-27T02:32:58Z",
+    "lastCommit": "2026-12-28T02:32:59Z",
+    "lastTag": "2026-12-27T02:32:25Z",
+    "lastStableTag": "2026-12-27T02:32:25Z",
+    "commits90d": 15
   },
   "HKUDS/LightRAG": {
-    "date": "2026-12-22",
+    "date": "2026-12-28",
     "id": 866513204,
-    "stars": 41262,
-    "score": 77,
+    "stars": 41348,
+    "score": 78,
     "archived": false,
-    "pushed": "2026-12-22T06:02:17Z",
+    "pushed": "2026-12-25T09:16:20Z",
     "license": "MIT",
     "topics": [
       "knowledge-graph",
@@ -2941,18 +2942,18 @@
       "ragas"
     ],
     "lastRelease": "2026-12-09T14:37:25Z",
-    "lastCommit": "2026-12-22T06:02:16Z",
+    "lastCommit": "2026-12-25T09:16:19Z",
     "lastTag": "2026-12-09T14:13:19Z",
     "lastStableTag": "2026-12-09T11:20:48+08:00",
-    "commits90d": 3658
+    "commits90d": 3549
   },
   "HKUDS/nanobot": {
-    "date": "2026-12-22",
+    "date": "2026-12-28",
     "id": 1147094660,
-    "stars": 50928,
+    "stars": 51049,
     "score": 79,
     "archived": false,
-    "pushed": "2026-12-22T08:16:22Z",
+    "pushed": "2026-12-28T12:30:54Z",
     "license": "MIT",
     "topics": [
       "ai-agent",
@@ -2977,16 +2978,16 @@
       "workflow-automation"
     ],
     "lastRelease": "2026-12-14T19:35:53Z",
-    "lastCommit": "2026-12-22T07:33:02Z",
+    "lastCommit": "2026-12-28T12:30:54Z",
     "lastTag": "2026-12-14T18:51:45Z",
     "lastStableTag": "2026-12-14T18:51:45Z",
-    "commits90d": 1452
+    "commits90d": 1445
   },
   "huggingface/autotrain-advanced": {
-    "date": "2026-12-22",
+    "date": "2026-12-28",
     "id": 321753299,
-    "stars": 4622,
-    "score": 61,
+    "stars": 4623,
+    "score": 57,
     "archived": false,
     "pushed": "2026-11-20T03:54:42Z",
     "license": "Apache-2.0",
@@ -3003,12 +3004,12 @@
     "lastCommit": "2026-10-06T09:31:17Z",
     "lastTag": null,
     "lastStableTag": null,
-    "commits90d": 3
+    "commits90d": 1
   },
   "huggingface/datatrove": {
-    "date": "2026-12-22",
+    "date": "2026-12-28",
     "id": 653623369,
-    "stars": 3470,
+    "stars": 3484,
     "score": 69,
     "archived": false,
     "pushed": "2026-12-14T14:40:20Z",
@@ -3018,28 +3019,28 @@
     "lastCommit": "2026-12-14T14:40:20Z",
     "lastTag": "2026-12-10T09:00:55Z",
     "lastStableTag": "2026-12-10T09:00:55Z",
-    "commits90d": 42
+    "commits90d": 32
   },
   "huggingface/lerobot": {
-    "date": "2026-12-22",
+    "date": "2026-12-28",
     "id": 748713144,
-    "stars": 29632,
+    "stars": 29760,
     "score": 78,
     "archived": false,
-    "pushed": "2026-12-22T06:56:15Z",
+    "pushed": "2026-12-28T11:47:16Z",
     "license": "Apache-2.0",
     "topics": [],
     "lastRelease": "2026-12-10T15:58:04Z",
-    "lastCommit": "2026-12-21T16:39:23Z",
+    "lastCommit": "2026-12-28T10:03:32Z",
     "lastTag": "2026-12-10T15:20:33Z",
     "lastStableTag": "2026-12-10T15:20:33Z",
-    "commits90d": 288
+    "commits90d": 265
   },
   "huggingface/lighteval": {
-    "date": "2026-12-22",
+    "date": "2026-12-28",
     "id": 748650671,
-    "stars": 2613,
-    "score": 65,
+    "stars": 2621,
+    "score": 63,
     "archived": false,
     "pushed": "2026-11-18T00:35:15Z",
     "license": "MIT",
@@ -3053,12 +3054,12 @@
     "lastCommit": "2026-10-29T14:15:10Z",
     "lastTag": "2025-11-24T16:35:28+01:00",
     "lastStableTag": "2025-11-24T16:35:28+01:00",
-    "commits90d": 8
+    "commits90d": 5
   },
   "huggingface/optimum": {
-    "date": "2026-12-22",
+    "date": "2026-12-28",
     "id": 387786881,
-    "stars": 3551,
+    "stars": 3560,
     "score": 68,
     "archived": false,
     "pushed": "2026-12-14T15:54:34Z",
@@ -3081,15 +3082,15 @@
     "lastCommit": "2026-12-01T16:30:14Z",
     "lastTag": "2026-12-02T11:05:36+01:00",
     "lastStableTag": "2026-12-02T11:05:36+01:00",
-    "commits90d": 10
+    "commits90d": 8
   },
   "huggingface/peft": {
-    "date": "2026-12-22",
+    "date": "2026-12-28",
     "id": 570384908,
-    "stars": 22044,
+    "stars": 22080,
     "score": 75,
     "archived": false,
-    "pushed": "2026-12-21T11:57:22Z",
+    "pushed": "2026-12-23T11:48:36Z",
     "license": "Apache-2.0",
     "topics": [
       "adapter",
@@ -3104,16 +3105,16 @@
       "peft"
     ],
     "lastRelease": "2026-11-19T15:30:52Z",
-    "lastCommit": "2026-12-21T11:57:22Z",
+    "lastCommit": "2026-12-23T11:48:36Z",
     "lastTag": "2026-11-19T15:52:35+01:00",
     "lastStableTag": "2026-11-19T15:52:35+01:00",
-    "commits90d": 205
+    "commits90d": 196
   },
   "huggingface/skills": {
-    "date": "2026-12-22",
+    "date": "2026-12-28",
     "id": 1102903896,
-    "stars": 11548,
-    "score": 73,
+    "stars": 11579,
+    "score": 74,
     "archived": false,
     "pushed": "2026-12-17T13:46:03Z",
     "license": "Apache-2.0",
@@ -3122,45 +3123,45 @@
     "lastCommit": "2026-12-17T13:46:03Z",
     "lastTag": null,
     "lastStableTag": null,
-    "commits90d": 25
+    "commits90d": 21
   },
   "huggingface/smolagents": {
-    "date": "2026-12-22",
+    "date": "2026-12-28",
     "id": 898968194,
-    "stars": 30940,
-    "score": 78,
+    "stars": 31021,
+    "score": 77,
     "archived": false,
-    "pushed": "2026-12-21T09:10:50Z",
+    "pushed": "2026-12-24T08:59:24Z",
     "license": "Apache-2.0",
     "topics": [],
-    "lastRelease": "2026-12-16T19:34:24Z",
-    "lastCommit": "2026-12-21T09:10:47Z",
-    "lastTag": "2026-12-16T19:31:18Z",
-    "lastStableTag": "2026-12-16T19:31:18Z",
+    "lastRelease": "2026-12-24T09:12:52Z",
+    "lastCommit": "2026-12-24T08:07:40Z",
+    "lastTag": "2026-12-24T08:51:06Z",
+    "lastStableTag": "2026-12-24T08:51:06Z",
     "commits90d": 49
   },
   "huggingface/trl": {
-    "date": "2026-12-22",
+    "date": "2026-12-28",
     "id": 250510075,
-    "stars": 20061,
+    "stars": 20111,
     "score": 76,
     "archived": false,
-    "pushed": "2026-12-22T06:28:55Z",
+    "pushed": "2026-12-28T13:30:15Z",
     "license": "Apache-2.0",
     "topics": [],
     "lastRelease": "2026-12-09T12:41:21Z",
-    "lastCommit": "2026-12-21T09:33:27Z",
+    "lastCommit": "2026-12-28T13:30:13Z",
     "lastTag": "2026-12-09T13:34:24+01:00",
     "lastStableTag": "2026-12-09T13:34:24+01:00",
-    "commits90d": 1023
+    "commits90d": 1036
   },
   "HumanSignal/Adala": {
-    "date": "2026-12-22",
+    "date": "2026-12-28",
     "id": 685048844,
     "stars": 1652,
-    "score": 59,
+    "score": 58,
     "archived": false,
-    "pushed": "2026-12-07T10:02:32Z",
+    "pushed": "2026-12-28T09:04:54Z",
     "license": "Apache-2.0",
     "topics": [
       "agent",
@@ -3176,12 +3177,12 @@
     "commits90d": 4
   },
   "HumanSignal/label-studio": {
-    "date": "2026-12-22",
+    "date": "2026-12-28",
     "id": 192640529,
-    "stars": 28909,
+    "stars": 28941,
     "score": 76,
     "archived": false,
-    "pushed": "2026-12-22T05:01:26Z",
+    "pushed": "2026-12-28T09:33:50Z",
     "license": "Apache-2.0",
     "topics": [
       "computer-vision",
@@ -3206,16 +3207,16 @@
       "mlops"
     ],
     "lastRelease": "2026-09-29T14:47:15Z",
-    "lastCommit": "2026-12-21T19:54:33Z",
-    "lastTag": "2026-12-19T04:33:28Z",
+    "lastCommit": "2026-12-22T20:47:53Z",
+    "lastTag": "2026-12-22T20:47:53Z",
     "lastStableTag": "2026-09-25T22:22:13Z",
-    "commits90d": 514
+    "commits90d": 494
   },
   "hyperopt/hyperopt": {
-    "date": "2026-12-22",
+    "date": "2026-12-28",
     "id": 2337852,
-    "stars": 7609,
-    "score": 62,
+    "stars": 7610,
+    "score": 61,
     "archived": false,
     "pushed": "2026-12-21T22:43:46Z",
     "license": "NOASSERTION",
@@ -3229,10 +3230,10 @@
     "commits90d": 0
   },
   "ibm-granite/granite-tsfm": {
-    "date": "2026-12-22",
+    "date": "2026-12-28",
     "id": 607406380,
     "stars": 928,
-    "score": 63,
+    "score": 62,
     "archived": false,
     "pushed": "2026-12-16T15:00:49Z",
     "license": "Apache-2.0",
@@ -3244,12 +3245,12 @@
     "commits90d": 88
   },
   "infiniflow/ragflow": {
-    "date": "2026-12-22",
+    "date": "2026-12-28",
     "id": 730534580,
-    "stars": 95784,
-    "score": 80,
+    "stars": 96151,
+    "score": 82,
     "archived": false,
-    "pushed": "2026-12-22T08:13:45Z",
+    "pushed": "2026-12-28T13:09:44Z",
     "license": "Apache-2.0",
     "topics": [
       "ai",
@@ -3270,18 +3271,18 @@
       "retrieval-harness"
     ],
     "lastRelease": "2026-12-07T11:54:31Z",
-    "lastCommit": "2026-12-22T08:13:45Z",
-    "lastTag": "2026-12-22T06:41:55Z",
-    "lastStableTag": "2026-12-22T06:41:55Z",
-    "commits90d": 2374
+    "lastCommit": "2026-12-28T11:59:41Z",
+    "lastTag": "2026-12-28T11:59:41Z",
+    "lastStableTag": "2026-12-28T03:08:40Z",
+    "commits90d": 2371
   },
   "intel/auto-round": {
-    "date": "2026-12-22",
+    "date": "2026-12-28",
     "id": 738776129,
-    "stars": 1729,
+    "stars": 1732,
     "score": 67,
     "archived": false,
-    "pushed": "2026-12-22T08:11:48Z",
+    "pushed": "2026-12-28T08:18:18Z",
     "license": "Apache-2.0",
     "topics": [
       "int4",
@@ -3299,18 +3300,18 @@
       "omni"
     ],
     "lastRelease": "2026-11-27T03:03:19Z",
-    "lastCommit": "2026-12-22T08:11:45Z",
+    "lastCommit": "2026-12-28T05:13:38Z",
     "lastTag": "2026-11-26T01:58:51-07:00",
     "lastStableTag": "2026-11-26T01:58:51-07:00",
-    "commits90d": 223
+    "commits90d": 236
   },
   "intel/neural-compressor": {
-    "date": "2026-12-22",
+    "date": "2026-12-28",
     "id": 281528773,
-    "stars": 2742,
+    "stars": 2748,
     "score": 67,
     "archived": false,
-    "pushed": "2026-12-22T05:28:12Z",
+    "pushed": "2026-12-25T08:59:28Z",
     "license": "Apache-2.0",
     "topics": [
       "low-precision",
@@ -3332,18 +3333,18 @@
       "sparsegpt"
     ],
     "lastRelease": "2026-09-29T07:11:03Z",
-    "lastCommit": "2026-12-22T03:02:41Z",
-    "lastTag": "2026-09-28T09:20:46+08:00",
-    "lastStableTag": "2026-09-28T09:20:46+08:00",
-    "commits90d": 70
+    "lastCommit": "2026-12-23T08:48:06Z",
+    "lastTag": "2026-12-23T20:13:10-07:00",
+    "lastStableTag": "2026-12-23T20:13:10-07:00",
+    "commits90d": 71
   },
   "InternLM/lmdeploy": {
-    "date": "2026-12-22",
+    "date": "2026-12-28",
     "id": 654122609,
-    "stars": 8179,
+    "stars": 8186,
     "score": 71,
     "archived": false,
-    "pushed": "2026-12-22T06:10:26Z",
+    "pushed": "2026-12-28T09:18:28Z",
     "license": "Apache-2.0",
     "topics": [
       "cuda-kernels",
@@ -3359,16 +3360,16 @@
       "llama3"
     ],
     "lastRelease": "2026-09-28T07:04:58Z",
-    "lastCommit": "2026-12-22T05:32:41Z",
+    "lastCommit": "2026-12-28T09:16:32Z",
     "lastTag": "2026-09-28T07:03:42Z",
     "lastStableTag": "2026-09-28T07:03:42Z",
-    "commits90d": 134
+    "commits90d": 159
   },
   "InternScience/MLEvolve": {
-    "date": "2026-12-22",
+    "date": "2026-12-28",
     "id": 1157953649,
-    "stars": 481,
-    "score": 57,
+    "stars": 484,
+    "score": 58,
     "archived": false,
     "pushed": "2026-12-03T15:00:18Z",
     "license": "Apache-2.0",
@@ -3380,27 +3381,27 @@
     "commits90d": 4
   },
   "josephmisiti/awesome-machine-learning": {
-    "date": "2026-12-22",
+    "date": "2026-12-28",
     "id": 21872392,
-    "stars": 75039,
+    "stars": 75043,
     "score": 74,
     "archived": false,
-    "pushed": "2026-12-21T19:32:18Z",
+    "pushed": "2026-12-27T16:00:52Z",
     "license": "NOASSERTION",
     "topics": [],
     "lastRelease": null,
-    "lastCommit": "2026-12-21T19:32:17Z",
+    "lastCommit": "2026-12-27T16:00:51Z",
     "lastTag": null,
     "lastStableTag": null,
-    "commits90d": 46
+    "commits90d": 50
   },
   "K-Dense-AI/scientific-agent-skills": {
-    "date": "2026-12-22",
+    "date": "2026-12-28",
     "id": 1079456184,
-    "stars": 61314,
-    "score": 79,
+    "stars": 62008,
+    "score": 87,
     "archived": false,
-    "pushed": "2026-12-21T09:16:34Z",
+    "pushed": "2026-12-28T09:16:40Z",
     "license": "MIT",
     "topics": [
       "ai-scientist",
@@ -3422,15 +3423,15 @@
       "agent-skills"
     ],
     "lastRelease": "2026-10-01T22:42:08Z",
-    "lastCommit": "2026-12-21T09:16:33Z",
+    "lastCommit": "2026-12-28T09:16:39Z",
     "lastTag": "2026-10-01T22:41:41Z",
     "lastStableTag": "2026-10-01T22:41:41Z",
     "commits90d": 38
   },
   "karpathy/autoresearch": {
-    "date": "2026-12-22",
+    "date": "2026-12-28",
     "id": 1174820787,
-    "stars": 102734,
+    "stars": 103085,
     "score": 60,
     "archived": false,
     "pushed": "2026-03-26T00:07:37Z",
@@ -3443,9 +3444,9 @@
     "commits90d": 0
   },
   "katanemo/plano": {
-    "date": "2026-12-22",
+    "date": "2026-12-28",
     "id": 826498000,
-    "stars": 7153,
+    "stars": 7161,
     "score": 70,
     "archived": false,
     "pushed": "2026-12-13T04:49:16Z",
@@ -3473,12 +3474,12 @@
     "lastCommit": "2026-12-13T04:48:45Z",
     "lastTag": "2026-11-30T21:59:25Z",
     "lastStableTag": "2026-11-30T21:59:25Z",
-    "commits90d": 13
+    "commits90d": 10
   },
   "kedro-org/kedro": {
-    "date": "2026-12-22",
+    "date": "2026-12-28",
     "id": 182067506,
-    "stars": 11094,
+    "stars": 11093,
     "score": 68,
     "archived": false,
     "pushed": "2026-12-18T13:57:17Z",
@@ -3498,12 +3499,12 @@
     "lastCommit": "2026-12-17T18:09:33Z",
     "lastTag": "2026-12-07T12:22:16Z",
     "lastStableTag": "2026-12-07T12:22:16Z",
-    "commits90d": 53
+    "commits90d": 51
   },
   "kelvins/awesome-mlops": {
-    "date": "2026-12-22",
+    "date": "2026-12-28",
     "id": 266895706,
-    "stars": 5335,
+    "stars": 5338,
     "score": 61,
     "archived": false,
     "pushed": "2026-12-20T18:29:01Z",
@@ -3525,9 +3526,9 @@
     "commits90d": 32
   },
   "keras-team/autokeras": {
-    "date": "2026-12-22",
+    "date": "2026-12-28",
     "id": 111340129,
-    "stars": 9346,
+    "stars": 9345,
     "score": 56,
     "archived": false,
     "pushed": "2025-11-25T02:26:35Z",
@@ -3550,10 +3551,10 @@
     "commits90d": 0
   },
   "keras-team/keras-tuner": {
-    "date": "2026-12-22",
+    "date": "2026-12-28",
     "id": 190658443,
-    "stars": 2924,
-    "score": 51,
+    "stars": 2927,
+    "score": 52,
     "archived": false,
     "pushed": "2025-12-01T22:23:25Z",
     "license": "Apache-2.0",
@@ -3572,12 +3573,12 @@
     "commits90d": 0
   },
   "Kilo-Org/kilocode": {
-    "date": "2026-12-22",
+    "date": "2026-12-28",
     "id": 946087422,
-    "stars": 28376,
+    "stars": 28427,
     "score": 76,
     "archived": false,
-    "pushed": "2026-12-22T08:25:47Z",
+    "pushed": "2026-12-28T08:17:55Z",
     "license": "MIT",
     "topics": [
       "ai-coding",
@@ -3593,19 +3594,19 @@
       "cli",
       "jetbrains"
     ],
-    "lastRelease": "2026-12-18T15:37:12Z",
-    "lastCommit": "2026-12-22T05:32:06Z",
-    "lastTag": "2026-12-22T03:43:43Z",
-    "lastStableTag": "2026-12-18T15:30:45Z",
-    "commits90d": 2773
+    "lastRelease": "2026-12-23T19:23:37Z",
+    "lastCommit": "2026-12-28T08:17:53Z",
+    "lastTag": "2026-12-27T23:12:36Z",
+    "lastStableTag": "2026-12-27T23:12:36Z",
+    "commits90d": 2612
   },
   "kserve/kserve": {
-    "date": "2026-12-22",
+    "date": "2026-12-28",
     "id": 178075572,
-    "stars": 6344,
-    "score": 72,
+    "stars": 6357,
+    "score": 71,
     "archived": false,
-    "pushed": "2026-12-21T19:52:08Z",
+    "pushed": "2026-12-23T16:25:12Z",
     "license": "Apache-2.0",
     "topics": [
       "knative",
@@ -3630,18 +3631,18 @@
       "vllm"
     ],
     "lastRelease": "2026-09-25T17:04:20Z",
-    "lastCommit": "2026-12-21T19:22:53Z",
+    "lastCommit": "2026-12-23T16:25:11Z",
     "lastTag": "2026-12-08T21:18:55Z",
     "lastStableTag": "2026-09-24T20:10:37Z",
-    "commits90d": 262
+    "commits90d": 244
   },
   "kubeflow/katib": {
-    "date": "2026-12-22",
+    "date": "2026-12-28",
     "id": 127941481,
-    "stars": 1706,
+    "stars": 1707,
     "score": 57,
     "archived": false,
-    "pushed": "2026-12-21T18:39:45Z",
+    "pushed": "2026-12-24T07:01:24Z",
     "license": "Apache-2.0",
     "topics": [
       "ai",
@@ -3666,9 +3667,9 @@
     "commits90d": 3
   },
   "kubeflow/kubeflow": {
-    "date": "2026-12-22",
+    "date": "2026-12-28",
     "id": 112647343,
-    "stars": 16019,
+    "stars": 16027,
     "score": 64,
     "archived": false,
     "pushed": "2026-09-30T23:20:11Z",
@@ -3697,9 +3698,9 @@
     "commits90d": 1
   },
   "kvcache-ai/ktransformers": {
-    "date": "2026-12-22",
+    "date": "2026-12-28",
     "id": 833984877,
-    "stars": 19808,
+    "stars": 19827,
     "score": 74,
     "archived": false,
     "pushed": "2026-12-22T08:09:17Z",
@@ -3712,12 +3713,12 @@
     "commits90d": 46
   },
   "LAMDA-Tabular/TALENT": {
-    "date": "2026-12-22",
+    "date": "2026-12-28",
     "id": 796930485,
-    "stars": 873,
+    "stars": 874,
     "score": 62,
     "archived": false,
-    "pushed": "2026-12-18T04:29:40Z",
+    "pushed": "2026-12-26T12:17:42Z",
     "license": "MIT",
     "topics": [
       "tabular",
@@ -3729,18 +3730,18 @@
       "tabular-data-machine-learning"
     ],
     "lastRelease": null,
-    "lastCommit": "2026-12-18T04:29:39Z",
+    "lastCommit": "2026-12-26T12:17:42Z",
     "lastTag": null,
     "lastStableTag": null,
-    "commits90d": 46
+    "commits90d": 51
   },
   "langchain-ai/deepagents": {
-    "date": "2026-12-22",
+    "date": "2026-12-28",
     "id": 1027384981,
-    "stars": 32150,
+    "stars": 32286,
     "score": 79,
     "archived": false,
-    "pushed": "2026-12-22T08:25:05Z",
+    "pushed": "2026-12-28T13:24:36Z",
     "license": "MIT",
     "topics": [
       "deepagents",
@@ -3752,19 +3753,19 @@
       "harness",
       "harness-engineering"
     ],
-    "lastRelease": "2026-12-21T07:09:58Z",
-    "lastCommit": "2026-12-22T08:24:08Z",
-    "lastTag": "2026-12-22T01:12:56Z",
-    "lastStableTag": "2026-12-22T01:12:56Z",
-    "commits90d": 1471
+    "lastRelease": "2026-12-27T23:09:51Z",
+    "lastCommit": "2026-12-27T23:07:44Z",
+    "lastTag": "2026-12-27T23:07:44Z",
+    "lastStableTag": "2026-12-27T23:07:44Z",
+    "commits90d": 1542
   },
   "langchain-ai/langchain": {
-    "date": "2026-12-22",
+    "date": "2026-12-28",
     "id": 552661142,
-    "stars": 151072,
+    "stars": 151288,
     "score": 82,
     "archived": false,
-    "pushed": "2026-12-22T08:22:22Z",
+    "pushed": "2026-12-28T08:11:20Z",
     "license": "MIT",
     "topics": [
       "ai",
@@ -3788,19 +3789,19 @@
       "langgraph",
       "typescript"
     ],
-    "lastRelease": "2026-12-21T06:45:44Z",
-    "lastCommit": "2026-12-22T08:22:20Z",
-    "lastTag": "2026-12-21T06:54:37Z",
-    "lastStableTag": "2026-12-21T06:54:37Z",
-    "commits90d": 608
+    "lastRelease": "2026-12-26T22:43:08Z",
+    "lastCommit": "2026-12-27T08:31:11Z",
+    "lastTag": "2026-12-26T21:46:00Z",
+    "lastStableTag": "2026-12-26T21:46:00Z",
+    "commits90d": 587
   },
   "langchain-ai/langgraph": {
-    "date": "2026-12-22",
+    "date": "2026-12-28",
     "id": 676672661,
-    "stars": 46630,
+    "stars": 46908,
     "score": 82,
     "archived": false,
-    "pushed": "2026-12-21T23:47:27Z",
+    "pushed": "2026-12-27T12:17:30Z",
     "license": "MIT",
     "topics": [
       "agents",
@@ -3822,19 +3823,19 @@
       "python",
       "rag"
     ],
-    "lastRelease": "2026-12-18T16:12:26Z",
-    "lastCommit": "2026-12-19T17:30:13Z",
-    "lastTag": "2026-12-18T16:00:33Z",
-    "lastStableTag": "2026-12-18T16:00:33Z",
+    "lastRelease": "2026-12-22T18:54:43Z",
+    "lastCommit": "2026-12-26T06:52:15Z",
+    "lastTag": "2026-12-22T18:16:33Z",
+    "lastStableTag": "2026-12-22T18:16:33Z",
     "commits90d": 343
   },
   "langflow-ai/langflow": {
-    "date": "2026-12-22",
+    "date": "2026-12-28",
     "id": 599320067,
-    "stars": 157422,
+    "stars": 157566,
     "score": 81,
     "archived": false,
-    "pushed": "2026-12-22T07:20:32Z",
+    "pushed": "2026-12-28T13:06:53Z",
     "license": "MIT",
     "topics": [
       "react-flow",
@@ -3845,18 +3846,18 @@
       "multiagent"
     ],
     "lastRelease": "2026-12-15T23:06:13Z",
-    "lastCommit": "2026-12-18T02:54:30Z",
-    "lastTag": "2026-12-22T00:22:16Z",
+    "lastCommit": "2026-12-26T22:18:29Z",
+    "lastTag": "2026-12-28T00:24:00Z",
     "lastStableTag": "2026-12-15T19:02:25Z",
-    "commits90d": 927
+    "commits90d": 879
   },
   "langfuse/langfuse": {
-    "date": "2026-12-22",
+    "date": "2026-12-28",
     "id": 642497346,
-    "stars": 38903,
+    "stars": 39142,
     "score": 77,
     "archived": false,
-    "pushed": "2026-12-22T08:28:25Z",
+    "pushed": "2026-12-28T13:33:32Z",
     "license": "NOASSERTION",
     "topics": [
       "analytics",
@@ -3880,19 +3881,19 @@
       "gateway",
       "llm-gateway"
     ],
-    "lastRelease": "2026-12-17T22:32:18Z",
-    "lastCommit": "2026-12-22T07:02:48Z",
-    "lastTag": "2026-12-17T22:32:10Z",
-    "lastStableTag": "2026-12-17T22:32:10Z",
-    "commits90d": 3170
+    "lastRelease": "2026-12-27T07:14:49Z",
+    "lastCommit": "2026-12-28T13:05:49Z",
+    "lastTag": "2026-12-27T07:14:41Z",
+    "lastStableTag": "2026-12-27T07:14:41Z",
+    "commits90d": 3187
   },
   "langgenius/dify": {
-    "date": "2026-12-22",
+    "date": "2026-12-28",
     "id": 626805178,
-    "stars": 163510,
+    "stars": 163868,
     "score": 79,
     "archived": false,
-    "pushed": "2026-12-22T08:28:15Z",
+    "pushed": "2026-12-28T13:02:12Z",
     "license": "NOASSERTION",
     "topics": [
       "ai",
@@ -3901,7 +3902,6 @@
       "openai",
       "python",
       "agent",
-      "nextjs",
       "workflow",
       "genai",
       "automation",
@@ -3915,19 +3915,19 @@
       "skills",
       "deepseek"
     ],
-    "lastRelease": "2026-12-11T07:49:12Z",
-    "lastCommit": "2026-12-22T08:17:33Z",
-    "lastTag": "2026-12-11T07:34:10Z",
-    "lastStableTag": "2026-12-11T07:34:10Z",
-    "commits90d": 2944
+    "lastRelease": "2026-12-25T04:20:58Z",
+    "lastCommit": "2026-12-28T12:56:46Z",
+    "lastTag": "2026-12-25T03:30:52Z",
+    "lastStableTag": "2026-12-25T03:30:52Z",
+    "commits90d": 3123
   },
   "langwatch/langwatch": {
-    "date": "2026-12-22",
+    "date": "2026-12-28",
     "id": 689299900,
-    "stars": 5092,
+    "stars": 5110,
     "score": 70,
     "archived": false,
-    "pushed": "2026-12-22T07:58:55Z",
+    "pushed": "2026-12-28T13:23:07Z",
     "license": "Apache-2.0",
     "topics": [
       "ai",
@@ -3947,17 +3947,17 @@
       "observability-platform",
       "simulation-testing"
     ],
-    "lastRelease": "2026-12-19T08:41:36Z",
-    "lastCommit": "2026-12-21T22:14:03Z",
-    "lastTag": "2026-12-19T08:41:00Z",
-    "lastStableTag": "2026-12-19T08:41:00Z",
-    "commits90d": 1533
+    "lastRelease": "2026-12-27T12:57:51Z",
+    "lastCommit": "2026-12-28T13:22:31Z",
+    "lastTag": "2026-12-27T12:53:50Z",
+    "lastStableTag": "2026-12-27T12:53:50Z",
+    "commits90d": 1923
   },
   "layer6ai-labs/TabDPT-inference": {
-    "date": "2026-12-22",
+    "date": "2026-12-28",
     "id": 874894130,
     "stars": 133,
-    "score": 59,
+    "score": 58,
     "archived": false,
     "pushed": "2026-11-12T22:51:43Z",
     "license": "Apache-2.0",
@@ -3969,9 +3969,9 @@
     "commits90d": 7
   },
   "letta-ai/letta": {
-    "date": "2026-12-22",
+    "date": "2026-12-28",
     "id": 703411624,
-    "stars": 25798,
+    "stars": 25850,
     "score": 68,
     "archived": false,
     "pushed": "2026-10-18T22:28:04Z",
@@ -3989,10 +3989,10 @@
     "commits90d": 2
   },
   "Lightning-AI/litgpt": {
-    "date": "2026-12-22",
+    "date": "2026-12-28",
     "id": 636372163,
-    "stars": 13798,
-    "score": 72,
+    "stars": 13806,
+    "score": 73,
     "archived": false,
     "pushed": "2026-12-09T20:13:39Z",
     "license": "Apache-2.0",
@@ -4012,7 +4012,7 @@
     "commits90d": 4
   },
   "Lightning-AI/LitServe": {
-    "date": "2026-12-22",
+    "date": "2026-12-28",
     "id": 730728120,
     "stars": 4039,
     "score": 68,
@@ -4037,9 +4037,9 @@
     "commits90d": 12
   },
   "limix-ldm-ai/LimiX": {
-    "date": "2026-12-22",
+    "date": "2026-12-28",
     "id": 1045442783,
-    "stars": 4438,
+    "stars": 4442,
     "score": 64,
     "archived": false,
     "pushed": "2026-11-27T03:07:00Z",
@@ -4060,12 +4060,12 @@
     "commits90d": 19
   },
   "livekit/agents": {
-    "date": "2026-12-22",
+    "date": "2026-12-28",
     "id": 707441527,
-    "stars": 15974,
+    "stars": 16092,
     "score": 80,
     "archived": false,
-    "pushed": "2026-12-22T07:45:01Z",
+    "pushed": "2026-12-28T13:04:06Z",
     "license": "Apache-2.0",
     "topics": [
       "ai",
@@ -4075,19 +4075,19 @@
       "agents",
       "openai"
     ],
-    "lastRelease": "2026-12-18T19:41:13Z",
-    "lastCommit": "2026-12-22T06:44:42Z",
-    "lastTag": "2026-12-19T21:57:39Z",
-    "lastStableTag": "2026-12-18T19:35:36Z",
-    "commits90d": 676
+    "lastRelease": "2026-12-22T21:06:19Z",
+    "lastCommit": "2026-12-24T11:39:16Z",
+    "lastTag": "2026-12-22T20:59:40Z",
+    "lastStableTag": "2026-12-22T20:59:40Z",
+    "commits90d": 670
   },
   "llm-d/llm-d": {
-    "date": "2026-12-22",
+    "date": "2026-12-28",
     "id": 975070903,
-    "stars": 5522,
-    "score": 75,
+    "stars": 5556,
+    "score": 74,
     "archived": false,
-    "pushed": "2026-12-22T07:07:23Z",
+    "pushed": "2026-12-27T16:28:18Z",
     "license": "Apache-2.0",
     "topics": [
       "ai",
@@ -4101,15 +4101,15 @@
       "model-server"
     ],
     "lastRelease": "2026-12-07T15:10:38Z",
-    "lastCommit": "2026-12-21T18:54:50Z",
+    "lastCommit": "2026-12-27T16:22:44Z",
     "lastTag": "2026-12-07T15:10:49Z",
     "lastStableTag": "2026-12-07T15:10:49Z",
-    "commits90d": 486
+    "commits90d": 458
   },
   "lm-sys/RouteLLM": {
-    "date": "2026-12-22",
+    "date": "2026-12-28",
     "id": 809559722,
-    "stars": 5796,
+    "stars": 5807,
     "score": 56,
     "archived": false,
     "pushed": "2024-08-10T19:10:15Z",
@@ -4122,12 +4122,12 @@
     "commits90d": 0
   },
   "LMCache/LMCache": {
-    "date": "2026-12-22",
+    "date": "2026-12-28",
     "id": 807305060,
-    "stars": 12675,
-    "score": 75,
+    "stars": 12710,
+    "score": 74,
     "archived": false,
-    "pushed": "2026-12-22T08:17:52Z",
+    "pushed": "2026-12-28T10:03:12Z",
     "license": "Apache-2.0",
     "topics": [
       "amd",
@@ -4143,18 +4143,18 @@
       "intel"
     ],
     "lastRelease": "2026-12-02T12:05:42Z",
-    "lastCommit": "2026-12-22T07:46:20Z",
-    "lastTag": "2026-12-22T00:07:15Z",
-    "lastStableTag": "2026-12-22T00:07:15Z",
-    "commits90d": 954
+    "lastCommit": "2026-12-28T10:03:11Z",
+    "lastTag": "2026-12-28T03:57:22Z",
+    "lastStableTag": "2026-12-28T03:57:22Z",
+    "commits90d": 913
   },
   "ludwig-ai/ludwig": {
-    "date": "2026-12-22",
+    "date": "2026-12-28",
     "id": 163346054,
-    "stars": 11792,
-    "score": 71,
+    "stars": 11798,
+    "score": 72,
     "archived": false,
-    "pushed": "2026-12-21T22:34:16Z",
+    "pushed": "2026-12-28T13:34:08Z",
     "license": "Apache-2.0",
     "topics": [
       "deep-learning",
@@ -4178,19 +4178,19 @@
       "mistral",
       "llama2"
     ],
-    "lastRelease": "2026-12-21T16:52:39Z",
-    "lastCommit": "2026-12-21T16:16:03Z",
-    "lastTag": "2026-12-21T17:52:35+01:00",
-    "lastStableTag": "2026-12-21T17:52:35+01:00",
-    "commits90d": 31
+    "lastRelease": "2026-12-28T13:34:10Z",
+    "lastCommit": "2026-12-28T13:33:59Z",
+    "lastTag": "2026-12-28T14:34:02+01:00",
+    "lastStableTag": "2026-12-28T14:34:02+01:00",
+    "commits90d": 130
   },
   "lukasmasuch/best-of-ml-python": {
-    "date": "2026-12-22",
+    "date": "2026-12-28",
     "id": 317029148,
-    "stars": 23891,
+    "stars": 23893,
     "score": 60,
     "archived": false,
-    "pushed": "2026-12-17T14:07:53Z",
+    "pushed": "2026-12-24T14:08:14Z",
     "license": "CC-BY-SA-4.0",
     "topics": [
       "python",
@@ -4220,12 +4220,12 @@
     "commits90d": 1
   },
   "Marker-Inc-Korea/AutoRAG": {
-    "date": "2026-12-22",
+    "date": "2026-12-28",
     "id": 741450201,
-    "stars": 6072,
-    "score": 64,
+    "stars": 6180,
+    "score": 69,
     "archived": false,
-    "pushed": "2026-12-22T07:04:44Z",
+    "pushed": "2026-12-28T13:05:54Z",
     "license": "Apache-2.0",
     "topics": [
       "document-parser",
@@ -4249,19 +4249,19 @@
       "learning-to-rank",
       "lora"
     ],
-    "lastRelease": "2026-12-22T03:03:15Z",
-    "lastCommit": "2026-12-22T07:04:42Z",
-    "lastTag": "2026-12-22T11:55:39+09:00",
-    "lastStableTag": "2026-12-22T11:55:39+09:00",
-    "commits90d": 492
+    "lastRelease": "2026-12-28T12:47:29Z",
+    "lastCommit": "2026-12-28T13:03:39Z",
+    "lastTag": "2026-12-28T21:40:33+09:00",
+    "lastStableTag": "2026-12-28T21:40:33+09:00",
+    "commits90d": 549
   },
   "mastra-ai/mastra": {
-    "date": "2026-12-22",
+    "date": "2026-12-28",
     "id": 839037098,
-    "stars": 30329,
+    "stars": 30402,
     "score": 74,
     "archived": false,
-    "pushed": "2026-12-22T08:18:55Z",
+    "pushed": "2026-12-28T13:22:27Z",
     "license": "NOASSERTION",
     "topics": [
       "agents",
@@ -4279,18 +4279,18 @@
       "tts"
     ],
     "lastRelease": "2026-12-18T11:00:05Z",
-    "lastCommit": "2026-12-22T08:29:24Z",
+    "lastCommit": "2026-12-28T12:20:26Z",
     "lastTag": "2026-12-18T00:49:12Z",
     "lastStableTag": "2026-12-18T00:49:12Z",
-    "commits90d": 5767
+    "commits90d": 5645
   },
   "maximhq/bifrost": {
-    "date": "2026-12-22",
+    "date": "2026-12-28",
     "id": 951115072,
-    "stars": 10600,
-    "score": 82,
+    "stars": 10718,
+    "score": 81,
     "archived": false,
-    "pushed": "2026-12-22T08:24:04Z",
+    "pushed": "2026-12-28T13:31:18Z",
     "license": "Apache-2.0",
     "topics": [
       "gateway",
@@ -4315,15 +4315,15 @@
       "semantic-cache"
     ],
     "lastRelease": "2026-12-18T15:18:57Z",
-    "lastCommit": "2026-12-21T16:49:13Z",
+    "lastCommit": "2026-12-28T10:28:31Z",
     "lastTag": "2026-12-18T14:34:41Z",
     "lastStableTag": "2026-12-18T14:34:41Z",
-    "commits90d": 2987
+    "commits90d": 2829
   },
   "mem0ai/mem0": {
-    "date": "2026-12-22",
+    "date": "2026-12-28",
     "id": 656099147,
-    "stars": 70819,
+    "stars": 71079,
     "score": 82,
     "archived": false,
     "pushed": "2026-12-16T11:30:24Z",
@@ -4348,15 +4348,15 @@
     "lastCommit": "2026-12-16T11:29:40Z",
     "lastTag": "2026-09-25T17:34:12Z",
     "lastStableTag": "2026-09-25T17:34:12Z",
-    "commits90d": 43
+    "commits90d": 23
   },
   "MemTensor/MemOS": {
-    "date": "2026-12-22",
+    "date": "2026-12-28",
     "id": 1014729376,
-    "stars": 12680,
-    "score": 73,
+    "stars": 12719,
+    "score": 74,
     "archived": false,
-    "pushed": "2026-12-22T06:59:37Z",
+    "pushed": "2026-12-28T13:20:17Z",
     "license": "Apache-2.0",
     "topics": [
       "agent",
@@ -4383,10 +4383,10 @@
     "lastCommit": "2026-12-19T04:09:09Z",
     "lastTag": "2026-12-19T06:31:03Z",
     "lastStableTag": "2026-12-19T06:31:03Z",
-    "commits90d": 67
+    "commits90d": 66
   },
   "meta-llama/prompt-ops": {
-    "date": "2026-12-22",
+    "date": "2026-12-28",
     "id": 948652842,
     "stars": 981,
     "score": 48,
@@ -4401,25 +4401,25 @@
     "commits90d": 0
   },
   "meta-llama/PurpleLlama": {
-    "date": "2026-12-22",
+    "date": "2026-12-28",
     "id": 728399986,
-    "stars": 4537,
-    "score": 64,
+    "stars": 4546,
+    "score": 66,
     "archived": false,
-    "pushed": "2026-12-08T14:31:11Z",
+    "pushed": "2026-12-23T05:50:04Z",
     "license": "NOASSERTION",
     "topics": [],
     "lastRelease": null,
-    "lastCommit": "2026-12-08T14:29:38Z",
+    "lastCommit": "2026-12-23T05:48:19Z",
     "lastTag": null,
     "lastStableTag": null,
-    "commits90d": 10
+    "commits90d": 13
   },
   "meta-llama/synthetic-data-kit": {
-    "date": "2026-12-22",
+    "date": "2026-12-28",
     "id": 955760324,
-    "stars": 1666,
-    "score": 50,
+    "stars": 1668,
+    "score": 51,
     "archived": false,
     "pushed": "2025-10-28T20:10:55Z",
     "license": "MIT",
@@ -4437,24 +4437,24 @@
     "commits90d": 0
   },
   "meta-pytorch/botorch": {
-    "date": "2026-12-22",
+    "date": "2026-12-28",
     "id": 142940093,
-    "stars": 3677,
+    "stars": 3685,
     "score": 68,
     "archived": false,
-    "pushed": "2026-12-21T21:42:56Z",
+    "pushed": "2026-12-23T21:36:49Z",
     "license": "MIT",
     "topics": [],
-    "lastRelease": "2026-06-08T22:13:44Z",
-    "lastCommit": "2026-12-21T21:40:33Z",
-    "lastTag": "2026-06-08T22:10:32Z",
-    "lastStableTag": "2026-06-08T22:10:32Z",
-    "commits90d": 33
+    "lastRelease": "2026-12-23T21:14:31Z",
+    "lastCommit": "2026-12-23T21:11:19Z",
+    "lastTag": "2026-12-23T21:11:19Z",
+    "lastStableTag": "2026-12-23T21:11:19Z",
+    "commits90d": 60
   },
   "meta-pytorch/torchtune": {
-    "date": "2026-12-22",
+    "date": "2026-12-28",
     "id": 707869465,
-    "stars": 5841,
+    "stars": 5845,
     "score": 64,
     "archived": false,
     "pushed": "2026-11-19T19:07:55Z",
@@ -4467,24 +4467,24 @@
     "commits90d": 4
   },
   "meta/Ax": {
-    "date": "2026-12-22",
+    "date": "2026-12-28",
     "id": 169880381,
-    "stars": 2868,
+    "stars": 2871,
     "score": 68,
     "archived": false,
-    "pushed": "2026-12-21T22:00:13Z",
+    "pushed": "2026-12-23T23:26:26Z",
     "license": "MIT",
     "topics": [],
-    "lastRelease": "2026-06-09T17:00:13Z",
-    "lastCommit": "2026-12-21T21:48:20Z",
-    "lastTag": "2026-06-09T16:51:14Z",
-    "lastStableTag": "2026-06-09T16:51:14Z",
-    "commits90d": 36
+    "lastRelease": "2026-12-23T23:14:09Z",
+    "lastCommit": "2026-12-23T23:08:23Z",
+    "lastTag": "2026-12-23T23:08:23Z",
+    "lastStableTag": "2026-12-23T23:08:23Z",
+    "commits90d": 56
   },
   "meta/prophet": {
-    "date": "2026-12-22",
+    "date": "2026-12-28",
     "id": 73872834,
-    "stars": 20567,
+    "stars": 20574,
     "score": 74,
     "archived": false,
     "pushed": "2026-12-07T14:31:26Z",
@@ -4501,12 +4501,12 @@
     "commits90d": 34
   },
   "microsoft/agent-framework": {
-    "date": "2026-12-22",
+    "date": "2026-12-28",
     "id": 974445592,
-    "stars": 452,
-    "score": 72,
+    "stars": 529,
+    "score": 73,
     "archived": false,
-    "pushed": "2026-12-22T02:03:50Z",
+    "pushed": "2026-12-27T14:35:39Z",
     "license": "MIT",
     "topics": [
       "agent-framework",
@@ -4521,16 +4521,16 @@
       "python"
     ],
     "lastRelease": "2026-12-18T15:29:55Z",
-    "lastCommit": "2026-12-21T19:41:18Z",
+    "lastCommit": "2026-12-26T15:11:09Z",
     "lastTag": "2026-12-18T16:21:52+01:00",
     "lastStableTag": "2026-12-18T16:21:52+01:00",
-    "commits90d": 953
+    "commits90d": 885
   },
   "microsoft/agent-lightning": {
-    "date": "2026-12-22",
+    "date": "2026-12-28",
     "id": 1004147641,
-    "stars": 19128,
-    "score": 74,
+    "stars": 19363,
+    "score": 77,
     "archived": false,
     "pushed": "2026-12-18T09:05:25Z",
     "license": "MIT",
@@ -4545,12 +4545,12 @@
     "lastCommit": "2026-12-18T09:04:51Z",
     "lastTag": "2026-12-09T11:23:32+08:00",
     "lastStableTag": "2026-12-09T11:23:32+08:00",
-    "commits90d": 32
+    "commits90d": 25
   },
   "microsoft/archai": {
-    "date": "2026-12-22",
+    "date": "2026-12-28",
     "id": 245036506,
-    "stars": 489,
+    "stars": 488,
     "score": 0,
     "archived": true,
     "pushed": "2026-12-14T19:47:00Z",
@@ -4573,12 +4573,12 @@
     "lastCommit": "2026-12-14T19:46:55Z",
     "lastTag": "2025-11-23T19:11:55-08:00",
     "lastStableTag": "2025-11-23T19:11:55-08:00",
-    "commits90d": 19
+    "commits90d": 17
   },
   "microsoft/BitNet": {
-    "date": "2026-12-22",
+    "date": "2026-12-28",
     "id": 838253246,
-    "stars": 42921,
+    "stars": 43089,
     "score": 63,
     "archived": false,
     "pushed": "2026-07-27T05:52:06Z",
@@ -4591,12 +4591,12 @@
     "commits90d": 0
   },
   "microsoft/data-formulator": {
-    "date": "2026-12-22",
+    "date": "2026-12-28",
     "id": 812077621,
-    "stars": 17787,
-    "score": 70,
+    "stars": 17855,
+    "score": 71,
     "archived": false,
-    "pushed": "2026-12-22T06:42:31Z",
+    "pushed": "2026-12-24T06:05:27Z",
     "license": "MIT",
     "topics": [],
     "lastRelease": "2026-08-15T20:54:12Z",
@@ -4606,12 +4606,12 @@
     "commits90d": 0
   },
   "microsoft/FLAML": {
-    "date": "2026-12-22",
+    "date": "2026-12-28",
     "id": 289107293,
-    "stars": 4443,
+    "stars": 4445,
     "score": 69,
     "archived": false,
-    "pushed": "2026-12-22T06:46:59Z",
+    "pushed": "2026-12-28T07:34:45Z",
     "license": "MIT",
     "topics": [
       "automl",
@@ -4634,19 +4634,19 @@
       "finetuning",
       "tabular-data"
     ],
-    "lastRelease": "2026-12-04T04:17:03Z",
-    "lastCommit": "2026-12-22T05:39:17Z",
-    "lastTag": "2026-12-04T04:01:16Z",
-    "lastStableTag": "2026-12-04T04:01:16Z",
-    "commits90d": 60
+    "lastRelease": "2026-12-22T22:35:47Z",
+    "lastCommit": "2026-12-28T06:32:03Z",
+    "lastTag": "2026-12-22T22:18:29Z",
+    "lastStableTag": "2026-12-22T22:18:29Z",
+    "commits90d": 100
   },
   "microsoft/magentic-ui": {
-    "date": "2026-12-22",
+    "date": "2026-12-28",
     "id": 978331188,
-    "stars": 10143,
-    "score": 64,
+    "stars": 10146,
+    "score": 63,
     "archived": false,
-    "pushed": "2026-12-22T05:57:40Z",
+    "pushed": "2026-12-23T23:42:42Z",
     "license": "MIT",
     "topics": [
       "agents",
@@ -4668,9 +4668,9 @@
     "commits90d": 1
   },
   "microsoft/nni": {
-    "date": "2026-12-22",
+    "date": "2026-12-28",
     "id": 135673451,
-    "stars": 14371,
+    "stars": 14367,
     "score": 0,
     "archived": true,
     "pushed": "2024-07-03T10:55:10Z",
@@ -4704,10 +4704,10 @@
     "commits90d": 0
   },
   "microsoft/Olive": {
-    "date": "2026-12-22",
+    "date": "2026-12-28",
     "id": 201991558,
-    "stars": 1,
-    "score": 38,
+    "stars": 108,
+    "score": 67,
     "archived": false,
     "pushed": "2026-12-20T09:12:50Z",
     "license": "MIT",
@@ -4716,15 +4716,15 @@
     "lastCommit": "2026-12-15T21:51:16Z",
     "lastTag": "2026-06-09T20:25:10Z",
     "lastStableTag": "2026-06-09T20:25:10Z",
-    "commits90d": 55
+    "commits90d": 50
   },
   "microsoft/onnxruntime": {
-    "date": "2026-12-22",
+    "date": "2026-12-28",
     "id": 156939672,
-    "stars": 252,
-    "score": 70,
+    "stars": 340,
+    "score": 71,
     "archived": false,
-    "pushed": "2026-12-22T07:49:41Z",
+    "pushed": "2026-12-28T09:49:43Z",
     "license": "MIT",
     "topics": [
       "deep-learning",
@@ -4738,15 +4738,15 @@
       "scikit-learn"
     ],
     "lastRelease": "2026-11-13T09:36:22Z",
-    "lastCommit": "2026-12-22T03:51:49Z",
+    "lastCommit": "2026-12-28T09:35:41Z",
     "lastTag": "2026-11-16T16:39:20Z",
     "lastStableTag": "2026-11-16T16:39:20Z",
-    "commits90d": 838
+    "commits90d": 822
   },
   "microsoft/PromptWizard": {
-    "date": "2026-12-22",
+    "date": "2026-12-28",
     "id": 808015120,
-    "stars": 4039,
+    "stars": 4041,
     "score": 53,
     "archived": false,
     "pushed": "2025-10-13T21:51:01Z",
@@ -4759,12 +4759,12 @@
     "commits90d": 0
   },
   "microsoft/PyRIT": {
-    "date": "2026-12-22",
+    "date": "2026-12-28",
     "id": 730753909,
-    "stars": 5417,
-    "score": 81,
+    "stars": 5468,
+    "score": 78,
     "archived": false,
-    "pushed": "2026-12-22T05:58:15Z",
+    "pushed": "2026-12-28T12:33:22Z",
     "license": "MIT",
     "topics": [
       "ai-red-team",
@@ -4789,15 +4789,15 @@
       "security"
     ],
     "lastRelease": "2026-11-18T20:12:13Z",
-    "lastCommit": "2026-12-22T05:28:45Z",
+    "lastCommit": "2026-12-27T01:28:23Z",
     "lastTag": "2026-11-13T04:38:43Z",
     "lastStableTag": "2026-11-13T04:38:43Z",
-    "commits90d": 1626
+    "commits90d": 1622
   },
   "microsoft/RD-Agent": {
-    "date": "2026-12-22",
+    "date": "2026-12-28",
     "id": 781261349,
-    "stars": 15864,
+    "stars": 15972,
     "score": 76,
     "archived": false,
     "pushed": "2026-12-10T16:02:43Z",
@@ -4816,15 +4816,15 @@
     "lastCommit": "2026-09-23T11:05:10Z",
     "lastTag": "2026-09-23T11:05:10Z",
     "lastStableTag": "2026-09-23T11:05:10Z",
-    "commits90d": 4
+    "commits90d": 0
   },
   "microsoft/SkillOpt": {
-    "date": "2026-12-22",
+    "date": "2026-12-28",
     "id": 1232669890,
-    "stars": 20227,
-    "score": 75,
+    "stars": 20366,
+    "score": 79,
     "archived": false,
-    "pushed": "2026-12-22T02:11:37Z",
+    "pushed": "2026-12-28T10:47:14Z",
     "license": "MIT",
     "topics": [
       "agent-skills",
@@ -4836,18 +4836,18 @@
       "skill-learning"
     ],
     "lastRelease": "2026-07-02T14:11:43Z",
-    "lastCommit": "2026-12-22T02:11:35Z",
+    "lastCommit": "2026-12-28T10:47:13Z",
     "lastTag": "2026-07-02T22:11:33+08:00",
     "lastStableTag": "2026-07-02T22:11:33+08:00",
-    "commits90d": 159
+    "commits90d": 188
   },
   "Mintplex-Labs/anything-llm": {
-    "date": "2026-12-22",
+    "date": "2026-12-28",
     "id": 649170660,
-    "stars": 69494,
+    "stars": 69719,
     "score": 80,
     "archived": false,
-    "pushed": "2026-12-22T02:23:25Z",
+    "pushed": "2026-12-24T05:06:15Z",
     "license": "MIT",
     "topics": [
       "rag",
@@ -4867,15 +4867,15 @@
       "agentic-workflow"
     ],
     "lastRelease": "2026-12-11T01:11:55Z",
-    "lastCommit": "2026-12-21T22:36:30Z",
+    "lastCommit": "2026-12-24T05:06:14Z",
     "lastTag": "2026-12-10T18:30:50Z",
     "lastStableTag": "2026-12-10T18:30:50Z",
-    "commits90d": 527
+    "commits90d": 513
   },
   "mit-han-lab/llm-awq": {
-    "date": "2026-12-22",
+    "date": "2026-12-28",
     "id": 647984858,
-    "stars": 3687,
+    "stars": 3692,
     "score": 53,
     "archived": false,
     "pushed": "2025-07-17T19:44:51Z",
@@ -4888,10 +4888,10 @@
     "commits90d": 0
   },
   "mit-han-lab/tinyengine": {
-    "date": "2026-12-22",
+    "date": "2026-12-28",
     "id": 528570641,
-    "stars": 973,
-    "score": 48,
+    "stars": 975,
+    "score": 49,
     "archived": false,
     "pushed": "2024-11-27T18:51:37Z",
     "license": "MIT",
@@ -4914,9 +4914,9 @@
     "commits90d": 0
   },
   "ml-explore/mlx-lm": {
-    "date": "2026-12-22",
+    "date": "2026-12-28",
     "id": 946767878,
-    "stars": 8046,
+    "stars": 8101,
     "score": 77,
     "archived": false,
     "pushed": "2026-12-17T04:38:29Z",
@@ -4929,13 +4929,13 @@
     "lastCommit": "2026-12-16T23:56:09Z",
     "lastTag": "2026-10-16T02:48:11Z",
     "lastStableTag": "2026-10-16T02:48:11Z",
-    "commits90d": 57
+    "commits90d": 52
   },
   "mlc-ai/mlc-llm": {
-    "date": "2026-12-22",
+    "date": "2026-12-28",
     "id": 634081686,
-    "stars": 23553,
-    "score": 74,
+    "stars": 23722,
+    "score": 76,
     "archived": false,
     "pushed": "2026-12-12T07:58:03Z",
     "license": "Apache-2.0",
@@ -4949,15 +4949,15 @@
     "lastCommit": "2026-12-12T07:49:31Z",
     "lastTag": "2026-07-07T10:27:26-04:00",
     "lastStableTag": "2026-07-07T10:27:26-04:00",
-    "commits90d": 32
+    "commits90d": 26
   },
   "mlflow/mlflow": {
-    "date": "2026-12-22",
+    "date": "2026-12-28",
     "id": 136202695,
-    "stars": 29352,
-    "score": 77,
+    "stars": 30707,
+    "score": 85,
     "archived": false,
-    "pushed": "2026-12-22T07:51:03Z",
+    "pushed": "2026-12-28T13:27:27Z",
     "license": "Apache-2.0",
     "topics": [
       "machine-learning",
@@ -4982,15 +4982,15 @@
       "tracing"
     ],
     "lastRelease": "2026-12-21T05:24:01Z",
-    "lastCommit": "2026-12-22T07:48:47Z",
-    "lastTag": "2026-12-22T01:05:31Z",
-    "lastStableTag": "2026-12-22T01:05:31Z",
-    "commits90d": 1880
+    "lastCommit": "2026-12-28T13:23:10Z",
+    "lastTag": "2026-12-27T01:46:02Z",
+    "lastStableTag": "2026-12-27T01:46:02Z",
+    "commits90d": 1933
   },
   "mljar/mljar-supervised": {
-    "date": "2026-12-22",
+    "date": "2026-12-28",
     "id": 156218203,
-    "stars": 3308,
+    "stars": 3312,
     "score": 67,
     "archived": false,
     "pushed": "2026-12-15T08:42:15Z",
@@ -5022,12 +5022,12 @@
     "commits90d": 107
   },
   "ModelCloud/GPTQModel": {
-    "date": "2026-12-22",
+    "date": "2026-12-28",
     "id": 816158613,
-    "stars": 1320,
+    "stars": 1324,
     "score": 63,
     "archived": false,
-    "pushed": "2026-12-22T08:19:15Z",
+    "pushed": "2026-12-28T13:35:27Z",
     "license": "NOASSERTION",
     "topics": [
       "gptq",
@@ -5047,18 +5047,18 @@
       "xpu"
     ],
     "lastRelease": "2026-12-16T17:53:42Z",
-    "lastCommit": "2026-12-22T08:08:26Z",
+    "lastCommit": "2026-12-28T13:35:24Z",
     "lastTag": "2026-12-16T17:53:31Z",
     "lastStableTag": "2026-12-16T17:53:31Z",
-    "commits90d": 5020
+    "commits90d": 5208
   },
   "modelscope/ms-swift": {
-    "date": "2026-12-22",
+    "date": "2026-12-28",
     "id": 673412924,
-    "stars": 16351,
+    "stars": 16382,
     "score": 75,
     "archived": false,
-    "pushed": "2026-12-22T07:17:48Z",
+    "pushed": "2026-12-28T11:54:56Z",
     "license": "Apache-2.0",
     "topics": [
       "llm",
@@ -5066,34 +5066,33 @@
       "sft",
       "multimodal",
       "peft",
-      "liger",
       "embedding",
       "grpo",
       "megatron",
-      "qwen3",
       "reranker",
       "moe",
-      "qwen3-vl",
-      "qwen3-omni",
       "deepseek",
       "glm",
-      "kimi",
       "qwen",
-      "jev"
+      "jev",
+      "auto-research",
+      "muse-glimmer",
+      "opd",
+      "tinker"
     ],
     "lastRelease": "2026-12-07T06:15:24Z",
-    "lastCommit": "2026-12-22T07:17:48Z",
-    "lastTag": "2026-12-12T13:23:02+08:00",
+    "lastCommit": "2026-12-26T15:47:21Z",
+    "lastTag": "2026-12-25T00:48:17+08:00",
     "lastStableTag": "2026-12-07T06:05:21Z",
-    "commits90d": 222
+    "commits90d": 238
   },
   "ModelTC/LightLLM": {
-    "date": "2026-12-22",
+    "date": "2026-12-28",
     "id": 669420857,
-    "stars": 4390,
+    "stars": 4398,
     "score": 69,
     "archived": false,
-    "pushed": "2026-12-22T07:37:49Z",
+    "pushed": "2026-12-28T13:10:38Z",
     "license": "Apache-2.0",
     "topics": [
       "deep-learning",
@@ -5105,15 +5104,15 @@
       "openai-triton"
     ],
     "lastRelease": "2026-08-10T04:20:46Z",
-    "lastCommit": "2026-12-22T07:37:46Z",
+    "lastCommit": "2026-12-28T04:50:48Z",
     "lastTag": "2026-08-10T04:12:03Z",
     "lastStableTag": "2026-08-10T04:12:03Z",
-    "commits90d": 152
+    "commits90d": 169
   },
   "mosaicml/llm-foundry": {
-    "date": "2026-12-22",
+    "date": "2026-12-28",
     "id": 634046345,
-    "stars": 4465,
+    "stars": 4466,
     "score": 0,
     "archived": true,
     "pushed": "2026-03-25T17:22:01Z",
@@ -5132,9 +5131,9 @@
     "commits90d": 0
   },
   "mozilla-ai/llamafile": {
-    "date": "2026-12-22",
+    "date": "2026-12-28",
     "id": 689773665,
-    "stars": 26946,
+    "stars": 26998,
     "score": 72,
     "archived": false,
     "pushed": "2026-12-21T22:24:33Z",
@@ -5157,12 +5156,12 @@
     "commits90d": 29
   },
   "mudler/LocalAI": {
-    "date": "2026-12-22",
+    "date": "2026-12-28",
     "id": 615869301,
-    "stars": 51067,
+    "stars": 51196,
     "score": 79,
     "archived": false,
-    "pushed": "2026-12-22T08:20:44Z",
+    "pushed": "2026-12-28T13:29:47Z",
     "license": "MIT",
     "topics": [
       "llama",
@@ -5183,14 +5182,14 @@
       "mcp",
       "agents"
     ],
-    "lastRelease": "2026-12-18T23:37:30Z",
-    "lastCommit": "2026-12-22T07:55:48Z",
-    "lastTag": "2026-12-22T07:55:48Z",
-    "lastStableTag": "2026-12-22T07:55:48Z",
-    "commits90d": 4669
+    "lastRelease": "2026-12-23T17:11:33Z",
+    "lastCommit": "2026-12-28T13:28:23Z",
+    "lastTag": "2026-12-28T11:51:56Z",
+    "lastStableTag": "2026-12-28T11:51:56Z",
+    "commits90d": 4863
   },
   "NannyML/nannyml": {
-    "date": "2026-12-22",
+    "date": "2026-12-28",
     "id": 452328925,
     "stars": 2166,
     "score": 51,
@@ -5222,12 +5221,12 @@
     "commits90d": 0
   },
   "Netflix/metaflow": {
-    "date": "2026-12-22",
+    "date": "2026-12-28",
     "id": 209120637,
-    "stars": 10416,
+    "stars": 10431,
     "score": 72,
     "archived": false,
-    "pushed": "2026-12-21T17:46:30Z",
+    "pushed": "2026-12-25T19:46:35Z",
     "license": "Apache-2.0",
     "topics": [
       "machine-learning",
@@ -5258,12 +5257,12 @@
     "commits90d": 25
   },
   "Nixtla/mlforecast": {
-    "date": "2026-12-22",
+    "date": "2026-12-28",
     "id": 361892304,
-    "stars": 1323,
-    "score": 65,
+    "stars": 1331,
+    "score": 66,
     "archived": false,
-    "pushed": "2026-12-18T19:04:09Z",
+    "pushed": "2026-12-24T08:13:23Z",
     "license": "Apache-2.0",
     "topics": [
       "forecast",
@@ -5282,10 +5281,10 @@
     "commits90d": 69
   },
   "Nixtla/neuralforecast": {
-    "date": "2026-12-22",
+    "date": "2026-12-28",
     "id": 361568869,
-    "stars": 4360,
-    "score": 69,
+    "stars": 4370,
+    "score": 70,
     "archived": false,
     "pushed": "2026-12-21T05:53:38Z",
     "license": "Apache-2.0",
@@ -5315,15 +5314,15 @@
     "lastCommit": "2026-12-17T19:32:25Z",
     "lastTag": "2026-12-14T18:25:11Z",
     "lastStableTag": "2026-12-14T18:25:11Z",
-    "commits90d": 89
+    "commits90d": 87
   },
   "Nixtla/statsforecast": {
-    "date": "2026-12-22",
+    "date": "2026-12-28",
     "id": 431319532,
-    "stars": 5037,
-    "score": 70,
+    "stars": 5059,
+    "score": 71,
     "archived": false,
-    "pushed": "2026-12-22T04:14:10Z",
+    "pushed": "2026-12-28T09:26:27Z",
     "license": "Apache-2.0",
     "topics": [
       "time-series",
@@ -5348,13 +5347,13 @@
       "data-science"
     ],
     "lastRelease": "2026-07-16T18:08:43Z",
-    "lastCommit": "2026-12-22T04:14:08Z",
+    "lastCommit": "2026-12-28T09:23:19Z",
     "lastTag": "2026-07-16T17:51:57Z",
     "lastStableTag": "2026-07-16T17:51:57Z",
-    "commits90d": 48
+    "commits90d": 50
   },
   "noahho/CAAFE": {
-    "date": "2026-12-22",
+    "date": "2026-12-28",
     "id": 635388216,
     "stars": 208,
     "score": 40,
@@ -5376,12 +5375,12 @@
     "commits90d": 0
   },
   "NousResearch/hermes-agent": {
-    "date": "2026-12-22",
+    "date": "2026-12-28",
     "id": 1024554267,
-    "stars": 275323,
+    "stars": 276850,
     "score": 85,
     "archived": false,
-    "pushed": "2026-12-22T08:27:50Z",
+    "pushed": "2026-12-28T13:38:07Z",
     "license": "NOASSERTION",
     "topics": [
       "ai",
@@ -5398,16 +5397,16 @@
       "nous-research",
       "openai"
     ],
-    "lastRelease": "2026-12-20T08:07:16Z",
-    "lastCommit": "2026-12-22T08:18:50Z",
-    "lastTag": "2026-12-22T06:46:13Z",
-    "lastStableTag": "2026-12-22T06:46:13Z",
-    "commits90d": 51265
+    "lastRelease": "2026-12-28T02:40:07Z",
+    "lastCommit": "2026-12-28T13:38:04Z",
+    "lastTag": "2026-12-28T02:40:02Z",
+    "lastStableTag": "2026-12-28T02:40:02Z",
+    "commits90d": 50801
   },
   "NVIDIA-Merlin/NVTabular": {
-    "date": "2026-12-22",
+    "date": "2026-12-28",
     "id": 252778465,
-    "stars": 1153,
+    "stars": 1154,
     "score": 48,
     "archived": false,
     "pushed": "2026-05-22T14:11:39Z",
@@ -5430,12 +5429,12 @@
     "commits90d": 0
   },
   "NVIDIA-NeMo/Curator": {
-    "date": "2026-12-22",
+    "date": "2026-12-28",
     "id": 772255271,
-    "stars": 1909,
-    "score": 69,
+    "stars": 1975,
+    "score": 74,
     "archived": false,
-    "pushed": "2026-12-22T02:45:31Z",
+    "pushed": "2026-12-28T08:24:14Z",
     "license": "Apache-2.0",
     "topics": [
       "data-curation",
@@ -5459,18 +5458,18 @@
       "semantic-deduplication"
     ],
     "lastRelease": "2026-10-09T01:13:48Z",
-    "lastCommit": "2026-12-22T01:32:01Z",
+    "lastCommit": "2026-12-28T06:46:35Z",
     "lastTag": "2026-10-09T01:03:42Z",
     "lastStableTag": "2026-10-09T01:03:42Z",
-    "commits90d": 127
+    "commits90d": 116
   },
   "NVIDIA-NeMo/DataDesigner": {
-    "date": "2026-12-22",
+    "date": "2026-12-28",
     "id": 1077662591,
-    "stars": 2475,
+    "stars": 2491,
     "score": 70,
     "archived": false,
-    "pushed": "2026-12-21T12:58:03Z",
+    "pushed": "2026-12-28T13:04:39Z",
     "license": "Apache-2.0",
     "topics": [
       "agentic-ai",
@@ -5489,15 +5488,15 @@
     "lastCommit": "2026-12-18T17:23:15Z",
     "lastTag": "2026-12-08T02:32:59Z",
     "lastStableTag": "2026-12-08T02:32:59Z",
-    "commits90d": 122
+    "commits90d": 115
   },
   "NVIDIA-NeMo/Guardrails": {
-    "date": "2026-12-22",
+    "date": "2026-12-28",
     "id": 629494390,
-    "stars": 7746,
-    "score": 70,
+    "stars": 7890,
+    "score": 73,
     "archived": false,
-    "pushed": "2026-12-18T22:51:16Z",
+    "pushed": "2026-12-22T11:24:54Z",
     "license": "NOASSERTION",
     "topics": [
       "agents",
@@ -5514,15 +5513,15 @@
     "lastCommit": "2026-12-18T22:51:12Z",
     "lastTag": "2026-11-19T07:32:02Z",
     "lastStableTag": "2026-11-19T07:32:02Z",
-    "commits90d": 160
+    "commits90d": 158
   },
   "NVIDIA/garak": {
-    "date": "2026-12-22",
+    "date": "2026-12-28",
     "id": 639097338,
-    "stars": 12153,
+    "stars": 13580,
     "score": 84,
     "archived": false,
-    "pushed": "2026-12-22T02:57:06Z",
+    "pushed": "2026-12-22T20:49:28Z",
     "license": "Apache-2.0",
     "topics": [
       "ai",
@@ -5532,33 +5531,33 @@
       "vulnerability-assessment"
     ],
     "lastRelease": "2026-12-04T03:02:04Z",
-    "lastCommit": "2026-12-22T02:56:41Z",
+    "lastCommit": "2026-12-22T20:45:14Z",
     "lastTag": "2026-12-04T02:54:34Z",
     "lastStableTag": "2026-12-04T02:54:34Z",
-    "commits90d": 341
+    "commits90d": 353
   },
   "NVIDIA/Model-Optimizer": {
-    "date": "2026-12-22",
+    "date": "2026-12-28",
     "id": 790916393,
-    "stars": 5855,
+    "stars": 5880,
     "score": 75,
     "archived": false,
-    "pushed": "2026-12-22T06:49:41Z",
+    "pushed": "2026-12-28T09:15:27Z",
     "license": "Apache-2.0",
     "topics": [],
     "lastRelease": "2026-12-09T22:07:54Z",
-    "lastCommit": "2026-12-22T06:31:19Z",
+    "lastCommit": "2026-12-23T15:54:42Z",
     "lastTag": "2026-12-09T18:37:07Z",
     "lastStableTag": "2026-12-09T18:37:07Z",
-    "commits90d": 697
+    "commits90d": 677
   },
   "NVIDIA/TensorRT-LLM": {
-    "date": "2026-12-22",
+    "date": "2026-12-28",
     "id": 679366051,
-    "stars": 15333,
+    "stars": 15412,
     "score": 71,
     "archived": false,
-    "pushed": "2026-12-22T08:07:42Z",
+    "pushed": "2026-12-28T13:08:39Z",
     "license": "NOASSERTION",
     "topics": [
       "blackwell",
@@ -5569,18 +5568,18 @@
       "rubin"
     ],
     "lastRelease": "2026-11-20T02:45:00Z",
-    "lastCommit": "2026-12-22T07:58:51Z",
+    "lastCommit": "2026-12-28T13:02:24Z",
     "lastTag": "2026-12-20T12:03:09Z",
     "lastStableTag": "2026-11-16T20:54:50Z",
-    "commits90d": 2798
+    "commits90d": 2906
   },
   "obra/superpowers": {
-    "date": "2026-12-22",
+    "date": "2026-12-28",
     "id": 1073224795,
-    "stars": 342013,
-    "score": 85,
+    "stars": 344814,
+    "score": 91,
     "archived": false,
-    "pushed": "2026-12-18T17:52:18Z",
+    "pushed": "2026-12-25T21:18:50Z",
     "license": "MIT",
     "topics": [
       "ai",
@@ -5596,15 +5595,15 @@
     "lastCommit": "2026-12-12T00:00:15Z",
     "lastTag": "2026-12-11T16:03:14-08:00",
     "lastStableTag": "2026-12-11T16:03:14-08:00",
-    "commits90d": 6
+    "commits90d": 5
   },
   "ollama/ollama": {
-    "date": "2026-12-22",
+    "date": "2026-12-28",
     "id": 658928958,
-    "stars": 191017,
-    "score": 84,
+    "stars": 191697,
+    "score": 85,
     "archived": false,
-    "pushed": "2026-12-22T08:28:19Z",
+    "pushed": "2026-12-28T08:47:12Z",
     "license": "MIT",
     "topics": [
       "llama",
@@ -5622,19 +5621,19 @@
       "minimax",
       "muse"
     ],
-    "lastRelease": "2026-12-19T09:09:59Z",
-    "lastCommit": "2026-12-22T05:21:18Z",
-    "lastTag": "2026-12-19T07:55:59Z",
-    "lastStableTag": "2026-12-19T07:55:59Z",
-    "commits90d": 402
+    "lastRelease": "2026-12-24T04:43:37Z",
+    "lastCommit": "2026-12-28T08:47:09Z",
+    "lastTag": "2026-12-24T04:00:55Z",
+    "lastStableTag": "2026-12-24T04:00:55Z",
+    "commits90d": 463
   },
   "open-compass/opencompass": {
-    "date": "2026-12-22",
+    "date": "2026-12-28",
     "id": 654124617,
-    "stars": 7710,
+    "stars": 7728,
     "score": 72,
     "archived": false,
-    "pushed": "2026-12-22T07:24:05Z",
+    "pushed": "2026-12-28T09:16:41Z",
     "license": "Apache-2.0",
     "topics": [
       "evaluation",
@@ -5643,31 +5642,31 @@
       "llm",
       "llm-eval"
     ],
-    "lastRelease": "2026-11-06T08:08:44Z",
-    "lastCommit": "2026-12-22T07:24:05Z",
-    "lastTag": "2026-11-06T07:37:22Z",
-    "lastStableTag": "2026-11-06T07:37:22Z",
-    "commits90d": 93
+    "lastRelease": "2026-12-28T09:03:51Z",
+    "lastCommit": "2026-12-28T08:50:47Z",
+    "lastTag": "2026-12-28T08:50:47Z",
+    "lastStableTag": "2026-12-28T08:50:47Z",
+    "commits90d": 95
   },
   "openai/codex": {
-    "date": "2026-12-22",
+    "date": "2026-12-28",
     "id": 965415649,
-    "stars": 139589,
+    "stars": 140394,
     "score": 85,
     "archived": false,
-    "pushed": "2026-12-22T07:55:45Z",
+    "pushed": "2026-12-28T07:06:52Z",
     "license": "Apache-2.0",
     "topics": [],
-    "lastRelease": "2026-12-17T22:51:58Z",
-    "lastCommit": "2026-12-22T07:55:07Z",
-    "lastTag": "2026-12-22T07:37:09Z",
+    "lastRelease": "2026-12-23T01:47:07Z",
+    "lastCommit": "2026-12-28T05:45:05Z",
+    "lastTag": "2026-12-28T05:47:03Z",
     "lastStableTag": null,
-    "commits90d": 4394
+    "commits90d": 4270
   },
   "openai/evals": {
-    "date": "2026-12-22",
+    "date": "2026-12-28",
     "id": 592489166,
-    "stars": 19982,
+    "stars": 20019,
     "score": 56,
     "archived": false,
     "pushed": "2026-12-22T01:02:54Z",
@@ -5680,12 +5679,12 @@
     "commits90d": 0
   },
   "openai/mle-bench": {
-    "date": "2026-12-22",
+    "date": "2026-12-28",
     "id": 869660918,
-    "stars": 1827,
+    "stars": 1831,
     "score": 52,
     "archived": false,
-    "pushed": "2026-12-09T12:26:56Z",
+    "pushed": "2026-12-22T19:22:42Z",
     "license": "NOASSERTION",
     "topics": [],
     "lastRelease": null,
@@ -5695,12 +5694,12 @@
     "commits90d": 1
   },
   "openai/openai-agents-python": {
-    "date": "2026-12-22",
+    "date": "2026-12-28",
     "id": 946380199,
-    "stars": 31476,
+    "stars": 31625,
     "score": 79,
     "archived": false,
-    "pushed": "2026-12-22T08:12:10Z",
+    "pushed": "2026-12-28T07:02:36Z",
     "license": "MIT",
     "topics": [
       "agents",
@@ -5711,19 +5710,19 @@
       "openai",
       "harness"
     ],
-    "lastRelease": "2026-12-21T21:11:58Z",
-    "lastCommit": "2026-12-22T07:20:16Z",
-    "lastTag": "2026-12-21T21:05:19Z",
-    "lastStableTag": "2026-12-21T21:05:19Z",
-    "commits90d": 642
+    "lastRelease": "2026-12-24T08:30:07Z",
+    "lastCommit": "2026-12-28T06:51:53Z",
+    "lastTag": "2026-12-24T08:23:28Z",
+    "lastStableTag": "2026-12-24T08:23:28Z",
+    "commits90d": 630
   },
   "openclaw/openclaw": {
-    "date": "2026-12-22",
+    "date": "2026-12-28",
     "id": 1103012935,
-    "stars": 396597,
+    "stars": 396965,
     "score": 85,
     "archived": false,
-    "pushed": "2026-12-22T08:28:48Z",
+    "pushed": "2026-12-28T13:37:19Z",
     "license": "MIT",
     "topics": [
       "ai",
@@ -5734,34 +5733,34 @@
       "molty",
       "openclaw"
     ],
-    "lastRelease": "2026-12-21T11:27:51Z",
-    "lastCommit": "2026-12-22T08:28:44Z",
-    "lastTag": "2026-12-21T06:31:41Z",
-    "lastStableTag": "2026-12-21T09:33:27Z",
-    "commits90d": 48558
+    "lastRelease": "2026-12-28T05:32:38Z",
+    "lastCommit": "2026-12-28T13:36:27Z",
+    "lastTag": "2026-12-28T06:11:17Z",
+    "lastStableTag": "2026-12-27T10:40:32Z",
+    "commits90d": 47674
   },
   "opendatalab/labelU": {
-    "date": "2026-12-22",
+    "date": "2026-12-28",
     "id": 554107151,
-    "stars": 1726,
+    "stars": 1728,
     "score": 66,
     "archived": false,
-    "pushed": "2026-11-22T06:22:07Z",
+    "pushed": "2026-12-28T06:33:26Z",
     "license": "Apache-2.0",
     "topics": [],
-    "lastRelease": "2026-11-22T06:35:07Z",
-    "lastCommit": "2026-11-22T05:30:55Z",
-    "lastTag": "2026-11-22T05:30:55Z",
-    "lastStableTag": "2026-11-22T05:30:55Z",
-    "commits90d": 5
+    "lastRelease": "2026-12-24T11:12:51Z",
+    "lastCommit": "2026-12-25T01:48:01Z",
+    "lastTag": "2026-12-24T11:12:39Z",
+    "lastStableTag": "2026-12-24T11:12:39Z",
+    "commits90d": 8
   },
   "OpenHands/OpenHands": {
-    "date": "2026-12-22",
+    "date": "2026-12-28",
     "id": 771302083,
-    "stars": 96084,
+    "stars": 96572,
     "score": 83,
     "archived": false,
-    "pushed": "2026-12-22T03:52:58Z",
+    "pushed": "2026-12-28T12:03:31Z",
     "license": "MIT",
     "topics": [
       "agent",
@@ -5774,19 +5773,19 @@
       "gpt",
       "openai"
     ],
-    "lastRelease": "2026-12-21T23:19:18Z",
-    "lastCommit": "2026-12-21T23:08:00Z",
-    "lastTag": "2026-12-21T23:08:00Z",
-    "lastStableTag": "2026-12-21T23:08:00Z",
-    "commits90d": 1307
+    "lastRelease": "2026-12-24T11:55:30Z",
+    "lastCommit": "2026-12-28T12:01:09Z",
+    "lastTag": "2026-12-24T11:40:28Z",
+    "lastStableTag": "2026-12-24T11:40:28Z",
+    "commits90d": 1302
   },
   "openinterpreter/openinterpreter": {
-    "date": "2026-12-22",
+    "date": "2026-12-28",
     "id": 666299222,
-    "stars": 69117,
+    "stars": 69138,
     "score": 78,
     "archived": false,
-    "pushed": "2026-12-22T07:56:53Z",
+    "pushed": "2026-12-28T07:35:01Z",
     "license": "Apache-2.0",
     "topics": [
       "coding-agent",
@@ -5801,13 +5800,13 @@
     "lastCommit": "2026-12-14T07:46:14Z",
     "lastTag": "2026-12-07T06:31:56Z",
     "lastStableTag": "2026-12-07T06:31:56Z",
-    "commits90d": 4173
+    "commits90d": 3836
   },
   "openml/automlbenchmark": {
-    "date": "2026-12-22",
+    "date": "2026-12-28",
     "id": 143762859,
-    "stars": 471,
-    "score": 44,
+    "stars": 473,
+    "score": 45,
     "archived": false,
     "pushed": "2026-12-21T20:10:42Z",
     "license": "MIT",
@@ -5823,9 +5822,9 @@
     "commits90d": 0
   },
   "OpenPipe/ART": {
-    "date": "2026-12-22",
+    "date": "2026-12-28",
     "id": 946178371,
-    "stars": 10959,
+    "stars": 10981,
     "score": 73,
     "archived": false,
     "pushed": "2026-12-18T20:53:31Z",
@@ -5845,12 +5844,12 @@
     "lastCommit": "2026-12-17T21:45:49Z",
     "lastTag": "2026-11-04T22:50:00Z",
     "lastStableTag": "2026-11-04T22:50:00Z",
-    "commits90d": 245
+    "commits90d": 189
   },
   "OpenRLHF/OpenRLHF": {
-    "date": "2026-12-22",
+    "date": "2026-12-28",
     "id": 672415139,
-    "stars": 10233,
+    "stars": 10245,
     "score": 72,
     "archived": false,
     "pushed": "2026-12-17T05:22:03Z",
@@ -5872,12 +5871,12 @@
     "commits90d": 19
   },
   "openvinotoolkit/openvino": {
-    "date": "2026-12-22",
+    "date": "2026-12-28",
     "id": 153097643,
-    "stars": 13914,
-    "score": 85,
+    "stars": 13953,
+    "score": 81,
     "archived": false,
-    "pushed": "2026-12-22T08:05:12Z",
+    "pushed": "2026-12-28T11:29:41Z",
     "license": "Apache-2.0",
     "topics": [
       "inference",
@@ -5901,15 +5900,15 @@
       "good-first-issue"
     ],
     "lastRelease": "2026-12-09T15:30:36Z",
-    "lastCommit": "2026-12-22T06:00:38Z",
-    "lastTag": "2026-11-27T08:42:13Z",
-    "lastStableTag": "2026-11-27T08:42:13Z",
+    "lastCommit": "2026-12-28T10:07:53Z",
+    "lastTag": "2026-12-16T11:36:28Z",
+    "lastStableTag": "2026-12-16T11:36:28Z",
     "commits90d": 1255
   },
   "OptimalScale/LMFlow": {
-    "date": "2026-12-22",
+    "date": "2026-12-28",
     "id": 619825247,
-    "stars": 8474,
+    "stars": 8475,
     "score": 55,
     "archived": false,
     "pushed": "2026-08-10T06:56:25Z",
@@ -5930,10 +5929,10 @@
     "commits90d": 0
   },
   "optuna/optuna": {
-    "date": "2026-12-22",
+    "date": "2026-12-28",
     "id": 122299416,
-    "stars": 15234,
-    "score": 74,
+    "stars": 15317,
+    "score": 75,
     "archived": false,
     "pushed": "2026-12-11T09:23:11Z",
     "license": "MIT",
@@ -5948,13 +5947,13 @@
     "lastCommit": "2026-12-11T09:23:10Z",
     "lastTag": "2026-11-12T06:10:33Z",
     "lastStableTag": "2026-11-12T06:10:33Z",
-    "commits90d": 170
+    "commits90d": 165
   },
   "Orchestra-Research/AI-Research-SKILLs": {
-    "date": "2026-12-22",
+    "date": "2026-12-28",
     "id": 1088558237,
-    "stars": 15370,
-    "score": 67,
+    "stars": 15500,
+    "score": 73,
     "archived": false,
     "pushed": "2026-10-11T02:56:34Z",
     "license": "MIT",
@@ -5981,12 +5980,12 @@
     "commits90d": 0
   },
   "oumi-ai/oumi": {
-    "date": "2026-12-22",
+    "date": "2026-12-28",
     "id": 797371964,
-    "stars": 9450,
+    "stars": 9457,
     "score": 71,
     "archived": false,
-    "pushed": "2026-12-22T01:20:21Z",
+    "pushed": "2026-12-28T01:38:16Z",
     "license": "Apache-2.0",
     "topics": [
       "dpo",
@@ -6011,18 +6010,18 @@
       "vlm"
     ],
     "lastRelease": "2026-12-07T18:24:04Z",
-    "lastCommit": "2026-12-22T01:06:31Z",
+    "lastCommit": "2026-12-24T00:23:31Z",
     "lastTag": "2026-12-05T08:24:26Z",
     "lastStableTag": "2026-12-05T08:24:26Z",
-    "commits90d": 109
+    "commits90d": 118
   },
   "pipecat-ai/pipecat": {
-    "date": "2026-12-22",
+    "date": "2026-12-28",
     "id": 736272311,
-    "stars": 18067,
+    "stars": 18244,
     "score": 80,
     "archived": false,
-    "pushed": "2026-12-22T03:57:01Z",
+    "pushed": "2026-12-28T10:33:03Z",
     "license": "BSD-2-Clause",
     "topics": [
       "ai",
@@ -6033,15 +6032,15 @@
       "chatbots"
     ],
     "lastRelease": "2026-12-18T04:07:17Z",
-    "lastCommit": "2026-12-22T03:56:59Z",
+    "lastCommit": "2026-12-24T17:06:01Z",
     "lastTag": "2026-12-17T20:05:16-08:00",
     "lastStableTag": "2026-12-17T20:05:16-08:00",
-    "commits90d": 4198
+    "commits90d": 4223
   },
   "Portkey-AI/gateway": {
-    "date": "2026-12-22",
+    "date": "2026-12-28",
     "id": 682080300,
-    "stars": 13542,
+    "stars": 13574,
     "score": 59,
     "archived": false,
     "pushed": "2026-11-20T03:19:48Z",
@@ -6097,12 +6096,12 @@
     "commits90d": 0
   },
   "PrefectHQ/fastmcp": {
-    "date": "2026-12-22",
+    "date": "2026-12-28",
     "id": 896296825,
-    "stars": 29081,
-    "score": 76,
+    "stars": 29157,
+    "score": 77,
     "archived": false,
-    "pushed": "2026-12-22T08:19:43Z",
+    "pushed": "2026-12-28T13:17:13Z",
     "license": "Apache-2.0",
     "topics": [
       "model-context-protocol",
@@ -6116,18 +6115,18 @@
       "python"
     ],
     "lastRelease": "2026-12-22T05:09:57Z",
-    "lastCommit": "2026-12-22T07:26:10Z",
-    "lastTag": "2026-12-22T05:01:40Z",
-    "lastStableTag": "2026-12-22T05:01:40Z",
-    "commits90d": 1337
+    "lastCommit": "2026-12-28T08:18:14Z",
+    "lastTag": "2026-12-23T15:16:12Z",
+    "lastStableTag": "2026-12-23T15:16:12Z",
+    "commits90d": 1445
   },
   "PrefectHQ/prefect": {
-    "date": "2026-12-22",
+    "date": "2026-12-28",
     "id": 139199684,
-    "stars": 24366,
+    "stars": 24398,
     "score": 75,
     "archived": false,
-    "pushed": "2026-12-22T08:10:23Z",
+    "pushed": "2026-12-27T23:20:06Z",
     "license": "Apache-2.0",
     "topics": [
       "python",
@@ -6145,19 +6144,19 @@
       "observability",
       "pipeline"
     ],
-    "lastRelease": "2026-12-10T21:46:37Z",
-    "lastCommit": "2026-12-22T04:00:29Z",
-    "lastTag": "2026-12-22T04:00:29Z",
-    "lastStableTag": "2026-12-21T16:13:21Z",
-    "commits90d": 775
+    "lastRelease": "2026-12-22T18:34:08Z",
+    "lastCommit": "2026-12-23T15:47:43Z",
+    "lastTag": "2026-12-23T15:47:43Z",
+    "lastStableTag": "2026-12-22T17:09:26Z",
+    "commits90d": 787
   },
   "PriorLabs/TabPFN": {
-    "date": "2026-12-22",
+    "date": "2026-12-28",
     "id": 509436902,
-    "stars": 8655,
+    "stars": 8681,
     "score": 73,
     "archived": false,
-    "pushed": "2026-12-22T07:53:54Z",
+    "pushed": "2026-12-22T17:08:23Z",
     "license": "Apache-2.0",
     "topics": [
       "data-science",
@@ -6167,18 +6166,18 @@
       "tabular-data"
     ],
     "lastRelease": "2026-12-16T16:37:26Z",
-    "lastCommit": "2026-12-18T10:20:13Z",
+    "lastCommit": "2026-12-22T16:44:04Z",
     "lastTag": "2026-12-16T15:27:39Z",
     "lastStableTag": "2026-12-16T15:27:39Z",
-    "commits90d": 114
+    "commits90d": 106
   },
   "promptfoo/promptfoo": {
-    "date": "2026-12-22",
+    "date": "2026-12-28",
     "id": 633927609,
-    "stars": 28718,
+    "stars": 28948,
     "score": 82,
     "archived": false,
-    "pushed": "2026-12-22T05:40:14Z",
+    "pushed": "2026-12-28T13:23:16Z",
     "license": "MIT",
     "topics": [
       "llm",
@@ -6201,15 +6200,15 @@
       "vulnerability-scanners"
     ],
     "lastRelease": "2026-12-13T07:33:50Z",
-    "lastCommit": "2026-12-21T17:26:44Z",
+    "lastCommit": "2026-12-27T19:43:57Z",
     "lastTag": "2026-12-13T07:33:35Z",
     "lastStableTag": "2026-12-13T07:33:35Z",
-    "commits90d": 1557
+    "commits90d": 1474
   },
   "protectai/llm-guard": {
-    "date": "2026-12-22",
+    "date": "2026-12-28",
     "id": 671629770,
-    "stars": 3230,
+    "stars": 3235,
     "score": 0,
     "archived": true,
     "pushed": "2026-07-08T23:58:40Z",
@@ -6233,9 +6232,9 @@
     "commits90d": 0
   },
   "pycaret/pycaret": {
-    "date": "2026-12-22",
+    "date": "2026-12-28",
     "id": 223636350,
-    "stars": 9884,
+    "stars": 9889,
     "score": 52,
     "archived": false,
     "pushed": "2026-07-23T00:34:25Z",
@@ -6264,12 +6263,12 @@
     "commits90d": 0
   },
   "pydantic/pydantic-ai": {
-    "date": "2026-12-22",
+    "date": "2026-12-28",
     "id": 818331198,
-    "stars": 21864,
+    "stars": 21985,
     "score": 78,
     "archived": false,
-    "pushed": "2026-12-22T08:28:03Z",
+    "pushed": "2026-12-28T13:34:17Z",
     "license": "MIT",
     "topics": [
       "agent-framework",
@@ -6280,19 +6279,19 @@
       "harness",
       "harness-engineering"
     ],
-    "lastRelease": "2026-12-19T13:25:09Z",
-    "lastCommit": "2026-12-22T06:39:13Z",
-    "lastTag": "2026-12-22T06:39:13Z",
-    "lastStableTag": "2026-12-19T11:21:23Z",
-    "commits90d": 4494
+    "lastRelease": "2026-12-22T23:46:34Z",
+    "lastCommit": "2026-12-28T12:32:09Z",
+    "lastTag": "2026-12-28T12:32:09Z",
+    "lastStableTag": "2026-12-22T22:07:50Z",
+    "commits90d": 4763
   },
   "pyjanitor-devs/pyjanitor": {
-    "date": "2026-12-22",
+    "date": "2026-12-28",
     "id": 123836190,
     "stars": 1505,
-    "score": 65,
+    "score": 64,
     "archived": false,
-    "pushed": "2026-12-22T06:57:31Z",
+    "pushed": "2026-12-28T05:50:17Z",
     "license": "MIT",
     "topics": [
       "pandas",
@@ -6303,16 +6302,16 @@
       "pydata",
       "hacktoberfest"
     ],
-    "lastRelease": "2026-12-21T09:26:33Z",
-    "lastCommit": "2026-12-22T06:54:03Z",
-    "lastTag": "2026-12-21T09:26:25Z",
-    "lastStableTag": "2026-12-21T09:26:25Z",
-    "commits90d": 215
+    "lastRelease": "2026-12-26T02:35:55Z",
+    "lastCommit": "2026-12-26T02:35:47Z",
+    "lastTag": "2026-12-26T02:35:47Z",
+    "lastStableTag": "2026-12-26T02:35:47Z",
+    "commits90d": 219
   },
   "pytorch/ao": {
-    "date": "2026-12-22",
+    "date": "2026-12-28",
     "id": 714073518,
-    "stars": 3051,
+    "stars": 3059,
     "score": 64,
     "archived": false,
     "pushed": "2026-12-22T03:36:53Z",
@@ -6335,15 +6334,15 @@
     "lastCommit": "2026-12-14T22:24:33Z",
     "lastTag": "2026-12-22T03:36:43Z",
     "lastStableTag": "2026-12-22T03:36:43Z",
-    "commits90d": 63
+    "commits90d": 58
   },
   "pytorch/executorch": {
-    "date": "2026-12-22",
+    "date": "2026-12-28",
     "id": 463628495,
-    "stars": 5250,
+    "stars": 5268,
     "score": 67,
     "archived": false,
-    "pushed": "2026-12-22T08:16:24Z",
+    "pushed": "2026-12-28T13:15:56Z",
     "license": "NOASSERTION",
     "topics": [
       "deep-learning",
@@ -6355,18 +6354,18 @@
       "gpu"
     ],
     "lastRelease": "2026-11-12T17:01:41Z",
-    "lastCommit": "2026-12-22T08:04:12Z",
-    "lastTag": "2026-12-22T07:07:48Z",
-    "lastStableTag": "2026-12-22T07:07:48Z",
-    "commits90d": 2253
+    "lastCommit": "2026-12-27T19:00:43Z",
+    "lastTag": "2026-12-28T09:26:32Z",
+    "lastStableTag": "2026-12-28T09:26:32Z",
+    "commits90d": 2202
   },
   "qualcomm/aimet": {
-    "date": "2026-12-22",
+    "date": "2026-12-28",
     "id": 257688216,
-    "stars": 2768,
-    "score": 63,
+    "stars": 2772,
+    "score": 64,
     "archived": false,
-    "pushed": "2026-12-22T00:06:41Z",
+    "pushed": "2026-12-22T22:35:01Z",
     "license": "NOASSERTION",
     "topics": [
       "quantization",
@@ -6382,18 +6381,18 @@
       "opensource"
     ],
     "lastRelease": "2026-12-19T02:48:01Z",
-    "lastCommit": "2026-12-22T00:06:15Z",
+    "lastCommit": "2026-12-22T22:34:38Z",
     "lastTag": "2026-12-18T21:35:02Z",
     "lastStableTag": "2026-12-18T21:35:02Z",
-    "commits90d": 400
+    "commits90d": 392
   },
   "QwenLM/qwen-code": {
-    "date": "2026-12-22",
+    "date": "2026-12-28",
     "id": 1008713177,
-    "stars": 31525,
-    "score": 79,
+    "stars": 31632,
+    "score": 78,
     "archived": false,
-    "pushed": "2026-12-22T08:17:32Z",
+    "pushed": "2026-12-28T13:36:35Z",
     "license": "Apache-2.0",
     "topics": [
       "agentic",
@@ -6409,19 +6408,19 @@
       "terminal",
       "typescript"
     ],
-    "lastRelease": "2026-12-22T06:13:22Z",
-    "lastCommit": "2026-12-22T08:13:32Z",
-    "lastTag": "2026-12-22T03:52:43Z",
-    "lastStableTag": "2026-12-22T03:52:43Z",
-    "commits90d": 5581
+    "lastRelease": "2026-12-28T04:10:08Z",
+    "lastCommit": "2026-12-28T13:26:57Z",
+    "lastTag": "2026-12-28T02:18:27Z",
+    "lastStableTag": "2026-12-28T02:18:27Z",
+    "commits90d": 6075
   },
   "ray-project/ray": {
-    "date": "2026-12-22",
+    "date": "2026-12-28",
     "id": 71932349,
-    "stars": 44605,
+    "stars": 44665,
     "score": 77,
     "archived": false,
-    "pushed": "2026-12-22T08:00:41Z",
+    "pushed": "2026-12-27T22:59:46Z",
     "license": "Apache-2.0",
     "topics": [
       "ray",
@@ -6446,18 +6445,18 @@
       "llm-inference"
     ],
     "lastRelease": "2026-12-05T02:07:10Z",
-    "lastCommit": "2026-12-22T05:17:45Z",
+    "lastCommit": "2026-12-27T22:59:45Z",
     "lastTag": "2026-11-30T22:12:44Z",
     "lastStableTag": "2026-11-30T22:12:44Z",
-    "commits90d": 1255
+    "commits90d": 1206
   },
   "Renumics/spotlight": {
-    "date": "2026-12-22",
+    "date": "2026-12-28",
     "id": 594756461,
     "stars": 1292,
     "score": 64,
     "archived": false,
-    "pushed": "2026-12-21T19:30:28Z",
+    "pushed": "2026-12-26T16:44:27Z",
     "license": "MIT",
     "topics": [
       "data-centric-ai",
@@ -6474,17 +6473,17 @@
       "unstructured-data",
       "hacktoberfest"
     ],
-    "lastRelease": "2026-08-03T12:04:52Z",
-    "lastCommit": "2026-12-21T10:28:10Z",
-    "lastTag": "2026-08-03T10:34:52Z",
-    "lastStableTag": "2026-08-03T10:34:52Z",
-    "commits90d": 122
+    "lastRelease": "2026-12-22T16:22:34Z",
+    "lastCommit": "2026-12-22T15:13:43Z",
+    "lastTag": "2026-12-22T15:13:43Z",
+    "lastStableTag": "2026-12-22T15:13:43Z",
+    "commits90d": 143
   },
   "replicate/cog": {
-    "date": "2026-12-22",
+    "date": "2026-12-28",
     "id": 342728683,
-    "stars": 9499,
-    "score": 71,
+    "stars": 9505,
+    "score": 70,
     "archived": false,
     "pushed": "2026-12-17T12:07:02Z",
     "license": "Apache-2.0",
@@ -6504,9 +6503,9 @@
     "commits90d": 9
   },
   "ruc-datalab/DeepAnalyze": {
-    "date": "2026-12-22",
+    "date": "2026-12-28",
     "id": 1074218324,
-    "stars": 4887,
+    "stars": 4899,
     "score": 70,
     "archived": false,
     "pushed": "2026-11-02T13:47:42Z",
@@ -6537,15 +6536,15 @@
     "lastCommit": "2026-11-02T13:47:42Z",
     "lastTag": null,
     "lastStableTag": null,
-    "commits90d": 13
+    "commits90d": 12
   },
   "run-llama/llama_index": {
-    "date": "2026-12-22",
+    "date": "2026-12-28",
     "id": 560704231,
-    "stars": 53350,
+    "stars": 53416,
     "score": 78,
     "archived": false,
-    "pushed": "2026-12-22T04:19:37Z",
+    "pushed": "2026-12-22T22:04:05Z",
     "license": "MIT",
     "topics": [
       "agents",
@@ -6563,12 +6562,12 @@
     "lastCommit": "2026-12-21T21:42:52Z",
     "lastTag": "2026-11-13T22:36:32Z",
     "lastStableTag": "2026-11-13T22:36:32Z",
-    "commits90d": 104
+    "commits90d": 94
   },
   "SakanaAI/AI-Scientist": {
-    "date": "2026-12-22",
+    "date": "2026-12-28",
     "id": 841376583,
-    "stars": 15169,
+    "stars": 15187,
     "score": 61,
     "archived": false,
     "pushed": "2026-12-09T09:56:06Z",
@@ -6581,10 +6580,10 @@
     "commits90d": 2
   },
   "SakanaAI/AI-Scientist-v2": {
-    "date": "2026-12-22",
+    "date": "2026-12-28",
     "id": 962431643,
-    "stars": 7657,
-    "score": 64,
+    "stars": 7667,
+    "score": 63,
     "archived": false,
     "pushed": "2026-12-09T09:56:11Z",
     "license": "NOASSERTION",
@@ -6596,40 +6595,40 @@
     "commits90d": 5
   },
   "SakanaAI/ShinkaEvolve": {
-    "date": "2026-12-22",
+    "date": "2026-12-28",
     "id": 1058901043,
-    "stars": 1629,
-    "score": 74,
+    "stars": 1637,
+    "score": 73,
     "archived": false,
-    "pushed": "2026-12-21T05:06:53Z",
+    "pushed": "2026-12-28T10:52:29Z",
     "license": "Apache-2.0",
     "topics": [],
     "lastRelease": "2026-11-13T21:05:57Z",
-    "lastCommit": "2026-12-15T16:11:42Z",
+    "lastCommit": "2026-12-28T10:52:27Z",
     "lastTag": "2026-11-13T22:04:28+01:00",
     "lastStableTag": "2026-11-13T22:04:28+01:00",
-    "commits90d": 212
+    "commits90d": 231
   },
   "SalesforceAIResearch/gift-eval": {
-    "date": "2026-12-22",
+    "date": "2026-12-28",
     "id": 872423220,
     "stars": 296,
-    "score": 67,
+    "score": 65,
     "archived": false,
-    "pushed": "2026-12-18T04:41:54Z",
+    "pushed": "2026-12-28T04:00:03Z",
     "license": "Apache-2.0",
     "topics": [],
     "lastRelease": null,
-    "lastCommit": "2026-12-18T04:41:54Z",
+    "lastCommit": "2026-12-28T03:54:44Z",
     "lastTag": null,
     "lastStableTag": null,
-    "commits90d": 67
+    "commits90d": 77
   },
   "SalesforceAIResearch/promptomatix": {
-    "date": "2026-12-22",
+    "date": "2026-12-28",
     "id": 1016307304,
-    "stars": 978,
-    "score": 47,
+    "stars": 982,
+    "score": 48,
     "archived": false,
     "pushed": "2026-06-02T18:56:57Z",
     "license": "Apache-2.0",
@@ -6641,9 +6640,9 @@
     "commits90d": 0
   },
   "SalesforceAIResearch/uni2ts": {
-    "date": "2026-12-22",
+    "date": "2026-12-28",
     "id": 754173470,
-    "stars": 1645,
+    "stars": 1644,
     "score": 51,
     "archived": false,
     "pushed": "2026-06-02T18:53:33Z",
@@ -6667,7 +6666,7 @@
     "commits90d": 0
   },
   "SAP-samples/sap-rpt-1-oss": {
-    "date": "2026-12-22",
+    "date": "2026-12-28",
     "id": 993063967,
     "stars": 198,
     "score": 43,
@@ -6689,10 +6688,10 @@
     "commits90d": 0
   },
   "sapientml/sapientml": {
-    "date": "2026-12-22",
+    "date": "2026-12-28",
     "id": 672722037,
-    "stars": 446,
-    "score": 59,
+    "stars": 445,
+    "score": 58,
     "archived": false,
     "pushed": "2026-10-05T17:06:14Z",
     "license": "Apache-2.0",
@@ -6711,9 +6710,9 @@
     "commits90d": 7
   },
   "sb-ai-lab/LightAutoML": {
-    "date": "2026-12-22",
+    "date": "2026-12-28",
     "id": 482970740,
-    "stars": 1486,
+    "stars": 1487,
     "score": 49,
     "archived": false,
     "pushed": "2026-12-18T12:52:26Z",
@@ -6740,12 +6739,12 @@
     "commits90d": 0
   },
   "scikit-learn-contrib/boruta_py": {
-    "date": "2026-12-22",
+    "date": "2026-12-28",
     "id": 50732993,
     "stars": 1637,
     "score": 49,
     "archived": false,
-    "pushed": "2025-11-13T04:00:49Z",
+    "pushed": "2026-12-27T23:58:43Z",
     "license": "BSD-3-Clause",
     "topics": [],
     "lastRelease": "2024-08-13T19:54:03Z",
@@ -6755,12 +6754,12 @@
     "commits90d": 0
   },
   "sdv-dev/SDV": {
-    "date": "2026-12-22",
+    "date": "2026-12-28",
     "id": 133060053,
-    "stars": 3621,
+    "stars": 3623,
     "score": 64,
     "archived": false,
-    "pushed": "2026-12-21T18:52:39Z",
+    "pushed": "2026-12-28T00:28:14Z",
     "license": "NOASSERTION",
     "topics": [
       "synthetic-data",
@@ -6779,14 +6778,14 @@
       "generative-model",
       "generativeai"
     ],
-    "lastRelease": "2026-11-06T19:17:12Z",
-    "lastCommit": "2026-12-21T18:52:36Z",
-    "lastTag": "2026-11-12T20:10:05Z",
-    "lastStableTag": "2026-11-12T20:10:05Z",
-    "commits90d": 70
+    "lastRelease": "2026-12-24T20:23:53Z",
+    "lastCommit": "2026-12-24T20:21:58Z",
+    "lastTag": "2026-12-24T20:21:56Z",
+    "lastStableTag": "2026-12-24T20:21:56Z",
+    "commits90d": 59
   },
   "SeldonIO/alibi-detect": {
-    "date": "2026-12-22",
+    "date": "2026-12-28",
     "id": 213390927,
     "stars": 2559,
     "score": 47,
@@ -6815,12 +6814,12 @@
     "commits90d": 0
   },
   "sgl-project/sglang": {
-    "date": "2026-12-22",
+    "date": "2026-12-28",
     "id": 740303686,
-    "stars": 40098,
+    "stars": 40266,
     "score": 81,
     "archived": false,
-    "pushed": "2026-12-22T08:28:31Z",
+    "pushed": "2026-12-28T13:38:34Z",
     "license": "Apache-2.0",
     "topics": [
       "cuda",
@@ -6843,18 +6842,18 @@
       "wan"
     ],
     "lastRelease": "2026-12-22T05:08:06Z",
-    "lastCommit": "2026-12-22T08:21:40Z",
+    "lastCommit": "2026-12-28T13:38:34Z",
     "lastTag": "2026-12-18T16:26:50-08:00",
     "lastStableTag": "2026-12-18T16:26:50-08:00",
-    "commits90d": 6958
+    "commits90d": 7237
   },
   "shankarpandala/lazypredict": {
-    "date": "2026-12-22",
+    "date": "2026-12-28",
     "id": 222079167,
     "stars": 3358,
     "score": 67,
     "archived": false,
-    "pushed": "2026-10-31T19:00:54Z",
+    "pushed": "2026-12-23T03:18:42Z",
     "license": "MIT",
     "topics": [
       "machine-learning",
@@ -6863,15 +6862,15 @@
       "classification"
     ],
     "lastRelease": "2026-10-31T01:35:05Z",
-    "lastCommit": "2026-10-31T18:59:19Z",
+    "lastCommit": "2026-12-23T03:17:10Z",
     "lastTag": "2026-10-30T19:15:52Z",
     "lastStableTag": "2026-10-30T19:15:52Z",
-    "commits90d": 62
+    "commits90d": 76
   },
   "ShishirPatil/gorilla": {
-    "date": "2026-12-22",
+    "date": "2026-12-28",
     "id": 642608852,
-    "stars": 13110,
+    "stars": 13113,
     "score": 57,
     "archived": false,
     "pushed": "2026-10-17T06:06:24Z",
@@ -6893,12 +6892,12 @@
     "commits90d": 0
   },
   "Significant-Gravitas/AutoGPT": {
-    "date": "2026-12-22",
+    "date": "2026-12-28",
     "id": 614765452,
-    "stars": 188671,
+    "stars": 188795,
     "score": 78,
     "archived": false,
-    "pushed": "2026-12-22T08:26:15Z",
+    "pushed": "2026-12-28T13:36:27Z",
     "license": "NOASSERTION",
     "topics": [
       "ai",
@@ -6922,19 +6921,19 @@
       "mcp-client",
       "n8n-alternative"
     ],
-    "lastRelease": "2026-12-21T18:06:35Z",
-    "lastCommit": "2026-12-22T07:04:45Z",
-    "lastTag": "2026-12-21T12:09:27Z",
-    "lastStableTag": "2026-12-21T12:09:27Z",
-    "commits90d": 2117
+    "lastRelease": "2026-12-28T04:12:14Z",
+    "lastCommit": "2026-12-28T03:05:48Z",
+    "lastTag": "2026-12-28T13:12:20Z",
+    "lastStableTag": "2026-12-28T13:12:20Z",
+    "commits90d": 2304
   },
   "skforecast/skforecast": {
-    "date": "2026-12-22",
+    "date": "2026-12-28",
     "id": 337705968,
-    "stars": 1556,
+    "stars": 1561,
     "score": 65,
     "archived": false,
-    "pushed": "2026-12-22T08:03:45Z",
+    "pushed": "2026-12-28T12:24:34Z",
     "license": "BSD-3-Clause",
     "topics": [
       "forecasting",
@@ -6962,15 +6961,15 @@
     "lastCommit": "2026-12-22T08:03:45Z",
     "lastTag": "2026-12-17T12:56:51Z",
     "lastStableTag": "2026-12-17T12:56:51Z",
-    "commits90d": 1890
+    "commits90d": 1882
   },
   "skrub-data/skrub": {
-    "date": "2026-12-22",
+    "date": "2026-12-28",
     "id": 124964482,
-    "stars": 1683,
+    "stars": 1686,
     "score": 66,
     "archived": false,
-    "pushed": "2026-12-21T13:49:52Z",
+    "pushed": "2026-12-28T08:52:38Z",
     "license": "BSD-3-Clause",
     "topics": [
       "machine-learning",
@@ -6989,15 +6988,15 @@
     "lastCommit": "2026-12-21T13:49:52Z",
     "lastTag": "2026-11-24T09:08:13Z",
     "lastStableTag": "2026-11-24T09:08:13Z",
-    "commits90d": 117
+    "commits90d": 106
   },
   "sktime/pytorch-forecasting": {
-    "date": "2026-12-22",
+    "date": "2026-12-28",
     "id": 276901861,
-    "stars": 5036,
+    "stars": 5038,
     "score": 69,
     "archived": false,
-    "pushed": "2026-12-22T06:39:35Z",
+    "pushed": "2026-12-22T15:09:30Z",
     "license": "MIT",
     "topics": [
       "pytorch",
@@ -7019,18 +7018,18 @@
       "hacktoberfest"
     ],
     "lastRelease": "2026-06-24T16:42:23Z",
-    "lastCommit": "2026-12-22T06:39:35Z",
+    "lastCommit": "2026-12-22T15:09:29Z",
     "lastTag": "2026-06-24T16:42:05Z",
     "lastStableTag": "2026-06-24T16:42:05Z",
-    "commits90d": 36
+    "commits90d": 40
   },
   "sktime/sktime": {
-    "date": "2026-12-22",
+    "date": "2026-12-28",
     "id": 156401841,
-    "stars": 10150,
+    "stars": 10170,
     "score": 72,
     "archived": false,
-    "pushed": "2026-12-20T18:59:31Z",
+    "pushed": "2026-12-28T02:33:03Z",
     "license": "BSD-3-Clause",
     "topics": [
       "time-series",
@@ -7050,15 +7049,15 @@
       "time-series-segmentation"
     ],
     "lastRelease": "2026-11-08T23:46:01Z",
-    "lastCommit": "2026-12-20T18:59:30Z",
+    "lastCommit": "2026-12-28T02:33:03Z",
     "lastTag": "2026-11-08T23:45:51Z",
     "lastStableTag": "2026-11-08T23:45:51Z",
-    "commits90d": 197
+    "commits90d": 204
   },
   "snorkel-team/snorkel": {
-    "date": "2026-12-22",
+    "date": "2026-12-28",
     "id": 52581991,
-    "stars": 6036,
+    "stars": 6038,
     "score": 54,
     "archived": false,
     "pushed": "2026-10-13T01:53:34Z",
@@ -7082,10 +7081,10 @@
     "commits90d": 0
   },
   "soda-inria/carte": {
-    "date": "2026-12-22",
+    "date": "2026-12-28",
     "id": 808484740,
     "stars": 177,
-    "score": 42,
+    "score": 41,
     "archived": false,
     "pushed": "2025-08-11T09:20:00Z",
     "license": "BSD-3-Clause",
@@ -7104,12 +7103,12 @@
     "commits90d": 0
   },
   "soda-inria/tabicl": {
-    "date": "2026-12-22",
+    "date": "2026-12-28",
     "id": 929149640,
-    "stars": 1557,
+    "stars": 1564,
     "score": 66,
     "archived": false,
-    "pushed": "2026-12-21T13:21:52Z",
+    "pushed": "2026-12-24T14:48:25Z",
     "license": "NOASSERTION",
     "topics": [
       "deep-learning",
@@ -7120,15 +7119,15 @@
       "tabular-model"
     ],
     "lastRelease": "2026-12-04T09:15:16Z",
-    "lastCommit": "2026-12-21T13:21:52Z",
+    "lastCommit": "2026-12-24T14:48:25Z",
     "lastTag": "2026-12-03T15:11:37Z",
     "lastStableTag": "2026-12-03T15:11:37Z",
-    "commits90d": 18
+    "commits90d": 19
   },
   "stanford-crfm/helm": {
-    "date": "2026-12-22",
+    "date": "2026-12-28",
     "id": 432968463,
-    "stars": 2995,
+    "stars": 3000,
     "score": 59,
     "archived": false,
     "pushed": "2026-09-01T01:33:19Z",
@@ -7141,9 +7140,9 @@
     "commits90d": 0
   },
   "stanford-oval/storm": {
-    "date": "2026-12-22",
+    "date": "2026-12-28",
     "id": 776854298,
-    "stars": 32080,
+    "stars": 32104,
     "score": 61,
     "archived": false,
     "pushed": "2025-09-30T18:07:21Z",
@@ -7166,24 +7165,24 @@
     "commits90d": 0
   },
   "stanfordnlp/dspy": {
-    "date": "2026-12-22",
+    "date": "2026-12-28",
     "id": 587050620,
-    "stars": 39613,
+    "stars": 39707,
     "score": 78,
     "archived": false,
-    "pushed": "2026-12-21T22:20:37Z",
+    "pushed": "2026-12-28T03:28:18Z",
     "license": "MIT",
     "topics": [],
     "lastRelease": "2026-12-18T22:02:53Z",
-    "lastCommit": "2026-12-21T22:20:36Z",
+    "lastCommit": "2026-12-28T03:28:18Z",
     "lastTag": "2026-12-18T21:42:38Z",
     "lastStableTag": "2026-12-18T21:42:38Z",
-    "commits90d": 196
+    "commits90d": 249
   },
   "steven2358/awesome-generative-ai": {
-    "date": "2026-12-22",
+    "date": "2026-12-28",
     "id": 554771302,
-    "stars": 12911,
+    "stars": 12929,
     "score": 73,
     "archived": false,
     "pushed": "2026-12-19T22:58:24Z",
@@ -7202,15 +7201,15 @@
     "lastCommit": "2026-12-19T22:58:23Z",
     "lastTag": null,
     "lastStableTag": null,
-    "commits90d": 15
+    "commits90d": 14
   },
   "strands-agents/harness-sdk": {
-    "date": "2026-12-22",
+    "date": "2026-12-28",
     "id": 983715534,
-    "stars": 9559,
+    "stars": 9580,
     "score": 76,
     "archived": false,
-    "pushed": "2026-12-22T08:02:34Z",
+    "pushed": "2026-12-28T07:56:29Z",
     "license": "Apache-2.0",
     "topics": [
       "agentic",
@@ -7234,19 +7233,19 @@
       "typescript",
       "harness"
     ],
-    "lastRelease": "2026-12-16T18:53:45Z",
-    "lastCommit": "2026-12-21T22:06:00Z",
-    "lastTag": "2026-12-16T18:31:55Z",
-    "lastStableTag": "2026-12-16T18:31:55Z",
-    "commits90d": 1191
+    "lastRelease": "2026-12-23T19:42:49Z",
+    "lastCommit": "2026-12-24T16:38:11Z",
+    "lastTag": "2026-12-23T17:36:27Z",
+    "lastStableTag": "2026-12-23T17:36:27Z",
+    "commits90d": 1153
   },
   "supermemoryai/supermemory": {
-    "date": "2026-12-22",
+    "date": "2026-12-28",
     "id": 764287615,
-    "stars": 32287,
+    "stars": 32333,
     "score": 76,
     "archived": false,
-    "pushed": "2026-12-22T00:24:50Z",
+    "pushed": "2026-12-27T00:47:07Z",
     "license": "MIT",
     "topics": [
       "cloudflare-pages",
@@ -7263,15 +7262,15 @@
       "memory"
     ],
     "lastRelease": "2026-10-12T18:59:36Z",
-    "lastCommit": "2026-12-21T22:55:24Z",
+    "lastCommit": "2026-12-27T00:14:23Z",
     "lastTag": "2026-10-12T10:47:50Z",
     "lastStableTag": "2026-10-12T10:47:50Z",
-    "commits90d": 147
+    "commits90d": 150
   },
   "SWE-agent/mini-swe-agent": {
-    "date": "2026-12-22",
+    "date": "2026-12-28",
     "id": 1010318950,
-    "stars": 10775,
+    "stars": 10966,
     "score": 84,
     "archived": false,
     "pushed": "2026-12-21T23:24:21Z",
@@ -7291,9 +7290,9 @@
     "commits90d": 21
   },
   "SWE-agent/SWE-agent": {
-    "date": "2026-12-22",
+    "date": "2026-12-28",
     "id": 780737106,
-    "stars": 21014,
+    "stars": 21050,
     "score": 60,
     "archived": false,
     "pushed": "2026-12-21T23:24:58Z",
@@ -7314,9 +7313,9 @@
     "commits90d": 0
   },
   "SylphAI-Inc/AdalFlow": {
-    "date": "2026-12-22",
+    "date": "2026-12-28",
     "id": 788791942,
-    "stars": 4240,
+    "stars": 4245,
     "score": 68,
     "archived": false,
     "pushed": "2026-11-01T06:27:23Z",
@@ -7350,10 +7349,10 @@
     "commits90d": 31
   },
   "Tencent/AI-Infra-Guard": {
-    "date": "2026-12-22",
+    "date": "2026-12-28",
     "id": 908108028,
-    "stars": 8018,
-    "score": 79,
+    "stars": 8117,
+    "score": 77,
     "archived": false,
     "pushed": "2026-12-11T06:32:03Z",
     "license": "Apache-2.0",
@@ -7383,12 +7382,12 @@
     "lastCommit": "2026-12-11T06:32:03Z",
     "lastTag": "2026-12-10T04:03:37Z",
     "lastStableTag": "2026-12-10T04:03:37Z",
-    "commits90d": 192
+    "commits90d": 187
   },
   "tensorchord/Awesome-LLMOps": {
-    "date": "2026-12-22",
+    "date": "2026-12-28",
     "id": 481805419,
-    "stars": 5993,
+    "stars": 5994,
     "score": 69,
     "archived": false,
     "pushed": "2026-11-16T01:49:23Z",
@@ -7406,12 +7405,12 @@
     "commits90d": 148
   },
   "tensorflow/serving": {
-    "date": "2026-12-22",
+    "date": "2026-12-28",
     "id": 50461701,
-    "stars": 6368,
+    "stars": 6369,
     "score": 69,
     "archived": false,
-    "pushed": "2026-12-18T23:00:36Z",
+    "pushed": "2026-12-22T22:10:11Z",
     "license": "Apache-2.0",
     "topics": [
       "machine-learning",
@@ -7425,13 +7424,13 @@
       "tensorflow"
     ],
     "lastRelease": "2026-12-16T22:36:55Z",
-    "lastCommit": "2026-12-18T23:00:24Z",
+    "lastCommit": "2026-12-22T22:10:02Z",
     "lastTag": "2026-12-16T00:28:07Z",
     "lastStableTag": "2026-12-16T00:28:07Z",
-    "commits90d": 51
+    "commits90d": 40
   },
   "tensorflow/tensorboard": {
-    "date": "2026-12-22",
+    "date": "2026-12-28",
     "id": 91379993,
     "stars": 7264,
     "score": 70,
@@ -7446,12 +7445,12 @@
     "commits90d": 14
   },
   "tensorflow/tfx": {
-    "date": "2026-12-22",
+    "date": "2026-12-28",
     "id": 169116405,
     "stars": 2191,
-    "score": 65,
+    "score": 66,
     "archived": false,
-    "pushed": "2026-12-22T03:46:08Z",
+    "pushed": "2026-12-22T17:47:22Z",
     "license": "Apache-2.0",
     "topics": [
       "tensorflow",
@@ -7459,15 +7458,15 @@
       "apache-beam"
     ],
     "lastRelease": "2026-12-22T01:03:10Z",
-    "lastCommit": "2026-12-22T00:07:12Z",
+    "lastCommit": "2026-12-22T17:47:21Z",
     "lastTag": "2026-12-22T01:01:18Z",
     "lastStableTag": "2026-12-22T01:01:18Z",
-    "commits90d": 11
+    "commits90d": 12
   },
   "tensorzero/tensorzero": {
-    "date": "2026-12-22",
+    "date": "2026-12-28",
     "id": 829640443,
-    "stars": 11704,
+    "stars": 11706,
     "score": 0,
     "archived": true,
     "pushed": "2026-06-11T01:48:44Z",
@@ -7501,12 +7500,12 @@
     "commits90d": 0
   },
   "thedotmack/claude-mem": {
-    "date": "2026-12-22",
+    "date": "2026-12-28",
     "id": 1048065319,
-    "stars": 123777,
-    "score": 87,
+    "stars": 124392,
+    "score": 85,
     "archived": false,
-    "pushed": "2026-12-22T07:23:57Z",
+    "pushed": "2026-12-28T13:30:41Z",
     "license": "Apache-2.0",
     "topics": [
       "ai",
@@ -7530,16 +7529,16 @@
       "memory-engine",
       "rag"
     ],
-    "lastRelease": "2026-12-21T22:29:05Z",
-    "lastCommit": "2026-12-22T03:33:13Z",
-    "lastTag": "2026-12-21T14:16:34-08:00",
-    "lastStableTag": "2026-12-21T14:16:34-08:00",
-    "commits90d": 3288
+    "lastRelease": "2026-12-28T05:49:04Z",
+    "lastCommit": "2026-12-28T13:30:41Z",
+    "lastTag": "2026-12-27T21:48:53-08:00",
+    "lastStableTag": "2026-12-27T21:48:53-08:00",
+    "commits90d": 3811
   },
   "Time-MoE/Time-MoE": {
-    "date": "2026-12-22",
+    "date": "2026-12-28",
     "id": 861259190,
-    "stars": 1016,
+    "stars": 1017,
     "score": 48,
     "archived": false,
     "pushed": "2026-03-21T16:00:55Z",
@@ -7559,9 +7558,9 @@
     "commits90d": 0
   },
   "time-series-foundation-models/lag-llama": {
-    "date": "2026-12-22",
+    "date": "2026-12-28",
     "id": 754066467,
-    "stars": 1609,
+    "stars": 1611,
     "score": 50,
     "archived": false,
     "pushed": "2025-06-06T12:23:52Z",
@@ -7586,12 +7585,12 @@
     "commits90d": 0
   },
   "topoteretes/cognee": {
-    "date": "2026-12-22",
+    "date": "2026-12-28",
     "id": 679343504,
-    "stars": 34128,
-    "score": 77,
+    "stars": 34247,
+    "score": 78,
     "archived": false,
-    "pushed": "2026-12-21T17:42:37Z",
+    "pushed": "2026-12-28T13:33:04Z",
     "license": "Apache-2.0",
     "topics": [
       "ai",
@@ -7614,19 +7613,19 @@
       "agent-skills",
       "memory-management"
     ],
-    "lastRelease": "2026-12-18T17:09:20Z",
-    "lastCommit": "2026-12-19T09:13:35Z",
-    "lastTag": "2026-12-18T17:07:23Z",
-    "lastStableTag": "2026-12-18T17:07:23Z",
-    "commits90d": 3073
+    "lastRelease": "2026-12-24T03:20:01Z",
+    "lastCommit": "2026-12-24T03:18:37Z",
+    "lastTag": "2026-12-24T03:18:37Z",
+    "lastStableTag": "2026-12-24T03:18:37Z",
+    "commits90d": 3074
   },
   "traceloop/openllmetry": {
-    "date": "2026-12-22",
+    "date": "2026-12-28",
     "id": 686364232,
-    "stars": 7589,
+    "stars": 7605,
     "score": 71,
     "archived": false,
-    "pushed": "2026-12-22T07:14:28Z",
+    "pushed": "2026-12-27T16:08:41Z",
     "license": "Apache-2.0",
     "topics": [
       "llmops",
@@ -7648,19 +7647,19 @@
       "llm",
       "open-source"
     ],
-    "lastRelease": "2026-12-14T14:29:14Z",
-    "lastCommit": "2026-12-22T07:10:03Z",
-    "lastTag": "2026-12-14T14:28:58Z",
-    "lastStableTag": "2026-12-14T14:28:58Z",
-    "commits90d": 84
+    "lastRelease": "2026-12-22T14:17:33Z",
+    "lastCommit": "2026-12-27T13:37:31Z",
+    "lastTag": "2026-12-22T14:17:19Z",
+    "lastStableTag": "2026-12-22T14:17:19Z",
+    "commits90d": 93
   },
   "treeverse/dvc": {
-    "date": "2026-12-22",
+    "date": "2026-12-28",
     "id": 83878269,
-    "stars": 16064,
-    "score": 72,
+    "stars": 16066,
+    "score": 73,
     "archived": false,
-    "pushed": "2026-12-21T19:22:39Z",
+    "pushed": "2026-12-25T11:39:03Z",
     "license": "Apache-2.0",
     "topics": [
       "data-science",
@@ -7671,19 +7670,19 @@
       "ai",
       "unstructured-data"
     ],
-    "lastRelease": "2026-03-31T05:06:44Z",
-    "lastCommit": "2026-12-19T08:27:43Z",
-    "lastTag": "2026-03-31T05:04:52Z",
-    "lastStableTag": "2026-03-31T05:04:52Z",
-    "commits90d": 11
+    "lastRelease": "2026-12-25T11:39:04Z",
+    "lastCommit": "2026-12-25T11:34:49Z",
+    "lastTag": "2026-12-25T11:34:49Z",
+    "lastStableTag": "2026-12-25T11:34:49Z",
+    "commits90d": 12
   },
   "triton-inference-server/server": {
-    "date": "2026-12-22",
+    "date": "2026-12-28",
     "id": 151636194,
-    "stars": 11221,
+    "stars": 11227,
     "score": 72,
     "archived": false,
-    "pushed": "2026-12-21T20:44:10Z",
+    "pushed": "2026-12-24T16:04:13Z",
     "license": "BSD-3-Clause",
     "topics": [
       "inference",
@@ -7694,19 +7693,19 @@
       "datacenter",
       "edge"
     ],
-    "lastRelease": "2026-11-17T21:06:27Z",
-    "lastCommit": "2026-12-21T20:44:07Z",
-    "lastTag": "2026-11-13T17:32:37Z",
-    "lastStableTag": "2026-11-13T17:32:37Z",
-    "commits90d": 81
+    "lastRelease": "2026-12-22T22:01:35Z",
+    "lastCommit": "2026-12-23T05:42:23Z",
+    "lastTag": "2026-12-21T19:41:32Z",
+    "lastStableTag": "2026-12-21T19:41:32Z",
+    "commits90d": 82
   },
   "truera/trulens": {
-    "date": "2026-12-22",
+    "date": "2026-12-28",
     "id": 309504885,
-    "stars": 3731,
-    "score": 70,
+    "stars": 3735,
+    "score": 69,
     "archived": false,
-    "pushed": "2026-12-18T05:20:52Z",
+    "pushed": "2026-12-27T21:04:16Z",
     "license": "MIT",
     "topics": [
       "machine-learning",
@@ -7727,45 +7726,45 @@
     "lastCommit": "2026-12-14T19:58:50Z",
     "lastTag": "2026-12-14T19:58:50Z",
     "lastStableTag": "2026-12-14T19:58:50Z",
-    "commits90d": 162
+    "commits90d": 134
   },
   "UKGovernmentBEIS/inspect_ai": {
-    "date": "2026-12-22",
+    "date": "2026-12-28",
     "id": 718665019,
-    "stars": 3605,
+    "stars": 3693,
     "score": 80,
     "archived": false,
-    "pushed": "2026-12-22T04:55:42Z",
+    "pushed": "2026-12-28T13:36:13Z",
     "license": "MIT",
     "topics": [],
     "lastRelease": "2026-12-16T13:53:21Z",
-    "lastCommit": "2026-12-22T00:38:25Z",
+    "lastCommit": "2026-12-28T12:07:37Z",
     "lastTag": "2026-12-16T13:53:07Z",
     "lastStableTag": "2026-12-16T13:53:07Z",
-    "commits90d": 1162
+    "commits90d": 1165
   },
   "ulab-uiuc/LLMRouter": {
-    "date": "2026-12-22",
+    "date": "2026-12-28",
     "id": 1071843152,
-    "stars": 3136,
+    "stars": 3145,
     "score": 69,
     "archived": false,
-    "pushed": "2026-12-02T02:28:01Z",
+    "pushed": "2026-12-27T16:00:47Z",
     "license": "MIT",
     "topics": [],
     "lastRelease": null,
-    "lastCommit": "2026-12-02T02:28:01Z",
+    "lastCommit": "2026-12-27T16:00:46Z",
     "lastTag": null,
     "lastStableTag": null,
-    "commits90d": 36
+    "commits90d": 47
   },
   "unionai-oss/pandera": {
-    "date": "2026-12-22",
+    "date": "2026-12-28",
     "id": 155649699,
-    "stars": 4574,
+    "stars": 4581,
     "score": 70,
     "archived": false,
-    "pushed": "2026-12-19T14:41:11Z",
+    "pushed": "2026-12-27T15:27:03Z",
     "license": "MIT",
     "topics": [
       "pandas",
@@ -7791,15 +7790,15 @@
     "lastCommit": "2026-12-19T14:41:10Z",
     "lastTag": "2026-12-17T20:26:30Z",
     "lastStableTag": "2026-12-17T20:26:30Z",
-    "commits90d": 111
+    "commits90d": 107
   },
   "unit8co/darts": {
-    "date": "2026-12-22",
+    "date": "2026-12-28",
     "id": 148657183,
-    "stars": 9634,
+    "stars": 9642,
     "score": 71,
     "archived": false,
-    "pushed": "2026-12-22T05:40:35Z",
+    "pushed": "2026-12-25T13:01:25Z",
     "license": "Apache-2.0",
     "topics": [
       "python",
@@ -7811,18 +7810,18 @@
       "data-science"
     ],
     "lastRelease": "2026-10-16T15:29:36Z",
-    "lastCommit": "2026-12-18T12:01:48Z",
+    "lastCommit": "2026-12-25T13:01:20Z",
     "lastTag": "2026-10-16T15:29:34Z",
     "lastStableTag": "2026-10-16T15:29:34Z",
-    "commits90d": 109
+    "commits90d": 106
   },
   "unslothai/unsloth": {
-    "date": "2026-12-22",
+    "date": "2026-12-28",
     "id": 725205304,
-    "stars": 84917,
-    "score": 89,
+    "stars": 85540,
+    "score": 90,
     "archived": false,
-    "pushed": "2026-12-22T08:27:33Z",
+    "pushed": "2026-12-28T13:36:00Z",
     "license": "Apache-2.0",
     "topics": [
       "fine-tuning",
@@ -7846,14 +7845,14 @@
       "ai",
       "python"
     ],
-    "lastRelease": "2026-12-21T13:07:47Z",
-    "lastCommit": "2026-12-22T08:13:20Z",
-    "lastTag": "2026-12-21T13:04:44Z",
+    "lastRelease": "2026-12-24T11:42:49Z",
+    "lastCommit": "2026-12-28T13:35:57Z",
+    "lastTag": "2026-12-24T11:39:45Z",
     "lastStableTag": null,
-    "commits90d": 11450
+    "commits90d": 13518
   },
   "VainF/Torch-Pruning": {
-    "date": "2026-12-22",
+    "date": "2026-12-28",
     "id": 228203350,
     "stars": 3381,
     "score": 65,
@@ -7875,27 +7874,27 @@
     "commits90d": 9
   },
   "vercel-labs/skills": {
-    "date": "2026-12-22",
+    "date": "2026-12-28",
     "id": 1134543109,
-    "stars": 44613,
-    "score": 77,
+    "stars": 45460,
+    "score": 89,
     "archived": false,
-    "pushed": "2026-12-22T08:06:07Z",
+    "pushed": "2026-12-23T06:25:26Z",
     "license": "MIT",
     "topics": [],
     "lastRelease": "2026-12-22T08:06:17Z",
-    "lastCommit": "2026-12-22T08:06:02Z",
+    "lastCommit": "2026-12-23T06:25:25Z",
     "lastTag": "2026-12-22T08:06:02Z",
     "lastStableTag": "2026-12-22T08:06:02Z",
-    "commits90d": 381
+    "commits90d": 373
   },
   "vercel/ai": {
-    "date": "2026-12-22",
+    "date": "2026-12-28",
     "id": 644461337,
-    "stars": 28684,
+    "stars": 28773,
     "score": 74,
     "archived": false,
-    "pushed": "2026-12-22T07:04:17Z",
+    "pushed": "2026-12-28T05:23:56Z",
     "license": "NOASSERTION",
     "topics": [
       "artificial-intelligence",
@@ -7914,31 +7913,31 @@
       "anthropic",
       "gemini"
     ],
-    "lastRelease": "2026-12-21T23:19:11Z",
-    "lastCommit": "2026-12-22T00:14:15Z",
-    "lastTag": "2026-12-21T20:11:38Z",
-    "lastStableTag": "2026-12-21T20:11:38Z",
-    "commits90d": 1608
+    "lastRelease": "2026-12-27T00:24:35Z",
+    "lastCommit": "2026-12-28T05:22:13Z",
+    "lastTag": "2026-12-27T00:17:11Z",
+    "lastStableTag": "2026-12-27T00:17:11Z",
+    "commits90d": 1544
   },
   "verl-project/verl": {
-    "date": "2026-12-22",
+    "date": "2026-12-28",
     "id": 881221486,
-    "stars": 24645,
+    "stars": 24685,
     "score": 76,
     "archived": false,
-    "pushed": "2026-12-22T05:51:21Z",
+    "pushed": "2026-12-28T11:19:00Z",
     "license": "Apache-2.0",
     "topics": [],
     "lastRelease": "2026-12-03T05:41:04Z",
-    "lastCommit": "2026-12-22T04:18:11Z",
+    "lastCommit": "2026-12-28T11:18:59Z",
     "lastTag": "2026-12-02T09:36:33Z",
     "lastStableTag": "2026-12-02T09:36:33Z",
-    "commits90d": 366
+    "commits90d": 383
   },
   "vibrantlabsai/ragas": {
-    "date": "2026-12-22",
+    "date": "2026-12-28",
     "id": 637924634,
-    "stars": 16660,
+    "stars": 16712,
     "score": 75,
     "archived": false,
     "pushed": "2026-11-14T03:06:20Z",
@@ -7955,30 +7954,30 @@
     "commits90d": 12
   },
   "vllm-project/llm-compressor": {
-    "date": "2026-12-22",
+    "date": "2026-12-28",
     "id": 817962136,
-    "stars": 4049,
+    "stars": 4057,
     "score": 70,
     "archived": false,
-    "pushed": "2026-12-22T03:08:30Z",
+    "pushed": "2026-12-25T06:49:21Z",
     "license": "Apache-2.0",
     "topics": [
       "compression",
       "quantization"
     ],
     "lastRelease": "2026-12-17T14:46:44Z",
-    "lastCommit": "2026-12-18T15:45:11Z",
+    "lastCommit": "2026-12-25T02:54:29Z",
     "lastTag": "2026-12-16T22:05:27Z",
     "lastStableTag": "2026-12-16T22:05:27Z",
-    "commits90d": 215
+    "commits90d": 204
   },
   "vllm-project/semantic-router": {
-    "date": "2026-12-22",
+    "date": "2026-12-28",
     "id": 1045247072,
-    "stars": 6847,
-    "score": 78,
+    "stars": 6984,
+    "score": 80,
     "archived": false,
-    "pushed": "2026-12-22T07:33:08Z",
+    "pushed": "2026-12-28T12:49:54Z",
     "license": "Apache-2.0",
     "topics": [
       "mixture-of-models",
@@ -7994,18 +7993,18 @@
       "transformer"
     ],
     "lastRelease": "2026-12-02T20:41:24Z",
-    "lastCommit": "2026-12-22T05:00:11Z",
+    "lastCommit": "2026-12-28T12:49:17Z",
     "lastTag": "2026-12-03T00:35:24+09:00",
     "lastStableTag": "2026-12-03T00:35:24+09:00",
-    "commits90d": 1966
+    "commits90d": 2036
   },
   "vllm-project/vllm": {
-    "date": "2026-12-22",
+    "date": "2026-12-28",
     "id": 599547518,
-    "stars": 99320,
+    "stars": 99760,
     "score": 83,
     "archived": false,
-    "pushed": "2026-12-22T08:21:18Z",
+    "pushed": "2026-12-28T13:15:29Z",
     "license": "Apache-2.0",
     "topics": [
       "gpt",
@@ -8029,19 +8028,19 @@
       "openai",
       "qwen3"
     ],
-    "lastRelease": "2026-12-08T11:07:57Z",
-    "lastCommit": "2026-12-22T08:21:18Z",
-    "lastTag": "2026-12-18T13:18:22Z",
-    "lastStableTag": "2026-12-16T07:44:31Z",
-    "commits90d": 6410
+    "lastRelease": "2026-12-25T10:21:27Z",
+    "lastCommit": "2026-12-28T13:15:28Z",
+    "lastTag": "2026-12-24T22:26:14Z",
+    "lastStableTag": "2026-12-24T22:26:14Z",
+    "commits90d": 6447
   },
   "volcengine/OpenViking": {
-    "date": "2026-12-22",
+    "date": "2026-12-28",
     "id": 1128123594,
-    "stars": 43957,
-    "score": 76,
+    "stars": 44186,
+    "score": 80,
     "archived": false,
-    "pushed": "2026-12-22T08:23:43Z",
+    "pushed": "2026-12-28T12:51:14Z",
     "license": "AGPL-3.0",
     "topics": [
       "context-database",
@@ -8057,19 +8056,19 @@
       "vector-database",
       "magpie-plugin"
     ],
-    "lastRelease": "2026-12-21T03:11:48Z",
-    "lastCommit": "2026-12-22T08:23:42Z",
-    "lastTag": "2026-12-22T06:38:41Z",
-    "lastStableTag": "2026-12-22T06:38:41Z",
-    "commits90d": 1397
+    "lastRelease": "2026-12-24T11:31:58Z",
+    "lastCommit": "2026-12-28T12:51:14Z",
+    "lastTag": "2026-12-24T11:23:24Z",
+    "lastStableTag": "2026-12-24T11:23:24Z",
+    "commits90d": 1393
   },
   "voxel51/fiftyone": {
-    "date": "2026-12-22",
+    "date": "2026-12-28",
     "id": 257913595,
-    "stars": 11427,
+    "stars": 11444,
     "score": 73,
     "archived": false,
-    "pushed": "2026-12-21T14:15:16Z",
+    "pushed": "2026-12-27T14:12:30Z",
     "license": "Apache-2.0",
     "topics": [
       "machine-learning",
@@ -8094,15 +8093,15 @@
     "lastCommit": "2026-12-16T17:24:14Z",
     "lastTag": "2026-12-02T06:01:41Z",
     "lastStableTag": "2026-12-02T06:01:41Z",
-    "commits90d": 1064
+    "commits90d": 699
   },
   "wandb/wandb": {
-    "date": "2026-12-22",
+    "date": "2026-12-28",
     "id": 86031674,
-    "stars": 11383,
+    "stars": 11407,
     "score": 72,
     "archived": false,
-    "pushed": "2026-12-22T03:11:43Z",
+    "pushed": "2026-12-25T23:10:21Z",
     "license": "MIT",
     "topics": [
       "machine-learning",
@@ -8129,12 +8128,12 @@
     "lastCommit": "2026-12-21T22:15:35Z",
     "lastTag": "2026-12-18T06:39:32Z",
     "lastStableTag": "2026-12-18T06:39:32Z",
-    "commits90d": 440
+    "commits90d": 385
   },
   "WecoAI/aideml": {
-    "date": "2026-12-22",
+    "date": "2026-12-28",
     "id": 781524183,
-    "stars": 1667,
+    "stars": 1671,
     "score": 62,
     "archived": false,
     "pushed": "2026-11-21T21:59:39Z",
@@ -8158,12 +8157,12 @@
     "commits90d": 4
   },
   "WenjieDu/PyPOTS": {
-    "date": "2026-12-22",
+    "date": "2026-12-28",
     "id": 475477908,
     "stars": 2107,
     "score": 66,
     "archived": false,
-    "pushed": "2026-12-17T17:56:23Z",
+    "pushed": "2026-12-28T02:22:40Z",
     "license": "BSD-3-Clause",
     "topics": [
       "time-series",
@@ -8183,15 +8182,15 @@
       "neural-networks"
     ],
     "lastRelease": "2026-11-25T07:47:47Z",
-    "lastCommit": "2026-11-26T20:24:17Z",
+    "lastCommit": "2026-12-27T17:35:10Z",
     "lastTag": "2026-11-25T07:35:09Z",
     "lastStableTag": "2026-11-25T07:35:09Z",
-    "commits90d": 74
+    "commits90d": 185
   },
   "whylabs/whylogs": {
-    "date": "2026-12-22",
+    "date": "2026-12-28",
     "id": 287642401,
-    "stars": 2844,
+    "stars": 2843,
     "score": 52,
     "archived": false,
     "pushed": "2025-01-10T20:14:49Z",
@@ -8223,12 +8222,12 @@
     "commits90d": 0
   },
   "winedarksea/AutoTS": {
-    "date": "2026-12-22",
+    "date": "2026-12-28",
     "id": 224208127,
     "stars": 1437,
     "score": 64,
     "archived": false,
-    "pushed": "2026-12-20T02:37:23Z",
+    "pushed": "2026-12-23T02:36:43Z",
     "license": "MIT",
     "topics": [
       "time-series",
@@ -8247,10 +8246,10 @@
     "commits90d": 63
   },
   "yandex-research/tabm": {
-    "date": "2026-12-22",
+    "date": "2026-12-28",
     "id": 881630020,
-    "stars": 1158,
-    "score": 54,
+    "stars": 1160,
+    "score": 53,
     "archived": false,
     "pushed": "2026-11-07T14:02:28Z",
     "license": "Apache-2.0",
@@ -8262,12 +8261,12 @@
     "commits90d": 1
   },
   "zenml-io/zenml": {
-    "date": "2026-12-22",
+    "date": "2026-12-28",
     "id": 314197645,
-    "stars": 5671,
+    "stars": 5675,
     "score": 70,
     "archived": false,
-    "pushed": "2026-12-22T06:15:08Z",
+    "pushed": "2026-12-28T08:59:44Z",
     "license": "Apache-2.0",
     "topics": [
       "mlops",
@@ -8295,12 +8294,12 @@
     "lastCommit": "2026-12-17T17:17:04Z",
     "lastTag": "2026-12-17T17:17:04Z",
     "lastStableTag": "2026-12-17T17:17:04Z",
-    "commits90d": 187
+    "commits90d": 178
   },
   "zou-group/textgrad": {
-    "date": "2026-12-22",
+    "date": "2026-12-28",
     "id": 813368909,
-    "stars": 3818,
+    "stars": 3824,
     "score": 53,
     "archived": false,
     "pushed": "2025-07-25T14:30:39Z",
